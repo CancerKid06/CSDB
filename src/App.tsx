@@ -18,10 +18,10 @@ import { ProfileSimulator } from './components/ProfileSimulator';
 import { TransformationTimeline } from './components/TransformationTimeline';
 import {
   CasablancaSkylineVector,
-  HeroGeometricLattice,
   PillarGeometricEmblem,
   ZelligeSectionDivider,
 } from './components/RegionalArt';
+import casablancaHeroImg from './assets/images/hassan_ii_casablanca_hd_1797683513684.jpg';
 import { SectorsSection } from './components/SectorsSection';
 import { SectorDetailView } from './components/SectorDetailView';
 import { SectorComparisonView } from './components/SectorComparisonView';
@@ -132,7 +132,6 @@ export default function App() {
   });
   const [skillFilter, setSkillFilter] = useState<SkillFilterId>('all');
   const [selectedTimelineId, setSelectedTimelineId] = useState<string>('avant-2020');
-  const [heroImageError, setHeroImageError] = useState(false);
   const [viewMode, setViewMode] = useState<AppViewState>(getViewFromHash);
 
   const t = TRANSLATIONS[lang];
@@ -608,7 +607,7 @@ export default function App() {
           <span className="bg-[#087A4B] dark:bg-[#24C284]" />
           <span className="bg-[#C62838] dark:bg-[#F05D6B]" />
         </div>
-        <div className="mx-auto flex max-w-6xl items-center justify-between gap-8 px-4 py-3.5 sm:px-6">
+        <div className="mx-auto flex w-full max-w-[1400px] items-center justify-between gap-8 px-4 py-3.5 sm:px-6 lg:px-10">
           <a
             href="#accueil"
             onClick={(e) => {
@@ -733,65 +732,68 @@ export default function App() {
         </nav>
       </header>
 
-      <main id="top" className="space-y-10 py-6 md:py-10">
-        {/* Workspace / Display Control Strip: Language (FR / EN / AR) + Dynamic Dark Mode */}
-        <div className="mx-auto max-w-6xl px-4 sm:px-6">
-          <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[#DCE3EC] bg-white px-4 py-2.5 dark:border-[#1E324D] dark:bg-[#0E1F38]">
+      <main
+        id="top"
+        className={viewMode.type === 'home' ? 'pb-14 pt-0' : 'space-y-8 pb-14 pt-0'}
+      >
+        {/* Full-Width Display Control Strip: Language (FR / EN / AR) + Dynamic Dark Mode */}
+        <div className="w-full border-b border-[#DCE3EC] bg-white dark:border-[#1E324D] dark:bg-[#0D1D33]">
+          <div className="mx-auto flex w-full max-w-[1400px] flex-wrap items-center justify-between gap-3 px-4 py-2 sm:px-6 lg:px-10">
             <p className="text-xs font-medium text-[#5B708B] dark:text-[#9FB3CA]">
               {t.controls.toolbarLabel}
             </p>
 
-          <div className="flex flex-wrap items-center gap-2.5">
-            <div
-              className="inline-flex items-center gap-1 rounded-lg border border-[#DCE3EC] bg-[#F7F9FB] p-1 dark:border-[#243B59] dark:bg-[#091526]"
-              role="group"
-              aria-label={t.controls.langGroupAria}
-            >
-              <Globe
-                className="ms-1.5 me-1 h-3.5 w-3.5 shrink-0 text-[#5B708B] dark:text-[#9FB3CA]"
-                aria-hidden="true"
-              />
-              {LANGUAGE_OPTIONS.map((option) => {
-                const isActive = lang === option.code;
-                return (
-                  <button
-                    key={option.code}
-                    type="button"
-                    onClick={() => setLang(option.code)}
-                    aria-pressed={isActive}
-                    className={`min-h-[34px] rounded-md px-3 py-1 text-xs font-semibold whitespace-nowrap shrink-0 transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#164B8C] ${
-                      isActive
-                        ? 'bg-[#164B8C] text-white dark:bg-[#5D9CEC] dark:text-[#091526]'
-                        : 'text-[#44556B] hover:bg-white hover:text-[#0F2440] dark:text-[#B6C7DC] dark:hover:bg-[#132948] dark:hover:text-[#EDF3FA]'
-                    }`}
-                  >
-                    {option.label}
-                  </button>
-                );
-              })}
-            </div>
+            <div className="flex flex-wrap items-center gap-2.5">
+              <div
+                className="inline-flex items-center gap-1 rounded-lg border border-[#DCE3EC] bg-[#F7F9FB] p-0.5 dark:border-[#243B59] dark:bg-[#091526]"
+                role="group"
+                aria-label={t.controls.langGroupAria}
+              >
+                <Globe
+                  className="ms-1.5 me-1 h-3.5 w-3.5 shrink-0 text-[#5B708B] dark:text-[#9FB3CA]"
+                  aria-hidden="true"
+                />
+                {LANGUAGE_OPTIONS.map((option) => {
+                  const isActive = lang === option.code;
+                  return (
+                    <button
+                      key={option.code}
+                      type="button"
+                      onClick={() => setLang(option.code)}
+                      aria-pressed={isActive}
+                      className={`min-h-[30px] rounded-md px-2.5 py-1 text-xs font-semibold whitespace-nowrap shrink-0 transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#164B8C] ${
+                        isActive
+                          ? 'bg-[#164B8C] text-white dark:bg-[#5D9CEC] dark:text-[#091526]'
+                          : 'text-[#44556B] hover:bg-white hover:text-[#0F2440] dark:text-[#B6C7DC] dark:hover:bg-[#132948] dark:hover:text-[#EDF3FA]'
+                      }`}
+                    >
+                      {option.label}
+                    </button>
+                  );
+                })}
+              </div>
 
-            <button
-              type="button"
-              onClick={handleToggleTheme}
-              aria-pressed={isDark}
-              aria-label={isDark ? t.controls.themeToLightAria : t.controls.themeToDarkAria}
-              className="inline-flex min-h-[42px] items-center gap-2 rounded-lg border border-[#DCE3EC] bg-[#F7F9FB] px-3.5 py-2 text-xs font-semibold text-[#0F2440] whitespace-nowrap shrink-0 transition-colors duration-150 hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#164B8C] dark:border-[#243B59] dark:bg-[#132948] dark:text-[#EDF3FA] dark:hover:bg-[#19355C]"
-            >
-              {isDark ? (
-                <Sun className="h-4 w-4 text-[#FBBF24]" aria-hidden="true" />
-              ) : (
-                <Moon className="h-4 w-4 text-[#164B8C]" aria-hidden="true" />
-              )}
-              <span>{isDark ? t.controls.themeLightLabel : t.controls.themeDarkLabel}</span>
-            </button>
-          </div>
+              <button
+                type="button"
+                onClick={handleToggleTheme}
+                aria-pressed={isDark}
+                aria-label={isDark ? t.controls.themeToLightAria : t.controls.themeToDarkAria}
+                className="inline-flex min-h-[34px] items-center gap-2 rounded-lg border border-[#DCE3EC] bg-[#F7F9FB] px-3 py-1.5 text-xs font-semibold text-[#0F2440] whitespace-nowrap shrink-0 transition-colors duration-150 hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#164B8C] dark:border-[#243B59] dark:bg-[#132948] dark:text-[#EDF3FA] dark:hover:bg-[#19355C]"
+              >
+                {isDark ? (
+                  <Sun className="h-3.5 w-3.5 text-[#FBBF24]" aria-hidden="true" />
+                ) : (
+                  <Moon className="h-3.5 w-3.5 text-[#164B8C]" aria-hidden="true" />
+                )}
+                <span>{isDark ? t.controls.themeLightLabel : t.controls.themeDarkLabel}</span>
+              </button>
+            </div>
           </div>
         </div>
 
         {/* PAGE ROUTER */}
         {viewMode.type === 'sector' ? (
-          <div className="mx-auto max-w-6xl px-4 sm:px-6">
+          <div className="mx-auto w-full max-w-[1400px] px-4 sm:px-6 lg:px-10">
             <SectorDetailView
               data={sectorModuleData}
               sectorId={viewMode.sectorId}
@@ -800,7 +802,7 @@ export default function App() {
             />
           </div>
         ) : viewMode.type === 'compare' ? (
-          <div className="mx-auto max-w-6xl px-4 sm:px-6">
+          <div className="mx-auto w-full max-w-[1400px] px-4 sm:px-6 lg:px-10">
             <SectorComparisonView
               data={sectorModuleData}
               onSelectSector={handleOpenSector}
@@ -872,215 +874,197 @@ export default function App() {
             {renderSourcesSection()}
           </SubPageChrome>
         ) : (
-          /* HOME PAGE: Hero + KPIs + Regional Map + Observatory Chapters Directory */
-          <div className="mx-auto max-w-6xl space-y-12 px-4 sm:px-6">
-            <section id="chiffres-cles" aria-labelledby="hero-title" className="space-y-8">
-              <div className="relative overflow-hidden rounded-2xl border border-[#DCE3EC] bg-[#0F2440] shadow-[0_20px_44px_-18px_rgba(15,36,64,0.34)] dark:border-[#1E324D] dark:shadow-[0_20px_44px_-18px_rgba(0,0,0,0.65)]">
-                {!heroImageError && (
-                  <img
-                    src="./assets/aistudio/mezquita-casablanca_f8b24a08.jpg"
-                    alt={t.meta.heroImageAlt}
-                    referrerPolicy="no-referrer"
-                    onError={() => setHeroImageError(true)}
-                    className="absolute inset-0 h-full w-full object-cover object-[74%_44%] rtl:object-[26%_44%]"
-                  />
-                )}
+          /* HOME PAGE: Harmonized-Width Parallax Hero Overlay + Integrated Glass Stats Strip + Regional Map + Chapters */
+          <div className="mx-auto w-full max-w-[1400px] space-y-12 px-4 pt-6 sm:px-6 lg:px-10">
+            <section
+              id="chiffres-cles"
+              aria-labelledby="hero-title"
+              className="relative w-full overflow-hidden rounded-2xl border border-[#DCE3EC] bg-[#0B1626] shadow-[0_20px_48px_-18px_rgba(15,36,64,0.28)] [clip-path:inset(0_round_1rem)] dark:border-[#1E324D] dark:shadow-[0_20px_48px_-18px_rgba(0,0,0,0.65)]"
+            >
+              {/* Sharp native HD image pinned via viewport-fixed layer clipped cleanly to the rounded hero frame */}
+              <img
+                src={casablancaHeroImg}
+                alt={t.meta.heroImageAlt}
+                referrerPolicy="no-referrer"
+                decoding="sync"
+                fetchPriority="high"
+                className="pointer-events-none fixed inset-0 z-0 h-full w-full object-cover object-[72%_44%] sm:object-[68%_42%] motion-reduce:absolute"
+              />
+              {/* Smooth dusk scrim: dark on text side, revealing the glowing mosque smoothly on the right */}
+              <div
+                className="pointer-events-none absolute inset-0 z-[1] bg-[linear-gradient(90deg,rgba(8,14,24,0.82)_0%,rgba(10,18,30,0.58)_38%,rgba(12,20,34,0.22)_68%,rgba(12,20,34,0.02)_100%)] rtl:bg-[linear-gradient(270deg,rgba(8,14,24,0.82)_0%,rgba(10,18,30,0.58)_38%,rgba(12,20,34,0.22)_68%,rgba(12,20,34,0.02)_100%)]"
+                aria-hidden="true"
+              />
+              <div
+                className="pointer-events-none absolute inset-0 z-[1] bg-[linear-gradient(180deg,rgba(8,14,24,0.26)_0%,rgba(8,14,24,0.02)_32%,rgba(8,14,24,0.08)_68%,rgba(8,14,24,0.46)_100%)]"
+                aria-hidden="true"
+              />
 
-                <div
-                  className="absolute inset-0 bg-gradient-to-r from-[#0F2440]/95 via-[#0F2440]/80 to-[#0F2440]/20 rtl:bg-gradient-to-l"
-                  aria-hidden="true"
-                />
-                <div
-                  className="absolute inset-0 bg-gradient-to-t from-[#0F2440]/75 via-transparent to-[#0F2440]/25"
-                  aria-hidden="true"
-                />
-
-                <HeroGeometricLattice />
-
-                <div className="relative z-10 flex min-h-[340px] flex-col justify-between p-6 sm:p-10 lg:min-h-[400px] lg:p-12">
-                  <div className="max-w-2xl space-y-4">
-                    <div className="flex items-center gap-3">
-                      <span
-                        className="inline-flex h-1.5 w-14 overflow-hidden rounded-full bg-white/20"
-                        aria-hidden="true"
-                      >
-                        <span className="w-1/3 bg-[#3B82F6]" />
-                        <span className="w-1/3 bg-[#10B981]" />
-                        <span className="w-1/3 bg-[#EF4444]" />
-                      </span>
-                      <p className="text-xs font-medium tracking-wide text-[#DBEAFE]">
-                        {t.meta.heroKicker}
-                      </p>
-                    </div>
-
-                    <h1
-                      id="hero-title"
-                      className="text-balance text-3xl font-extrabold tracking-tight text-white sm:text-4xl lg:text-5xl"
+              <div className="relative z-10 flex min-h-[540px] w-full flex-col justify-between gap-10 px-6 py-12 sm:px-10 lg:min-h-[620px] lg:px-12 lg:py-16">
+                <div className="max-w-2xl space-y-5">
+                  <div className="flex items-center gap-3">
+                    <span
+                      className="inline-flex h-1.5 w-14 overflow-hidden rounded-full bg-white/25"
+                      aria-hidden="true"
                     >
-                      {t.meta.title}
-                    </h1>
-
-                    <p className="text-base leading-relaxed text-[#E8F0FA] sm:text-lg">
-                      {t.meta.subtitle}
+                      <span className="w-1/3 bg-[#3B82F6]" />
+                      <span className="w-1/3 bg-[#10B981]" />
+                      <span className="w-1/3 bg-[#EF4444]" />
+                    </span>
+                    <p className="text-xs font-semibold tracking-wide text-[#E2ECFA] sm:text-sm">
+                      {t.meta.heroKicker}
                     </p>
+                  </div>
 
-                    <p className="max-w-xl text-sm leading-relaxed text-[#C7D7EA]">
-                      {t.meta.regionalContext}
-                    </p>
+                  <h1
+                    id="hero-title"
+                    className="text-balance text-3xl font-extrabold leading-[1.12] tracking-tight text-white [text-shadow:0_2px_18px_rgba(0,0,0,0.4)] sm:text-5xl lg:text-[3.35rem]"
+                  >
+                    {t.meta.title}
+                  </h1>
 
-                    <div className="flex flex-wrap items-center gap-3 pt-2">
-                      <a
-                        href="#avant-apres"
-                        onClick={(e) => {
-                          e.preventDefault();
-                          handleNavigatePage('before_after');
-                        }}
-                        className="inline-flex min-h-[42px] items-center gap-2 rounded-lg bg-white px-4 py-2 text-xs font-bold text-[#0F2440] whitespace-nowrap shrink-0 transition-colors hover:bg-[#EDF3FA] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
-                      >
-                        <span>{t.meta.heroPrimaryCta}</span>
-                        <ArrowRight className="h-3.5 w-3.5 rtl:rotate-180" aria-hidden="true" />
-                      </a>
-                      <a
-                        href="#mon-profil"
-                        onClick={(e) => {
-                          e.preventDefault();
-                          handleNavigatePage('profile');
-                        }}
-                        className="inline-flex min-h-[42px] items-center gap-2 rounded-lg border border-white/35 bg-[#0F2440]/55 px-4 py-2 text-xs font-semibold text-white whitespace-nowrap shrink-0 backdrop-blur-xs transition-colors hover:bg-white/15 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
-                      >
-                        <span>{t.meta.heroSecondaryCta}</span>
-                      </a>
+                  <p className="max-w-xl text-base leading-relaxed text-[#EEF4FB] [text-shadow:0_1px_12px_rgba(0,0,0,0.38)] sm:text-xl">
+                    {t.meta.subtitle}
+                  </p>
+
+                  <p className="max-w-xl text-sm leading-relaxed text-[#D8E2EE] [text-shadow:0_1px_10px_rgba(0,0,0,0.35)] sm:text-base">
+                    {t.meta.regionalContext}
+                  </p>
+
+                  {/* Action button row matching institutional reference feel */}
+                  <div className="flex flex-wrap items-center gap-3 pt-2">
+                    <a
+                      href="#avant-apres"
+                      onClick={(e) => {
+                        e.preventDefault();
+                        handleNavigatePage('before_after');
+                      }}
+                      className="inline-flex min-h-[44px] items-center gap-2 rounded-md bg-[#087A4B] px-5 py-2.5 text-sm font-semibold text-white whitespace-nowrap shrink-0 shadow-[0_8px_20px_-6px_rgba(0,0,0,0.4)] transition-colors hover:bg-[#0A9159] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                    >
+                      <span>{t.meta.heroPrimaryCta}</span>
+                      <ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" />
+                    </a>
+                    <a
+                      href="#mon-profil"
+                      onClick={(e) => {
+                        e.preventDefault();
+                        handleNavigatePage('profile');
+                      }}
+                      className="inline-flex min-h-[44px] items-center gap-2 rounded-md border border-white/40 bg-[#0A2F26]/65 px-5 py-2.5 text-sm font-semibold text-white whitespace-nowrap shrink-0 backdrop-blur-sm transition-colors hover:bg-[#0A2F26]/85 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                    >
+                      <span>{t.meta.heroSecondaryCta}</span>
+                    </a>
+                  </div>
+                </div>
+
+                {/* Unified Translucent Dark-Emerald Stats Panel floating directly inside the Hero Overlay */}
+                <div className="space-y-4">
+                  <div className="rounded-xl border border-white/15 bg-[#073329]/82 p-6 shadow-[0_20px_48px_-14px_rgba(0,0,0,0.5)] backdrop-blur-md sm:p-7">
+                    <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
+                      {t.kpis.map((kpi, idx) => (
+                        <div
+                          key={kpi.label}
+                          className={
+                            idx > 0
+                              ? 'border-t border-white/15 pt-5 sm:border-t-0 sm:pt-0 lg:border-s lg:ps-7'
+                              : ''
+                          }
+                        >
+                          <p className="font-display tabular-nums text-2xl font-extrabold leading-none tracking-tight text-[#F6C84C] sm:text-3xl">
+                            {kpi.value}
+                          </p>
+                          <h2 className="mt-2.5 text-sm font-semibold leading-snug text-white">
+                            {kpi.label}
+                          </h2>
+                          <p className="mt-1 text-xs leading-relaxed text-[#D0E2DC]">
+                            {kpi.kicker} · {kpi.context}
+                          </p>
+                        </div>
+                      ))}
                     </div>
                   </div>
 
-                  <div className="mt-8 flex flex-wrap items-center justify-between gap-2 border-t border-white/15 pt-4 text-xs text-white/80">
+                  <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-white/90 [text-shadow:0_1px_10px_rgba(0,0,0,0.5)] sm:text-sm">
                     <span>{t.meta.heroCities}</span>
                     <span className="font-mono-tabular">{t.meta.heroWealthBadge}</span>
                   </div>
                 </div>
-
-                <div className="relative z-10 grid h-1.5 w-full grid-cols-3" aria-hidden="true">
-                  <span className="bg-[#164B8C]" />
-                  <span className="bg-[#087A4B]" />
-                  <span className="bg-[#C62838]" />
-                </div>
               </div>
 
-              <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
-                {t.kpis.map((kpi) => {
-                  const isRisk = kpi.tone === 'risk';
-                  const isGrowth = kpi.tone === 'growth';
-                  const topBarClass = isRisk
-                    ? 'bg-[#C62838] dark:bg-[#F05D6B]'
-                    : isGrowth
-                      ? 'bg-[#087A4B] dark:bg-[#24C284]'
-                      : 'bg-[#164B8C] dark:bg-[#5D9CEC]';
-                  const cardSurfaceClass = isRisk
-                    ? 'border-[#C62838]/30 bg-gradient-to-b from-[#C62838]/[0.05] via-white to-white dark:border-[#F05D6B]/30 dark:from-[#F05D6B]/12 dark:via-[#0E1F38] dark:to-[#0E1F38]'
-                    : isGrowth
-                      ? 'border-[#087A4B]/30 bg-gradient-to-b from-[#087A4B]/[0.05] via-white to-white dark:border-[#24C284]/30 dark:from-[#24C284]/12 dark:via-[#0E1F38] dark:to-[#0E1F38]'
-                      : 'border-[#164B8C]/30 bg-gradient-to-b from-[#164B8C]/[0.05] via-white to-white dark:border-[#5D9CEC]/30 dark:from-[#5D9CEC]/12 dark:via-[#0E1F38] dark:to-[#0E1F38]';
-                  const kickerColor = isRisk
-                    ? 'text-[#C62838] dark:text-[#F05D6B]'
-                    : isGrowth
-                      ? 'text-[#087A4B] dark:text-[#24C284]'
-                      : 'text-[#164B8C] dark:text-[#63A4F5]';
+              <div className="relative z-10 grid h-1 w-full grid-cols-3" aria-hidden="true">
+                <span className="bg-[#164B8C]" />
+                <span className="bg-[#087A4B]" />
+                <span className="bg-[#C62838]" />
+              </div>
+            </section>
 
-                  return (
-                    <article
-                      key={kpi.label}
-                      className={`flex flex-col justify-between overflow-hidden rounded-xl border shadow-[0_8px_24px_-8px_rgba(15,36,64,0.10)] transition-all duration-150 hover:-translate-y-1 hover:shadow-[0_14px_30px_-8px_rgba(15,36,64,0.16)] dark:shadow-[0_10px_28px_-10px_rgba(0,0,0,0.45)] ${cardSurfaceClass}`}
-                    >
-                      <div className={`h-1.5 w-full ${topBarClass}`} aria-hidden="true" />
-                      <div className="flex flex-1 flex-col justify-between p-6">
+            <div className="space-y-12">
+              <ZelligeSectionDivider />
+
+              <RegionalOverviewMap
+                copy={REGIONAL_MAP_DATA[lang]}
+                onNavigateToSector={handleOpenSector}
+              />
+
+              <ZelligeSectionDivider />
+
+              {/* Dedicated Pages Quick Directory */}
+              <section aria-labelledby="chapters-directory-title" className="space-y-5">
+                <div>
+                  <div className="flex items-center gap-2 text-xs font-semibold text-[#164B8C] dark:text-[#63A4F5]">
+                    <Layers className="h-4 w-4 shrink-0" aria-hidden="true" />
+                    <span>{t.meta.brand}</span>
+                  </div>
+                  <h2
+                    id="chapters-directory-title"
+                    className="mt-1 text-balance text-2xl font-extrabold tracking-tight text-[#0F2440] dark:text-[#EDF3FA]"
+                  >
+                    {directoryCopy.title}
+                  </h2>
+                  <p className="mt-1 text-sm text-[#44556B] dark:text-[#B6C7DC]">
+                    {directoryCopy.subtitle}
+                  </p>
+                </div>
+
+                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
+                  {homeDirectoryCards.map((card) => {
+                    const Icon = card.Icon;
+                    return (
+                      <button
+                        key={card.pageId}
+                        type="button"
+                        onClick={() => handleNavigatePage(card.pageId)}
+                        className="group flex flex-col justify-between rounded-xl border border-[#DCE3EC] bg-white p-5 text-start transition-all duration-150 hover:-translate-y-0.5 hover:border-[#164B8C] hover:shadow-[0_12px_24px_-12px_rgba(15,36,64,0.2)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#164B8C] dark:border-[#1E324D] dark:bg-[#0E1F38] dark:hover:border-[#5D9CEC]"
+                      >
                         <div>
-                          <p className={`text-xs font-semibold ${kickerColor}`}>{kpi.kicker}</p>
-                          <p
-                            className={`font-display tabular-nums mt-2.5 text-[1.75rem] font-extrabold leading-none tracking-tight xl:text-[2rem] ${kickerColor}`}
-                          >
-                            {kpi.value}
+                          <Icon
+                            className="h-5 w-5 text-[#164B8C] dark:text-[#63A4F5]"
+                            aria-hidden="true"
+                          />
+                          <p className="mt-3 text-[11px] font-medium text-[#5B708B] dark:text-[#9FB3CA]">
+                            {card.kicker}
                           </p>
+                          <h3 className="mt-1 text-sm font-bold text-[#0F2440] dark:text-[#EDF3FA]">
+                            {card.title}
+                          </h3>
                         </div>
-                        <div className="mt-4 border-t border-[#DCE3EC]/80 pt-3.5 dark:border-[#1E324D]">
-                          <h2 className="text-sm font-bold leading-snug text-[#0F2440] dark:text-[#EDF3FA]">
-                            {kpi.label}
-                          </h2>
-                          <p className="mt-1.5 text-xs leading-relaxed text-[#44556B] dark:text-[#B6C7DC]">
-                            {kpi.context}
-                          </p>
-                        </div>
-                      </div>
-                    </article>
-                  );
-                })}
-              </div>
-            </section>
 
-            <ZelligeSectionDivider />
-
-            <RegionalOverviewMap
-              copy={REGIONAL_MAP_DATA[lang]}
-              onNavigateToSector={handleOpenSector}
-            />
-
-            <ZelligeSectionDivider />
-
-            {/* Dedicated Pages Quick Directory */}
-            <section aria-labelledby="chapters-directory-title" className="space-y-5">
-              <div>
-                <div className="flex items-center gap-2 text-xs font-semibold text-[#164B8C] dark:text-[#63A4F5]">
-                  <Layers className="h-4 w-4 shrink-0" aria-hidden="true" />
-                  <span>{t.meta.brand}</span>
+                        <span className="mt-4 inline-flex items-center gap-1.5 text-xs font-bold text-[#164B8C] group-hover:translate-x-0.5 rtl:group-hover:-translate-x-0.5 dark:text-[#63A4F5]">
+                          <span>{directoryCopy.openLabel}</span>
+                          <ArrowRight className="h-3.5 w-3.5 rtl:rotate-180" aria-hidden="true" />
+                        </span>
+                      </button>
+                    );
+                  })}
                 </div>
-                <h2
-                  id="chapters-directory-title"
-                  className="mt-1 text-balance text-2xl font-extrabold tracking-tight text-[#0F2440] dark:text-[#EDF3FA]"
-                >
-                  {directoryCopy.title}
-                </h2>
-                <p className="mt-1 text-sm text-[#44556B] dark:text-[#B6C7DC]">
-                  {directoryCopy.subtitle}
-                </p>
-              </div>
-
-              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-                {homeDirectoryCards.map((card) => {
-                  const Icon = card.Icon;
-                  return (
-                    <button
-                      key={card.pageId}
-                      type="button"
-                      onClick={() => handleNavigatePage(card.pageId)}
-                      className="group flex flex-col justify-between rounded-xl border border-[#DCE3EC] bg-white p-5 text-start transition-all duration-150 hover:-translate-y-0.5 hover:border-[#164B8C] hover:shadow-[0_12px_24px_-12px_rgba(15,36,64,0.2)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#164B8C] dark:border-[#1E324D] dark:bg-[#0E1F38] dark:hover:border-[#5D9CEC]"
-                    >
-                      <div>
-                        <Icon
-                          className="h-5 w-5 text-[#164B8C] dark:text-[#63A4F5]"
-                          aria-hidden="true"
-                        />
-                        <p className="mt-3 text-[11px] font-medium text-[#5B708B] dark:text-[#9FB3CA]">
-                          {card.kicker}
-                        </p>
-                        <h3 className="mt-1 text-sm font-bold text-[#0F2440] dark:text-[#EDF3FA]">
-                          {card.title}
-                        </h3>
-                      </div>
-
-                      <span className="mt-4 inline-flex items-center gap-1.5 text-xs font-bold text-[#164B8C] group-hover:translate-x-0.5 rtl:group-hover:-translate-x-0.5 dark:text-[#63A4F5]">
-                        <span>{directoryCopy.openLabel}</span>
-                        <ArrowRight className="h-3.5 w-3.5 rtl:rotate-180" aria-hidden="true" />
-                      </span>
-                    </button>
-                  );
-                })}
-              </div>
-            </section>
+              </section>
+            </div>
           </div>
         )}
       </main>
 
       <footer className="border-t border-[#DCE3EC] bg-white dark:border-[#1E324D] dark:bg-[#0B192E]">
-        <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-3 px-4 py-6 text-xs text-[#5B708B] sm:flex-row sm:items-center sm:px-6 dark:text-[#9FB3CA]">
+        <div className="mx-auto flex w-full max-w-[1400px] flex-col items-start justify-between gap-3 px-4 py-6 text-xs text-[#5B708B] sm:flex-row sm:items-center sm:px-6 lg:px-10 dark:text-[#9FB3CA]">
           <span>{t.meta.footerText}</span>
           <a
             href="#top"

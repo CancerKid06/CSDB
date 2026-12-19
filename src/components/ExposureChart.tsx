@@ -65,11 +65,17 @@ export function ExposureChart({
     const gridColor = isDark ? '#1C314D' : '#EDF1F6';
     const tooltipBg = isDark ? '#081220' : '#0F2440';
 
+    const prefersReducedMotion =
+      typeof window !== 'undefined' &&
+      window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+
     const valueLabelsPlugin: Plugin<'bar'> = {
       id: 'exposureValueLabels',
       afterDatasetsDraw(chart) {
-        const { ctx } = chart;
+        const { ctx, scales } = chart;
+        const xScale = scales.x;
         const meta = chart.getDatasetMeta(0);
+        const baseLeft = xScale?.left ?? 0;
         ctx.save();
         ctx.font = '500 12px "IBM Plex Mono", "IBM Plex Sans Arabic", monospace';
         ctx.fillStyle = textPrimary;
@@ -79,6 +85,10 @@ export function ExposureChart({
         meta.data.forEach((bar, index) => {
           const item = levels[index];
           if (!item) return;
+          const targetX = xScale ? xScale.getPixelForValue(item.occupationsCount) : bar.x;
+          const span = Math.max(1, targetX - baseLeft);
+          const progress = Math.max(0, Math.min(1, (bar.x - baseLeft) / span));
+          ctx.globalAlpha = prefersReducedMotion ? 1 : Math.pow(progress, 1.5);
           const label = `${item.occupationsCount} ${countSuffix} (${item.percentage.toFixed(1).replace('.', ',')}%)`;
           ctx.fillText(label, bar.x + 8, bar.y);
         });
@@ -104,9 +114,14 @@ export function ExposureChart({
         indexAxis: 'y',
         responsive: true,
         maintainAspectRatio: false,
-        animation: {
-          duration: 240,
-        },
+        animation: prefersReducedMotion
+          ? false
+          : {
+              duration: 850,
+              easing: 'easeOutQuart',
+              delay: (ctx) =>
+                ctx.type === 'data' && ctx.mode === 'default' ? ctx.dataIndex * 85 : 0,
+            },
         layout: {
           padding: {
             right: 155,

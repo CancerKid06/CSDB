@@ -77,11 +77,17 @@ export function SubPageChrome({
       : null;
 
   const containerClass = fullBleed
-    ? 'mx-auto max-w-6xl px-4 sm:px-6'
+    ? 'mx-auto w-full max-w-[1400px] px-4 sm:px-6 lg:px-10'
     : '';
 
   return (
-    <div className={fullBleed ? 'space-y-10' : 'mx-auto max-w-6xl space-y-10 px-4 sm:px-6'}>
+    <div
+      className={
+        fullBleed
+          ? 'space-y-10'
+          : 'mx-auto w-full max-w-[1400px] space-y-10 px-4 sm:px-6 lg:px-10'
+      }
+    >
       {/* Top Breadcrumb & Quick Page Switcher */}
       <div className={containerClass}>
         <div className="flex flex-col justify-between gap-4 border-b border-[#DCE3EC] pb-5 sm:flex-row sm:items-center dark:border-[#1E324D]">

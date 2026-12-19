@@ -216,8 +216,8 @@ export function RegionalOverviewMap({
                   strokeLinejoin="round"
                   className={`cursor-pointer transition-colors duration-150 focus:outline-none ${
                     isActive
-                      ? 'fill-[#2F8B83] stroke-white dark:fill-[#1D6B65] dark:stroke-[#EDF3FA]'
-                      : 'fill-[#52B5AD] stroke-white hover:fill-[#389991] dark:fill-[#2B7D76] dark:stroke-[#091526] dark:hover:fill-[#236B65]'
+                      ? 'fill-[#087A4B] stroke-white dark:fill-[#0A9159] dark:stroke-[#EDF3FA]'
+                      : 'fill-[#1B9E6A] stroke-white hover:fill-[#0A9159] dark:fill-[#146B49] dark:stroke-[#091526] dark:hover:fill-[#087A4B]'
                   }`}
                 />
               );
@@ -237,16 +237,16 @@ export function RegionalOverviewMap({
               }}
               className="absolute z-20 overflow-hidden rounded-lg border border-[#CBD5E1] bg-white shadow-[0_18px_40px_-10px_rgba(15,36,64,0.28)] transition-opacity duration-150 dark:border-[#2C4669] dark:bg-[#0E1F38] dark:shadow-[0_18px_40px_-10px_rgba(0,0,0,0.65)]"
             >
-              {/* Soft light-blue card header with uppercase title and close × */}
-              <div className="flex items-center justify-between gap-3 border-b border-[#DCE3EC] bg-[#E8F1FA] px-4 py-2.5 dark:border-[#1E324D] dark:bg-[#132948]">
-                <h3 className="truncate text-sm font-bold tracking-wide text-[#164B8C] uppercase dark:text-[#7BB4F8]">
+              {/* Soft emerald card header with uppercase title and close × */}
+              <div className="flex items-center justify-between gap-3 border-b border-[#D1E5DB] bg-[#EBF5F0] px-4 py-2.5 dark:border-[#1E3A33] dark:bg-[#0D2B22]">
+                <h3 className="truncate text-sm font-bold tracking-wide text-[#087A4B] uppercase dark:text-[#34D399]">
                   {activeText.uppercaseName}
                 </h3>
                 <button
                   type="button"
                   onClick={handleCloseCard}
                   aria-label={copy.closeLabel}
-                  className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md text-[#44556B] transition-colors hover:bg-white/70 hover:text-[#0F2440] focus-visible:outline-2 focus-visible:outline-[#164B8C] dark:text-[#B6C7DC] dark:hover:bg-[#0E1F38] dark:hover:text-white"
+                  className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md text-[#44556B] transition-colors hover:bg-white/70 hover:text-[#0F2440] focus-visible:outline-2 focus-visible:outline-[#087A4B] dark:text-[#B6C7DC] dark:hover:bg-[#0E1F38] dark:hover:text-white"
                 >
                   <X className="h-4 w-4" aria-hidden="true" />
                 </button>
@@ -255,7 +255,7 @@ export function RegionalOverviewMap({
               {/* Card Body: exact 5 labeled rows */}
               <dl className="space-y-2 px-4 py-3 text-xs leading-relaxed">
                 <div>
-                  <dt className="inline font-bold text-[#2F8B83] dark:text-[#4AD1C5]">
+                  <dt className="inline font-bold text-[#087A4B] dark:text-[#34D399]">
                     {copy.fields.superficie}:{' '}
                   </dt>
                   <dd className="font-mono-tabular inline text-[#0F2440] dark:text-[#EDF3FA]">
@@ -264,7 +264,7 @@ export function RegionalOverviewMap({
                 </div>
 
                 <div>
-                  <dt className="inline font-bold text-[#2F8B83] dark:text-[#4AD1C5]">
+                  <dt className="inline font-bold text-[#087A4B] dark:text-[#34D399]">
                     {copy.fields.population}:{' '}
                   </dt>
                   <dd className="font-mono-tabular inline text-[#0F2440] dark:text-[#EDF3FA]">
@@ -273,7 +273,7 @@ export function RegionalOverviewMap({
                 </div>
 
                 <div>
-                  <dt className="inline font-bold text-[#2F8B83] dark:text-[#4AD1C5]">
+                  <dt className="inline font-bold text-[#087A4B] dark:text-[#34D399]">
                     {copy.fields.climat}:{' '}
                   </dt>
                   <dd className="inline text-[#0F2440] dark:text-[#EDF3FA]">
@@ -282,7 +282,7 @@ export function RegionalOverviewMap({
                 </div>
 
                 <div>
-                  <dt className="inline font-bold text-[#2F8B83] dark:text-[#4AD1C5]">
+                  <dt className="inline font-bold text-[#087A4B] dark:text-[#34D399]">
                     {copy.fields.organisation}:{' '}
                   </dt>
                   <dd className="inline text-[#0F2440] dark:text-[#EDF3FA]">
@@ -291,7 +291,7 @@ export function RegionalOverviewMap({
                 </div>
 
                 <div>
-                  <dt className="inline font-bold text-[#2F8B83] dark:text-[#4AD1C5]">
+                  <dt className="inline font-bold text-[#087A4B] dark:text-[#34D399]">
                     {copy.fields.vocations}:{' '}
                   </dt>
                   <dd className="inline text-[#0F2440] dark:text-[#EDF3FA]">
@@ -305,7 +305,7 @@ export function RegionalOverviewMap({
                 <button
                   type="button"
                   onClick={() => onNavigateToSector(activeShape.targetSectorId)}
-                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#164B8C] transition-colors hover:text-[#EA580C] focus-visible:outline-2 focus-visible:outline-[#164B8C] dark:text-[#63A4F5] dark:hover:text-[#FB923C]"
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#087A4B] transition-colors hover:text-[#0A9159] focus-visible:outline-2 focus-visible:outline-[#087A4B] dark:text-[#34D399] dark:hover:text-[#6EE7B7]"
                 >
                   <span>{copy.moreInfoLinkLabel}</span>
                   <ArrowRight className="h-3.5 w-3.5 rtl:rotate-180" aria-hidden="true" />
@@ -325,8 +325,8 @@ export function RegionalOverviewMap({
             aria-label={activeText.name}
             className="mt-4 overflow-hidden rounded-lg border border-[#CBD5E1] bg-white shadow-md dark:border-[#2C4669] dark:bg-[#0E1F38]"
           >
-            <div className="flex items-center justify-between gap-3 border-b border-[#DCE3EC] bg-[#E8F1FA] px-4 py-2.5 dark:border-[#1E324D] dark:bg-[#132948]">
-              <h3 className="truncate text-sm font-bold tracking-wide text-[#164B8C] uppercase dark:text-[#7BB4F8]">
+            <div className="flex items-center justify-between gap-3 border-b border-[#D1E5DB] bg-[#EBF5F0] px-4 py-2.5 dark:border-[#1E3A33] dark:bg-[#0D2B22]">
+              <h3 className="truncate text-sm font-bold tracking-wide text-[#087A4B] uppercase dark:text-[#34D399]">
                 {activeText.uppercaseName}
               </h3>
               <button
@@ -341,7 +341,7 @@ export function RegionalOverviewMap({
 
             <dl className="space-y-2 px-4 py-3 text-xs leading-relaxed">
               <div>
-                <dt className="inline font-bold text-[#2F8B83] dark:text-[#4AD1C5]">
+                <dt className="inline font-bold text-[#087A4B] dark:text-[#34D399]">
                   {copy.fields.superficie}:{' '}
                 </dt>
                 <dd className="font-mono-tabular inline text-[#0F2440] dark:text-[#EDF3FA]">
@@ -349,7 +349,7 @@ export function RegionalOverviewMap({
                 </dd>
               </div>
               <div>
-                <dt className="inline font-bold text-[#2F8B83] dark:text-[#4AD1C5]">
+                <dt className="inline font-bold text-[#087A4B] dark:text-[#34D399]">
                   {copy.fields.population}:{' '}
                 </dt>
                 <dd className="font-mono-tabular inline text-[#0F2440] dark:text-[#EDF3FA]">
@@ -357,7 +357,7 @@ export function RegionalOverviewMap({
                 </dd>
               </div>
               <div>
-                <dt className="inline font-bold text-[#2F8B83] dark:text-[#4AD1C5]">
+                <dt className="inline font-bold text-[#087A4B] dark:text-[#34D399]">
                   {copy.fields.climat}:{' '}
                 </dt>
                 <dd className="inline text-[#0F2440] dark:text-[#EDF3FA]">
@@ -365,7 +365,7 @@ export function RegionalOverviewMap({
                 </dd>
               </div>
               <div>
-                <dt className="inline font-bold text-[#2F8B83] dark:text-[#4AD1C5]">
+                <dt className="inline font-bold text-[#087A4B] dark:text-[#34D399]">
                   {copy.fields.organisation}:{' '}
                 </dt>
                 <dd className="inline text-[#0F2440] dark:text-[#EDF3FA]">
@@ -373,7 +373,7 @@ export function RegionalOverviewMap({
                 </dd>
               </div>
               <div>
-                <dt className="inline font-bold text-[#2F8B83] dark:text-[#4AD1C5]">
+                <dt className="inline font-bold text-[#087A4B] dark:text-[#34D399]">
                   {copy.fields.vocations}:{' '}
                 </dt>
                 <dd className="inline text-[#0F2440] dark:text-[#EDF3FA]">
@@ -386,7 +386,7 @@ export function RegionalOverviewMap({
               <button
                 type="button"
                 onClick={() => onNavigateToSector(activeShape.targetSectorId)}
-                className="inline-flex min-h-[36px] items-center gap-1.5 text-xs font-semibold text-[#164B8C] dark:text-[#63A4F5]"
+                className="inline-flex min-h-[36px] items-center gap-1.5 text-xs font-semibold text-[#087A4B] dark:text-[#34D399]"
               >
                 <span>{copy.moreInfoLinkLabel}</span>
                 <ArrowRight className="h-3.5 w-3.5 rtl:rotate-180" aria-hidden="true" />
@@ -409,10 +409,10 @@ export function RegionalOverviewMap({
                 type="button"
                 onClick={() => handleTerritoryClick(shape.id)}
                 aria-pressed={selectedId === shape.id}
-                className={`inline-flex min-h-[36px] items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-semibold whitespace-nowrap shrink-0 transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#164B8C] ${
+                className={`inline-flex min-h-[36px] items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-semibold whitespace-nowrap shrink-0 transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#087A4B] ${
                   isSelected
-                    ? 'border-[#2F8B83] bg-[#2F8B83] text-white dark:border-[#34D399] dark:bg-[#1D6B65]'
-                    : 'border-[#DCE3EC] bg-white text-[#44556B] hover:border-[#2F8B83] hover:text-[#0F2440] dark:border-[#243B59] dark:bg-[#0E1F38] dark:text-[#B6C7DC] dark:hover:border-[#4AD1C5] dark:hover:text-[#EDF3FA]'
+                    ? 'border-[#087A4B] bg-[#087A4B] text-white dark:border-[#24C284] dark:bg-[#087A4B]'
+                    : 'border-[#DCE3EC] bg-white text-[#44556B] hover:border-[#087A4B] hover:text-[#087A4B] dark:border-[#243B59] dark:bg-[#0E1F38] dark:text-[#B6C7DC] dark:hover:border-[#34D399] dark:hover:text-[#EDF3FA]'
                 }`}
               >
                 <span>{info.name}</span>
