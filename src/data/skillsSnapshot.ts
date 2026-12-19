@@ -48,7 +48,7 @@ export const SKILLS_SNAPSHOT_DATA: Record<LanguageCode, SkillsSnapshotCopy> = {
         tone: 'tech_ai',
       },
     ],
-    imagePath: '/images/casa-settat-workforce.jpg',
+    imagePath: './images/casa-settat-workforce.jpg',
     imageAlt:
       'Professionnels à Casablanca-Settat collaborant autour de tableaux de bord et d’outils numériques',
     synthesis:
@@ -85,7 +85,7 @@ export const SKILLS_SNAPSHOT_DATA: Record<LanguageCode, SkillsSnapshotCopy> = {
         tone: 'tech_ai',
       },
     ],
-    imagePath: '/images/casa-settat-workforce.jpg',
+    imagePath: './images/casa-settat-workforce.jpg',
     imageAlt:
       'Professionals in Casablanca-Settat collaborating around laptops and analytics dashboards',
     synthesis:
@@ -122,7 +122,7 @@ export const SKILLS_SNAPSHOT_DATA: Record<LanguageCode, SkillsSnapshotCopy> = {
         tone: 'tech_ai',
       },
     ],
-    imagePath: '/images/casa-settat-workforce.jpg',
+    imagePath: './images/casa-settat-workforce.jpg',
     imageAlt:
       'مهنيون بجهة الدار البيضاء-سطات يعملون بشكل مشترك على حواسيب ولوحات قيادة رقمية',
     synthesis:

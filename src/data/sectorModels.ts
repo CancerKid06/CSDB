@@ -303,7 +303,7 @@ export const SECTOR_MODELS: Record<LanguageCode, SectorModuleCopy> = {
           '~4 % du PIB régional, mais 11,7 % de la VA agricole nationale et ~2,05 M d’habitants ruraux',
         cardColorHex: '#3f6a58',
         cardColorHoverHex: '#345849',
-        image: '/src/assets/images/agriculture_chaouia_settat_1797532815064.jpg',
+        image: './src/assets/images/agriculture_chaouia_settat_1797532815064.jpg',
         imageAlt:
           'Plaines agricoles de Chaouia-Settat avec irrigation goutte-à-goutte et drone de suivi parcellaire',
         heroShiftSubtitle:
@@ -644,7 +644,7 @@ export const SECTOR_MODELS: Record<LanguageCode, SectorModuleCopy> = {
           'Moteur structurel : 45,1 % de la VA secondaire nationale et 36,5 % du PIB régional',
         cardColorHex: '#4a607a',
         cardColorHoverHex: '#3e5168',
-        image: '/assets/aistudio/usine_et_industrie_1e3be117.jpg',
+        image: './assets/aistudio/usine_et_industrie_1e3be117.jpg',
         imageAlt:
           'Atelier industriel et lignes de production dans la région de Casablanca-Settat',
         heroShiftSubtitle:
@@ -985,7 +985,7 @@ export const SECTOR_MODELS: Record<LanguageCode, SectorModuleCopy> = {
           '27,6 % de la VA tertiaire nationale · 86 % des entreprises actives concentrées à Casablanca',
         cardColorHex: '#52607d',
         cardColorHoverHex: '#445069',
-        image: '/assets/aistudio/Banques__assurances_et_bureaux_27ecc2cb.webp',
+        image: './assets/aistudio/Banques__assurances_et_bureaux_27ecc2cb.webp',
         imageAlt:
           'Tours et sièges bancaires et financiers dans le quartier d’affaires de Casablanca',
         heroShiftSubtitle:
@@ -1438,7 +1438,7 @@ export const SECTOR_MODELS: Record<LanguageCode, SectorModuleCopy> = {
           '~4% of regional GDP, yet 11.7% of Morocco’s agricultural VA and ~2.05M rural residents',
         cardColorHex: '#3f6a58',
         cardColorHoverHex: '#345849',
-        image: '/src/assets/images/agriculture_chaouia_settat_1797532815064.jpg',
+        image: './src/assets/images/agriculture_chaouia_settat_1797532815064.jpg',
         imageAlt:
           'Fertile Chaouia-Settat agricultural plains with drip irrigation and crop monitoring drone',
         heroShiftSubtitle:
@@ -1779,7 +1779,7 @@ export const SECTOR_MODELS: Record<LanguageCode, SectorModuleCopy> = {
           'Structural powerhouse: 45.1% of Morocco’s secondary-sector VA and 36.5% of regional GDP',
         cardColorHex: '#4a607a',
         cardColorHoverHex: '#3e5168',
-        image: '/assets/aistudio/usine_et_industrie_1e3be117.jpg',
+        image: './assets/aistudio/usine_et_industrie_1e3be117.jpg',
         imageAlt: 'Industrial manufacturing floor and production lines in Casablanca-Settat',
         heroShiftSubtitle:
           'Casablanca-Settat is Morocco’s structural industrial powerhouse, generating 45.1% of national secondary-sector value added (57.6% of manufacturing value, ~400,000 workers) and deriving 36.5% of its own regional GDP from manufacturing, energy (Jorf Lasfar), agro-industry, and construction (BTP).',
@@ -2119,7 +2119,7 @@ export const SECTOR_MODELS: Record<LanguageCode, SectorModuleCopy> = {
           '27.6% of Morocco’s tertiary VA · 86% of active corporate entities concentrated in Casablanca',
         cardColorHex: '#52607d',
         cardColorHoverHex: '#445069',
-        image: '/assets/aistudio/Banques__assurances_et_bureaux_27ecc2cb.webp',
+        image: './assets/aistudio/Banques__assurances_et_bureaux_27ecc2cb.webp',
         imageAlt:
           'Banking and financial towers in Casablanca Finance City business district',
         heroShiftSubtitle:
@@ -2572,7 +2572,7 @@ export const SECTOR_MODELS: Record<LanguageCode, SectorModuleCopy> = {
           '~4% من الناتج الجهوي، لكنه يمثل 11,7% من القيمة الفلاحية الوطنية ويعيل ~2,05 مليون قروي',
         cardColorHex: '#3f6a58',
         cardColorHoverHex: '#345849',
-        image: '/src/assets/images/agriculture_chaouia_settat_1797532815064.jpg',
+        image: './src/assets/images/agriculture_chaouia_settat_1797532815064.jpg',
         imageAlt: 'سهول فلاحية في الشاوية-سطات مع السقي بالتنقيط وطائرة مسيّرة لمتابعة المحاصيل',
         heroShiftSubtitle:
           'رغم مساهمته بحوالي 4% فقط في الناتج الداخلي للجهة (3,7% و19.436 مليون درهم في 2024)، يحقق القطاع الأولي 11,7% من القيمة المضافة الفلاحية الوطنية ويعيل قرابة 2,05 مليون نسمة قروية بين حبوب سطات، مواشي سيدي بنور (30% من القيمة الأولية)، الصيد البحري بالجديدة والمحمدية، وخضروات بنسليمان وبرشيد.',
@@ -2912,7 +2912,7 @@ export const SECTOR_MODELS: Record<LanguageCode, SectorModuleCopy> = {
           'القاطرة الهيكلية للجهة: 45,1% من القيمة المضافة الثانوية الوطنية و36,5% من الناتج الجهوي',
         cardColorHex: '#4a607a',
         cardColorHoverHex: '#3e5168',
-        image: '/assets/aistudio/usine_et_industrie_1e3be117.jpg',
+        image: './assets/aistudio/usine_et_industrie_1e3be117.jpg',
         imageAlt: 'خطوط الإنتاج الصناعي في جهة الدار البيضاء-سطات',
         heroShiftSubtitle:
           'يشكل القطاع الثانوي القاطرة الهيكلية للجهة: فهو يولد 45,1% من القيمة المضافة الثانوية للمغرب (57,6% من القيمة الصناعية، ~400 ألف عامل) ويسهم بـ 36,5% من الناتج الداخلي الجهوي عبر التصنيع والطاقة (الجرف الأصفر) والصناعة الغذائية والبناء.',
@@ -3251,7 +3251,7 @@ export const SECTOR_MODELS: Record<LanguageCode, SectorModuleCopy> = {
           '27,6% من القيمة المضافة الثالثية الوطنية · 86% من الشركات النشطة بعمالة الدار البيضاء',
         cardColorHex: '#52607d',
         cardColorHoverHex: '#445069',
-        image: '/assets/aistudio/Banques__assurances_et_bureaux_27ecc2cb.webp',
+        image: './assets/aistudio/Banques__assurances_et_bureaux_27ecc2cb.webp',
         imageAlt: 'أبراج ومقرات الأبناك والمؤسسات المالية بقطب الدار البيضاء المالي',
         heroShiftSubtitle:
           'أكبر مشغل حضري بالجهة: ينتج 27,6% من القيمة المضافة الثالثية الوطنية (63,3% من المالية، المرتبة 19 عالمياً في BPO، 34,5% من المطورين)، مع تمركز 86% من الشركات النشطة في عمالة الدار البيضاء وحدها أمام تعرض للذكاء الاصطناعي يصل إلى 30%.',

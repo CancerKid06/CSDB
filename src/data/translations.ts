@@ -485,7 +485,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
           title: "Centres d'appel et services à distance (CasaNearshore)",
           tag: '19e mondial · 2e en Afrique et Moyen-Orient',
           tone: 'risk',
-          image: '/assets/aistudio/Centre_d_appels_08be634d.jpg',
+          image: './assets/aistudio/Centre_d_appels_08be634d.jpg',
           imageAlt: "Plateau de centre d'appel avec conseillers équipés de casques audio",
           points: [
             "Triple défi : arrivée des assistants IA, règles françaises limitant le démarchage téléphonique et retour à l'heure normale (GMT).",
@@ -497,7 +497,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
           title: 'Usines et industrie (Casablanca, Nouaceur, Settat)',
           tag: '57,6% de la valeur industrielle du Maroc',
           tone: 'growth',
-          image: '/assets/aistudio/usine_et_industrie_1e3be117.jpg',
+          image: './assets/aistudio/usine_et_industrie_1e3be117.jpg',
           imageAlt: 'Atelier industriel et lignes de production textile dans la région de Casablanca-Settat',
           points: [
             "L'automatisation réduit progressivement les gestes répétitifs sur les lignes de fabrication.",
@@ -509,7 +509,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
           title: 'Banques, assurances et bureaux',
           tag: '63,3% de la finance nationale concentrée dans la région',
           tone: 'amber',
-          image: '/assets/aistudio/Banques__assurances_et_bureaux_27ecc2cb.webp',
+          image: './assets/aistudio/Banques__assurances_et_bureaux_27ecc2cb.webp',
           imageAlt: 'Sièges et immeubles de banques marocaines à Casablanca',
           points: [
             'La saisie de factures, le classement et le tri de documents s’automatisent rapidement.',
@@ -521,7 +521,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
           title: 'Développeurs, startups et PME',
           tag: '93% à 95% des entreprises sont des petites et moyennes entreprises (PME)',
           tone: 'growth',
-          image: '/assets/aistudio/Developpeurs_430f4cd9.jpg',
+          image: './assets/aistudio/Developpeurs_430f4cd9.jpg',
           imageAlt: 'Façade et entrée du Technopark de Casablanca accueillant startups et entreprises numériques',
           points: [
             'Les PME sont freinées par le manque de budget et la rareté des outils IA en arabe ou en darija.',
@@ -1259,7 +1259,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
           title: 'Call Centers & Remote Services (CasaNearshore)',
           tag: '19th globally · 2nd in Africa & MENA',
           tone: 'risk',
-          image: '/assets/aistudio/Centre_d_appels_08be634d.jpg',
+          image: './assets/aistudio/Centre_d_appels_08be634d.jpg',
           imageAlt: 'Call center floor with customer support agents wearing headsets',
           points: [
             'Triple challenge: AI assistants, French restrictions on cold calling, and return to standard GMT time.',
@@ -1271,7 +1271,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
           title: 'Factories & Industry (Casablanca, Nouaceur, Settat)',
           tag: "57.6% of Morocco's industrial output",
           tone: 'growth',
-          image: '/assets/aistudio/usine_et_industrie_1e3be117.jpg',
+          image: './assets/aistudio/usine_et_industrie_1e3be117.jpg',
           imageAlt: 'Industrial textile workshop and production lines in Casablanca-Settat',
           points: [
             'Automation is gradually reducing repetitive manual motions on production lines.',
@@ -1283,7 +1283,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
           title: 'Banks, Insurance & Corporate Offices',
           tag: '63.3% of national finance concentrated in the region',
           tone: 'amber',
-          image: '/assets/aistudio/Banques__assurances_et_bureaux_27ecc2cb.webp',
+          image: './assets/aistudio/Banques__assurances_et_bureaux_27ecc2cb.webp',
           imageAlt: 'Major Moroccan bank headquarters and financial buildings in Casablanca',
           points: [
             'Invoice entry, filing, and document sorting are being automated rapidly.',
@@ -1295,7 +1295,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
           title: 'Developers, Startups & SMEs',
           tag: '93% to 95% of businesses are small & medium enterprises',
           tone: 'growth',
-          image: '/assets/aistudio/Developpeurs_430f4cd9.jpg',
+          image: './assets/aistudio/Developpeurs_430f4cd9.jpg',
           imageAlt: 'Casablanca Technopark entrance and facade for startups and tech firms',
           points: [
             'SMEs are held back by tight budgets and limited AI tools tailored to Arabic or Darija.',
@@ -2028,7 +2028,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
           title: 'مراكز النداء والخدمات عن بُعد (CasaNearshore)',
           tag: 'المرتبة 19 عالمياً · 2 إفريقياً وعربياً',
           tone: 'risk',
-          image: '/assets/aistudio/Centre_d_appels_08be634d.jpg',
+          image: './assets/aistudio/Centre_d_appels_08be634d.jpg',
           imageAlt: 'قاعة مركز نداء مع مستشارين يرتدون سماعات العمل',
           points: [
             'تحدٍ ثلاثي: انتشار المساعدات الذكية، القوانين الفرنسية المقيدة للتسويق الهاتفي، والعودة إلى التوقيت العادي (GMT).',
@@ -2040,7 +2040,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
           title: 'المصانع والصناعة (الدار البيضاء، النواصر، سطات)',
           tag: '57,6% من القيمة الصناعية بالمغرب',
           tone: 'growth',
-          image: '/assets/aistudio/usine_et_industrie_1e3be117.jpg',
+          image: './assets/aistudio/usine_et_industrie_1e3be117.jpg',
           imageAlt: 'ورشة صناعية وخطوط إنتاج النسيج بجهة الدار البيضاء-سطات',
           points: [
             'تقلص الأتمتة تدريجياً الحركات المتكررة داخل سلاسل التصنيع.',
@@ -2052,7 +2052,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
           title: 'الأبناك والتأمينات والمكاتب',
           tag: '63,3% من القطاع المالي الوطني متركز بالجهة',
           tone: 'amber',
-          image: '/assets/aistudio/Banques__assurances_et_bureaux_27ecc2cb.webp',
+          image: './assets/aistudio/Banques__assurances_et_bureaux_27ecc2cb.webp',
           imageAlt: 'مقرات ومباني الأبناك المغربية بالدار البيضاء',
           points: [
             'تتم أتمتة إدخال الفواتير وتصنيف الوثائق وفرز الملفات بسرعة متزايدة.',
@@ -2064,7 +2064,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
           title: 'المطورون والشركات الناشئة والمقاولات الصغرى والمتوسطة',
           tag: '93% إلى 95% من المقاولات صغرى ومتوسطة',
           tone: 'growth',
-          image: '/assets/aistudio/Developpeurs_430f4cd9.jpg',
+          image: './assets/aistudio/Developpeurs_430f4cd9.jpg',
           imageAlt: 'واجهة ومدخل تكنوبارك الدار البيضاء الحاضن للشركات الناشئة والتكنولوجية',
           points: [
             'تواجه المقاولات الصغرى والمتوسطة ضعف الميزانية وندرة أدوات الذكاء الاصطناعي بالعربية أو الدارجة.',

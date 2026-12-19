@@ -878,7 +878,7 @@ export default function App() {
               <div className="relative overflow-hidden rounded-2xl border border-[#DCE3EC] bg-[#0F2440] shadow-[0_20px_44px_-18px_rgba(15,36,64,0.34)] dark:border-[#1E324D] dark:shadow-[0_20px_44px_-18px_rgba(0,0,0,0.65)]">
                 {!heroImageError && (
                   <img
-                    src="/assets/aistudio/mezquita-casablanca_f8b24a08.jpg"
+                    src="./assets/aistudio/mezquita-casablanca_f8b24a08.jpg"
                     alt={t.meta.heroImageAlt}
                     referrerPolicy="no-referrer"
                     onError={() => setHeroImageError(true)}
