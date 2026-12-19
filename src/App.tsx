@@ -109,16 +109,24 @@ const HOME_DIRECTORY_COPY: Record<
 
 function getInitialLanguage(): LanguageCode {
   if (typeof window === 'undefined') return 'fr';
-  const saved = window.localStorage.getItem(LANG_STORAGE_KEY);
-  if (saved === 'fr' || saved === 'en' || saved === 'ar') return saved;
+  try {
+    const saved = window.localStorage.getItem(LANG_STORAGE_KEY);
+    if (saved === 'fr' || saved === 'en' || saved === 'ar') return saved;
+  } catch {
+    // ignore storage access errors
+  }
   return 'fr';
 }
 
 function getInitialDarkMode(): boolean {
   if (typeof window === 'undefined') return false;
-  const saved = window.localStorage.getItem(THEME_STORAGE_KEY);
-  if (saved === 'dark') return true;
-  if (saved === 'light') return false;
+  try {
+    const saved = window.localStorage.getItem(THEME_STORAGE_KEY);
+    if (saved === 'dark') return true;
+    if (saved === 'light') return false;
+  } catch {
+    // ignore storage access errors
+  }
   return window.matchMedia?.('(prefers-color-scheme: dark)').matches ?? false;
 }
 
@@ -127,8 +135,12 @@ export default function App() {
   const [isDark, setIsDark] = useState<boolean>(getInitialDarkMode);
   const [hasManualTheme, setHasManualTheme] = useState<boolean>(() => {
     if (typeof window === 'undefined') return false;
-    const saved = window.localStorage.getItem(THEME_STORAGE_KEY);
-    return saved === 'dark' || saved === 'light';
+    try {
+      const saved = window.localStorage.getItem(THEME_STORAGE_KEY);
+      return saved === 'dark' || saved === 'light';
+    } catch {
+      return false;
+    }
   });
   const [skillFilter, setSkillFilter] = useState<SkillFilterId>('all');
   const [selectedTimelineId, setSelectedTimelineId] = useState<string>('avant-2020');
