@@ -1,0 +1,105 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+    --font-sans: 'DM Sans', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+    --palette-blue: #164B8C;
+    --palette-green: #087A4B;
+    --palette-red: #C62838;
+    --palette-white: #FFFFFF;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #F7F9FB;
+    color: #0F2440;
+  }
+
+  html.dark {
+    background-color: #091526;
+    color: #EDF3FA;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Custom accessible range slider styling */
+input[type='range'].skill-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: #DCE3EC;
+  outline: none;
+}
+
+.dark input[type='range'].skill-slider {
+  background: #233856;
+}
+
+input[type='range'].skill-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: #164B8C;
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 1px 4px rgba(15, 36, 64, 0.28);
+  cursor: pointer;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.dark input[type='range'].skill-slider::-webkit-slider-thumb {
+  background: #4E8FE6;
+  border-color: #0E1F38;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.45);
+}
+
+input[type='range'].skill-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+}
+
+input[type='range'].skill-slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: #164B8C;
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 1px 4px rgba(15, 36, 64, 0.28);
+  cursor: pointer;
+}
+
+.dark input[type='range'].skill-slider::-moz-range-thumb {
+  background: #4E8FE6;
+  border-color: #0E1F38;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

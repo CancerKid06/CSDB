@@ -1,0 +1,8 @@
+{
+  "name": "Remix IA et emploi à Casablanca-Settat",
+  "description": "Comparaison avant et après l\u0027IA à Casablanca-Settat : emploi, compétences demandées, secteurs clés, simulateur de profil et repères institutionnels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
