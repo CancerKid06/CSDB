@@ -590,12 +590,6 @@ export default function App() {
       title: t.nav.solutions,
       Icon: Scale,
     },
-    {
-      pageId: 'sources',
-      kicker: t.sourcesSection.kicker,
-      title: t.nav.sources,
-      Icon: BookOpen,
-    },
   ];
 
   return (
@@ -667,17 +661,6 @@ export default function App() {
             >
               {t.nav.solutions}
             </a>
-            <a
-              href="#sources"
-              onClick={(e) => {
-                e.preventDefault();
-                handleNavigatePage('sources');
-              }}
-              aria-current={viewMode.type === 'sources' ? 'page' : undefined}
-              className={navLinkClass(viewMode.type === 'sources')}
-            >
-              {t.nav.sources}
-            </a>
           </nav>
 
           <a
@@ -709,7 +692,6 @@ export default function App() {
               { id: 'skills', label: t.nav.skills },
               { id: 'sectors', label: t.nav.sectors },
               { id: 'solutions', label: t.nav.solutions },
-              { id: 'sources', label: t.nav.sources },
             ] as const
           ).map((item) => {
             const isActive =
@@ -1026,32 +1008,38 @@ export default function App() {
                   </p>
                 </div>
 
-                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
-                  {homeDirectoryCards.map((card) => {
+                <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-6">
+                  {homeDirectoryCards.map((card, index) => {
                     const Icon = card.Icon;
+                    const spanClass =
+                      index < 3
+                        ? 'lg:col-span-2'
+                        : index === 4
+                          ? 'sm:col-span-2 lg:col-span-3'
+                          : 'lg:col-span-3';
                     return (
                       <button
                         key={card.pageId}
                         type="button"
                         onClick={() => handleNavigatePage(card.pageId)}
-                        className="group flex flex-col justify-between rounded-xl border border-[#DCE3EC] bg-white p-5 text-start transition-all duration-150 hover:-translate-y-0.5 hover:border-[#164B8C] hover:shadow-[0_12px_24px_-12px_rgba(15,36,64,0.2)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#164B8C] dark:border-[#1E324D] dark:bg-[#0E1F38] dark:hover:border-[#5D9CEC]"
+                        className={`group flex min-h-[168px] flex-col justify-between rounded-xl border border-[#DCE3EC] bg-white p-6 text-start transition-all duration-150 hover:-translate-y-0.5 hover:border-[#164B8C] hover:shadow-[0_14px_28px_-12px_rgba(15,36,64,0.2)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#164B8C] sm:p-7 dark:border-[#1E324D] dark:bg-[#0E1F38] dark:hover:border-[#5D9CEC] ${spanClass}`}
                       >
                         <div>
                           <Icon
-                            className="h-5 w-5 text-[#164B8C] dark:text-[#63A4F5]"
+                            className="h-6 w-6 text-[#164B8C] dark:text-[#63A4F5]"
                             aria-hidden="true"
                           />
-                          <p className="mt-3 text-[11px] font-medium text-[#5B708B] dark:text-[#9FB3CA]">
+                          <p className="mt-4 text-xs font-medium text-[#5B708B] dark:text-[#9FB3CA]">
                             {card.kicker}
                           </p>
-                          <h3 className="mt-1 text-sm font-bold text-[#0F2440] dark:text-[#EDF3FA]">
+                          <h3 className="mt-1.5 text-base font-bold text-[#0F2440] sm:text-lg dark:text-[#EDF3FA]">
                             {card.title}
                           </h3>
                         </div>
 
-                        <span className="mt-4 inline-flex items-center gap-1.5 text-xs font-bold text-[#164B8C] group-hover:translate-x-0.5 rtl:group-hover:-translate-x-0.5 dark:text-[#63A4F5]">
+                        <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-[#164B8C] group-hover:translate-x-0.5 rtl:group-hover:-translate-x-0.5 dark:text-[#63A4F5]">
                           <span>{directoryCopy.openLabel}</span>
-                          <ArrowRight className="h-3.5 w-3.5 rtl:rotate-180" aria-hidden="true" />
+                          <ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" />
                         </span>
                       </button>
                     );
@@ -1066,16 +1054,36 @@ export default function App() {
       <footer className="border-t border-[#DCE3EC] bg-white dark:border-[#1E324D] dark:bg-[#0B192E]">
         <div className="mx-auto flex w-full max-w-[1400px] flex-col items-start justify-between gap-3 px-4 py-6 text-xs text-[#5B708B] sm:flex-row sm:items-center sm:px-6 lg:px-10 dark:text-[#9FB3CA]">
           <span>{t.meta.footerText}</span>
-          <a
-            href="#top"
-            onClick={(e) => {
-              e.preventDefault();
-              window.scrollTo({ top: 0, behavior: 'smooth' });
-            }}
-            className="font-medium text-[#164B8C] hover:underline dark:text-[#63A4F5]"
-          >
-            {t.meta.backToTop}
-          </a>
+          <div className="flex flex-wrap items-center gap-4">
+            <a
+              href="#sources"
+              onClick={(e) => {
+                e.preventDefault();
+                handleNavigatePage('sources');
+              }}
+              aria-current={viewMode.type === 'sources' ? 'page' : undefined}
+              className={`font-medium transition-colors hover:text-[#164B8C] hover:underline dark:hover:text-[#63A4F5] ${
+                viewMode.type === 'sources'
+                  ? 'text-[#164B8C] underline dark:text-[#63A4F5]'
+                  : 'text-[#5B708B] dark:text-[#9FB3CA]'
+              }`}
+            >
+              {t.nav.sources}
+            </a>
+            <span className="text-[#DCE3EC] dark:text-[#1E324D]" aria-hidden="true">
+              |
+            </span>
+            <a
+              href="#top"
+              onClick={(e) => {
+                e.preventDefault();
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+              }}
+              className="font-medium text-[#164B8C] hover:underline dark:text-[#63A4F5]"
+            >
+              {t.meta.backToTop}
+            </a>
+          </div>
         </div>
         <div className="grid h-1 w-full grid-cols-3" aria-hidden="true">
           <span className="bg-[#164B8C] dark:bg-[#4E8FE6]" />

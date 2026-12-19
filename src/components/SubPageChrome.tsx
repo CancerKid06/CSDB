@@ -26,7 +26,6 @@ const PAGE_SEQUENCE: DedicatedPageId[] = [
   'sectors',
   'profile',
   'solutions',
-  'sources',
 ];
 
 const CHROME_COPY: Record<
