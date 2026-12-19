@@ -591,6 +591,12 @@ export default function App() {
       title: t.nav.solutions,
       Icon: Scale,
     },
+    {
+      pageId: 'sources',
+      kicker: t.sourcesSection.kicker,
+      title: t.nav.sources,
+      Icon: BookOpen,
+    },
   ];
 
   return (
@@ -662,6 +668,17 @@ export default function App() {
             >
               {t.nav.solutions}
             </a>
+            <a
+              href="#sources"
+              onClick={(e) => {
+                e.preventDefault();
+                handleNavigatePage('sources');
+              }}
+              aria-current={viewMode.type === 'sources' ? 'page' : undefined}
+              className={navLinkClass(viewMode.type === 'sources')}
+            >
+              {t.nav.sources}
+            </a>
           </nav>
 
           <a
@@ -693,6 +710,7 @@ export default function App() {
               { id: 'skills', label: t.nav.skills },
               { id: 'sectors', label: t.nav.sectors },
               { id: 'solutions', label: t.nav.solutions },
+              { id: 'sources', label: t.nav.sources },
             ] as const
           ).map((item) => {
             const isActive =
@@ -1064,36 +1082,16 @@ export default function App() {
       <footer className="border-t border-[#DCE3EC] bg-white dark:border-[#1E324D] dark:bg-[#0B192E]">
         <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-3 px-4 py-6 text-xs text-[#5B708B] sm:flex-row sm:items-center sm:px-6 dark:text-[#9FB3CA]">
           <span>{t.meta.footerText}</span>
-          <div className="flex flex-wrap items-center gap-4">
-            <a
-              href="#sources"
-              onClick={(e) => {
-                e.preventDefault();
-                handleNavigatePage('sources');
-              }}
-              aria-current={viewMode.type === 'sources' ? 'page' : undefined}
-              className={`font-medium transition-colors hover:text-[#164B8C] hover:underline dark:hover:text-[#63A4F5] ${
-                viewMode.type === 'sources'
-                  ? 'text-[#164B8C] underline dark:text-[#63A4F5]'
-                  : 'text-[#5B708B] dark:text-[#9FB3CA]'
-              }`}
-            >
-              {t.nav.sources}
-            </a>
-            <span className="text-[#DCE3EC] dark:text-[#1E324D]" aria-hidden="true">
-              |
-            </span>
-            <a
-              href="#top"
-              onClick={(e) => {
-                e.preventDefault();
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-              }}
-              className="font-medium text-[#164B8C] hover:underline dark:text-[#63A4F5]"
-            >
-              {t.meta.backToTop}
-            </a>
-          </div>
+          <a
+            href="#top"
+            onClick={(e) => {
+              e.preventDefault();
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }}
+            className="font-medium text-[#164B8C] hover:underline dark:text-[#63A4F5]"
+          >
+            {t.meta.backToTop}
+          </a>
         </div>
         <div className="grid h-1 w-full grid-cols-3" aria-hidden="true">
           <span className="bg-[#164B8C] dark:bg-[#4E8FE6]" />
