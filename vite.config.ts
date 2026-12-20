@@ -7,17 +7,17 @@ import {defineConfig} from 'vite';
 
 const ROOT_DIR = path.dirname(fileURLToPath(import.meta.url));
 
-export default defineConfig(() => {
+export default defineConfig(({command}) => {
   return {
-    base: process.env.VITE_BASE_PATH || './',
+    base: process.env.VITE_BASE_PATH || (command === 'build' ? '/CSDB/' : '/'),
     build: {
-      outDir: 'docs',
+      outDir: 'dist',
       emptyOutDir: true,
     },
     plugins: [
       react(),
       tailwindcss(),
-      // Copies src/assets into docs/ so relative URLs like
+      // Copies src/assets into dist/ so relative URLs like
       // "./src/assets/images/..." (e.g. generate_image output) still resolve
       // in production builds. Do not remove.
       {
@@ -27,7 +27,7 @@ export default defineConfig(() => {
           if (error) {
             return;
           }
-          const outDir = path.resolve(ROOT_DIR, 'docs');
+          const outDir = path.resolve(ROOT_DIR, 'dist');
           const srcAssets = path.resolve(ROOT_DIR, 'src/assets');
           const outAssets = path.resolve(outDir, 'src/assets');
           if (fs.existsSync(outDir) && fs.existsSync(srcAssets)) {
