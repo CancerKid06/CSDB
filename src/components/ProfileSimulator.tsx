@@ -167,16 +167,13 @@ export function ProfileSimulator({ roles, copy }: ProfileSimulatorProps) {
                       role="radio"
                       aria-checked={isSelected}
                       onClick={() => setSelectedRoleId(role.id)}
-                      className={`flex min-h-[44px] w-full shrink-0 items-center justify-between gap-2 rounded-lg border px-4 py-2.5 text-start text-sm font-medium transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#164B8C] ${
+                      className={`flex min-h-[44px] w-full shrink-0 items-center justify-start rounded-lg border px-4 py-2.5 text-start text-sm font-medium transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#164B8C] ${
                         isSelected
                           ? 'border-[#164B8C] bg-[#164B8C]/[0.07] text-[#0F2440] dark:border-[#5D9CEC] dark:bg-[#5D9CEC]/15 dark:text-[#EDF3FA]'
                           : 'border-[#DCE3EC] bg-[#F7F9FB] text-[#44556B] hover:border-[#B8C5D6] hover:text-[#0F2440] dark:border-[#1E324D] dark:bg-[#132948] dark:text-[#B6C7DC] dark:hover:border-[#32517A] dark:hover:text-[#EDF3FA]'
                       }`}
                     >
                       <span className="truncate">{role.label}</span>
-                      <span className="ms-2 shrink-0 text-xs text-[#5B708B] dark:text-[#8CA3BE]">
-                        {role.sectorContext}
-                      </span>
                     </button>
                   );
                 })}

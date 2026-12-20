@@ -580,7 +580,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'support',
           sectorGroup: 'bpo',
-          label: "Agent service client Niveau 1 / Centre d'appel",
+          label: 'Service client',
           sectorContext: 'CasaNearshore · ~30% exposition BPO',
           baseExposure: 84,
           beforeAI:
@@ -599,7 +599,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'translator',
           sectorGroup: 'bpo',
-          label: 'Traducteur junior / Rédacteur de contenus BPO',
+          label: 'Traducteur',
           sectorContext: 'Offshoring · En baisse',
           baseExposure: 86,
           beforeAI:
@@ -618,7 +618,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'kpo_kyc',
           sectorGroup: 'bpo',
-          label: 'Analyste KPO, KYC & gestion de litiges',
+          label: 'Conformité & KYC',
           sectorContext: 'CasaNearshore · Montée en gamme',
           baseExposure: 54,
           beforeAI:
@@ -637,7 +637,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'ito_eso',
           sectorGroup: 'bpo',
-          label: 'Analyste support IT & ingénierie externalisée (ITO/ESO)',
+          label: 'Support IT',
           sectorContext: 'CasaNearshore / Technopark · 19e mondial',
           baseExposure: 46,
           beforeAI:
@@ -656,7 +656,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'teller_entry',
           sectorGroup: 'finance',
-          label: 'Guichetier bancaire / Opérateur de saisie',
+          label: 'Guichetier bancaire',
           sectorContext: 'Banques & Assurances · 22% exposition',
           baseExposure: 85,
           beforeAI:
@@ -675,7 +675,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'comptable',
           sectorGroup: 'finance',
-          label: 'Comptable junior / Gestionnaire de sinistres',
+          label: 'Comptable',
           sectorContext: 'Finance & Assurance (63,3% à Casa)',
           baseExposure: 72,
           beforeAI:
@@ -694,7 +694,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'legal_junior',
           sectorGroup: 'finance',
-          label: 'Juriste junior / Recherche réglementaire',
+          label: 'Juriste',
           sectorContext: 'CFC & Cabinets · Automatisation doc.',
           baseExposure: 66,
           beforeAI:
@@ -713,7 +713,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'risk_aml',
           sectorGroup: 'finance',
-          label: 'Analyste fraude (AML) & risque crédit PME',
+          label: 'Analyste risques',
           sectorContext: 'Attijariwafa / BCP / CIH / CFC',
           baseExposure: 45,
           beforeAI:
@@ -732,7 +732,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'operator_line',
           sectorGroup: 'industry',
-          label: 'Opérateur sur ligne de production / Textile',
+          label: 'Opérateur production',
           sectorContext: '400 000 ouvriers · 14–15% exposition',
           baseExposure: 62,
           beforeAI:
@@ -751,7 +751,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'technicien',
           sectorGroup: 'industry',
-          label: 'Technicien de maintenance préventive',
+          label: 'Technicien maintenance',
           sectorContext: 'Casa / Nouaceur / Settat (57,6%)',
           baseExposure: 35,
           beforeAI:
@@ -770,7 +770,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'quality_mes',
           sectorGroup: 'industry',
-          label: 'Ingénieur qualité / Intégrateur MES (Industrie 4.0)',
+          label: 'Ingénieur qualité',
           sectorContext: 'Équipementiers auto · En forte demande',
           baseExposure: 34,
           beforeAI:
@@ -789,7 +789,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'logistics_port',
           sectorGroup: 'industry',
-          label: 'Coordinateur logistique & portuaire',
+          label: 'Logistique',
           sectorContext: 'Port de Casa & Zones industrielles',
           baseExposure: 42,
           beforeAI:
@@ -808,7 +808,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'dev',
           sectorGroup: 'tech',
-          label: 'Développeur logiciel / Full-Stack',
+          label: 'Développeur logiciel',
           sectorContext: '34,5% des devs · 78,3% usent l’IA',
           baseExposure: 48,
           beforeAI:
@@ -827,7 +827,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'data_ai',
           sectorGroup: 'tech',
-          label: 'Ingénieur Data / IA & Machine Learning',
+          label: 'Ingénieur Data / IA',
           sectorContext: 'CFC / Banques / Startups · Très recherché',
           baseExposure: 26,
           beforeAI:
@@ -846,7 +846,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'cyber_cloud',
           sectorGroup: 'tech',
-          label: 'Spécialiste Cybersécurité & Cloud',
+          label: 'Cybersécurité & Cloud',
           sectorContext: 'Banques / CFC / CasaNearshore · En tension',
           baseExposure: 24,
           beforeAI:
@@ -865,7 +865,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'marketing_sme',
           sectorGroup: 'sme_hr_youth',
-          label: 'Chargé de marketing digital (PME)',
+          label: 'Marketing digital',
           sectorContext: '152 PME Casa-Settat · Moteur croissance',
           baseExposure: 52,
           beforeAI:
@@ -884,7 +884,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'hr_training',
           sectorGroup: 'sme_hr_youth',
-          label: 'Chargé RH, recrutement & formation',
+          label: 'Ressources humaines',
           sectorContext: 'Entreprises IT, RH & Éducation à Casa',
           baseExposure: 49,
           beforeAI:
@@ -903,7 +903,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'neet',
           sectorGroup: 'sme_hr_youth',
-          label: 'Jeune diplômé / Sans emploi ni formation (NEET)',
+          label: 'Jeune diplômé',
           sectorContext: '2,94M au Maroc (33,6%)',
           baseExposure: 68,
           beforeAI:
@@ -950,27 +950,28 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
       title: 'Sources & références',
       groups: [
         {
-          group: 'Offres locales & étude mondiale',
+          group: 'Jeux de données régionaux & audit IA',
           items: [
-            "Données d'offres d'emploi locales (skills_frequency.csv : ~600 offres et 112 compétences).",
-            "Organisation internationale du travail (OIT) — Indice d'exposition à l'IA 2025 portant sur 427 métiers.",
-            'State of Dev in Morocco — enquête sur les développeurs et l’usage quotidien de l’IA.',
+            "demand_today_3ff6fd43.json : 4 191 offres uniques dédupliquées à Casa-Settat (29/08/2025 → 20/12/2026), dont 2 299 avec compétences extraites.",
+            "ai_trend_snapshot_beaf275f.json : instantané sur 90 jours de 7 236 apparitions groupées (ville × secteur) et 568 signaux textuels d'IA (229 outillage direct, 339 culture générale).",
+            "models_lab_ef1a3b30.json : audit de 55 positifs (39 retenus), régression logistique L2 (5-fold StratifiedGroupKFold, PR-AUC 0,143 vs 0,010) et clustering KMeans k=2.",
+            "Base historique skills_frequency.csv (~600 offres et 112 compétences) et indice d'exposition OIT 2025 (427 métiers).",
           ],
         },
         {
-          group: 'Institutions marocaines & région',
+          group: 'Institutions marocaines & HCP',
           items: [
-            'Haut-Commissariat au Plan (HCP) : Recensement général 2024 (RGPH), Comptes régionaux 2024, Maroc en Chiffres 2026.',
-            'Haut-Commissariat au Plan : Annuaires statistiques 2020 & 2025 et étude sur les jeunes sans emploi ni formation (NEET).',
+            'hcp_provinces_66130ac0.json : taux annuels provinciaux ENE 2017–2025 (9 préfectures/provinces), rapport annuel ENE 2024 et repères EMO 2026 (T1/T3) présentés séparément.',
+            'Haut-Commissariat au Plan (HCP) : Recensement général 2024 (RGPH), Comptes régionaux 2024, Maroc en Chiffres 2026 et étude NEET.',
             "Centre régional d'investissement (CRI Casablanca-Settat) — Programme de développement régional (PDR 2022–2027) et CAESD.",
           ],
         },
         {
-          group: 'Banque mondiale, droit & médias',
+          group: 'Banque mondiale, droit & limites',
           items: [
-            "Banque mondiale — Rapports Morocco's Jobs Landscape et Economic Update (Été 2026).",
+            "Banque mondiale — Rapports Morocco's Jobs Landscape et Economic Update (Été 2026) ; State of Dev in Morocco.",
             'Cadre juridique : Code du travail marocain (Loi 65-99, articles 66–68) et protection des données personnelles (Loi 09-08).',
-            'Analyses et presse : Maroc.ma, le360, Hespress, Médias24, AvocatLib, TEM Journal.',
+            'Limites : aucune causalité IA-emploi identifiée ; rupture méthodologique entre ENE (2017–2025) et EMO 2026 ; taux d’annonces ≠ adoption réelle.',
           ],
         },
       ],
@@ -1354,7 +1355,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'support',
           sectorGroup: 'bpo',
-          label: 'Level-1 Call Center / Customer Support Agent',
+          label: 'Customer Support',
           sectorContext: 'CasaNearshore · ~30% BPO exposure',
           baseExposure: 84,
           beforeAI:
@@ -1373,7 +1374,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'translator',
           sectorGroup: 'bpo',
-          label: 'Junior Translator / BPO Content Writer',
+          label: 'Translator',
           sectorContext: 'Offshoring · Declining demand',
           baseExposure: 86,
           beforeAI:
@@ -1392,7 +1393,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'kpo_kyc',
           sectorGroup: 'bpo',
-          label: 'KPO, KYC & Dispute Handling Specialist',
+          label: 'Compliance & KYC',
           sectorContext: 'CasaNearshore · Upmarket pivot',
           baseExposure: 54,
           beforeAI:
@@ -1411,7 +1412,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'ito_eso',
           sectorGroup: 'bpo',
-          label: 'IT & Engineering Outsourcing Analyst (ITO/ESO)',
+          label: 'IT Support',
           sectorContext: 'CasaNearshore / Technopark · 19th globally',
           baseExposure: 46,
           beforeAI:
@@ -1430,7 +1431,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'teller_entry',
           sectorGroup: 'finance',
-          label: 'Bank Teller / Clerical Data Entry Clerk',
+          label: 'Bank Teller',
           sectorContext: 'Banks & Insurance · 22% exposure',
           baseExposure: 85,
           beforeAI:
@@ -1449,7 +1450,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'comptable',
           sectorGroup: 'finance',
-          label: 'Junior Accountant / Insurance Claims Officer',
+          label: 'Accountant',
           sectorContext: 'Finance & Insurance (63.3% in Casa)',
           baseExposure: 72,
           beforeAI:
@@ -1468,7 +1469,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'legal_junior',
           sectorGroup: 'finance',
-          label: 'Junior Legal Researcher / Compliance Analyst',
+          label: 'Legal Analyst',
           sectorContext: 'CFC & Law Firms · Doc automation',
           baseExposure: 66,
           beforeAI:
@@ -1487,7 +1488,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'risk_aml',
           sectorGroup: 'finance',
-          label: 'Fraud (AML) & SME Credit Risk Analyst',
+          label: 'Risk Analyst',
           sectorContext: 'Attijariwafa / BCP / CIH / CFC',
           baseExposure: 45,
           beforeAI:
@@ -1506,7 +1507,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'operator_line',
           sectorGroup: 'industry',
-          label: 'Assembly Line / Textile Production Operator',
+          label: 'Production Operator',
           sectorContext: '400,000 workers · 14–15% exposure',
           baseExposure: 62,
           beforeAI:
@@ -1525,7 +1526,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'technicien',
           sectorGroup: 'industry',
-          label: 'Preventive Maintenance Technician',
+          label: 'Maintenance Technician',
           sectorContext: 'Casa / Nouaceur / Settat (57.6%)',
           baseExposure: 35,
           beforeAI:
@@ -1544,7 +1545,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'quality_mes',
           sectorGroup: 'industry',
-          label: 'Quality Engineer / MES Integrator (Industry 4.0)',
+          label: 'Quality Engineer',
           sectorContext: 'Automotive Suppliers · High demand',
           baseExposure: 34,
           beforeAI:
@@ -1563,7 +1564,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'logistics_port',
           sectorGroup: 'industry',
-          label: 'Supply Chain & Smart Port Coordinator',
+          label: 'Logistics Coordinator',
           sectorContext: 'Casablanca Port & Industrial Zones',
           baseExposure: 42,
           beforeAI:
@@ -1582,7 +1583,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'dev',
           sectorGroup: 'tech',
-          label: 'Software / Full-Stack Developer',
+          label: 'Software Developer',
           sectorContext: '34.5% of devs · 78.3% daily AI use',
           baseExposure: 48,
           beforeAI:
@@ -1601,7 +1602,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'data_ai',
           sectorGroup: 'tech',
-          label: 'Data / AI & Machine Learning Engineer',
+          label: 'Data / AI Engineer',
           sectorContext: 'CFC / Banks / Startups · High growth',
           baseExposure: 26,
           beforeAI:
@@ -1620,7 +1621,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'cyber_cloud',
           sectorGroup: 'tech',
-          label: 'Cybersecurity & Cloud Specialist',
+          label: 'Cybersecurity & Cloud',
           sectorContext: 'Banks / CFC / CasaNearshore · Scarce talent',
           baseExposure: 24,
           beforeAI:
@@ -1639,7 +1640,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'marketing_sme',
           sectorGroup: 'sme_hr_youth',
-          label: 'Digital Marketing Specialist (SMEs)',
+          label: 'Digital Marketing',
           sectorContext: '152 Casa-Settat SMEs · Growth driver',
           baseExposure: 52,
           beforeAI:
@@ -1658,7 +1659,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'hr_training',
           sectorGroup: 'sme_hr_youth',
-          label: 'HR, Recruitment & Corporate Training Specialist',
+          label: 'HR & Training',
           sectorContext: 'Casablanca IT, HR & EdTech firms',
           baseExposure: 49,
           beforeAI:
@@ -1677,7 +1678,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'neet',
           sectorGroup: 'sme_hr_youth',
-          label: 'Young Graduate / Job Seeker (NEET)',
+          label: 'Young Graduate',
           sectorContext: '2.94M in Morocco (33.6%)',
           baseExposure: 68,
           beforeAI:
@@ -1724,27 +1725,28 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
       title: 'Sources & References',
       groups: [
         {
-          group: 'Local Job Data & Global Study',
+          group: 'Regional Job Datasets & AI Audit',
           items: [
-            'Local job postings dataset (skills_frequency.csv: ~600 postings and 112 tracked skills).',
-            'International Labour Organization (ILO) — 2025 AI Exposure Index across 427 occupations.',
-            'State of Dev in Morocco — survey on Moroccan developers and daily AI adoption.',
+            'demand_today_3ff6fd43.json: 4,191 deduplicated Casa-Settat job postings (2025-08-29 → 2026-12-20), including 2,299 skill-tagged postings.',
+            'ai_trend_snapshot_beaf275f.json: 90-day snapshot of 7,236 grouped city × sector appearances and 568 AI wording signals (229 direct tooling, 339 general literacy).',
+            'models_lab_ef1a3b30.json: label audit of 55 positives (39 retained), L2 logistic regression (5-fold StratifiedGroupKFold, PR-AUC 0.143 vs 0.010), and KMeans k=2 clustering.',
+            'Legacy baseline skills_frequency.csv (~600 postings, 112 skills) and ILO 2025 AI Exposure Index (427 occupations).',
           ],
         },
         {
-          group: 'Moroccan & Regional Institutions',
+          group: 'Moroccan Institutions & HCP',
           items: [
-            'High Commission for Planning (HCP): 2024 General Census (RGPH), 2024 Regional Accounts, Morocco in Figures 2026.',
-            'High Commission for Planning: 2020 & 2025 Statistical Yearbooks and youth NEET study.',
+            'hcp_provinces_66130ac0.json: annual ENE provincial rates 2017–2025 (all 9 prefectures/provinces), ENE 2024 annual report, and separate EMO 2026 (Q1/Q3) comparators.',
+            'High Commission for Planning (HCP): 2024 General Census (RGPH), 2024 Regional Accounts, Morocco in Figures 2026, and youth NEET study.',
             'Regional Investment Center (CRI Casablanca-Settat) — Regional Development Program (PDR 2022–2027) and CAESD.',
           ],
         },
         {
-          group: 'World Bank, Law & Press',
+          group: 'World Bank, Law & Limitations',
           items: [
-            "World Bank — Morocco's Jobs Landscape and Economic Update reports (Summer 2026).",
+            "World Bank — Morocco's Jobs Landscape and Economic Update (Summer 2026); State of Dev in Morocco survey.",
             'Legal framework: Moroccan Labor Code (Law 65-99, Articles 66–68) and Personal Data Protection (Law 09-08).',
-            'Policy & press reporting: Maroc.ma, le360, Hespress, Médias24, AvocatLib, TEM Journal.',
+            'Limitations: no causal AI-employment effect identified; ENE (2017–2025) vs EMO 2026 methodological break; ad wording does not prove workplace adoption.',
           ],
         },
       ],
@@ -2123,7 +2125,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'support',
           sectorGroup: 'bpo',
-          label: 'مستشار خدمة الزبناء (المستوى 1) / مركز النداء',
+          label: 'خدمة الزبناء',
           sectorContext: 'CasaNearshore · ~30% تعرض',
           baseExposure: 84,
           beforeAI:
@@ -2142,7 +2144,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'translator',
           sectorGroup: 'bpo',
-          label: 'مترجم مبتدئ / محرر محتوى بترحيل الخدمات',
+          label: 'مترجم',
           sectorContext: 'ترحيل الخدمات · طلب متراجع',
           baseExposure: 86,
           beforeAI:
@@ -2161,7 +2163,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'kpo_kyc',
           sectorGroup: 'bpo',
-          label: 'أخصائي KPO والتحقق من الهوية (KYC) وتدبير النزاعات',
+          label: 'المطابقة وKYC',
           sectorContext: 'CasaNearshore · ارتقاء في القيمة',
           baseExposure: 54,
           beforeAI:
@@ -2180,7 +2182,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'ito_eso',
           sectorGroup: 'bpo',
-          label: 'محلل الدعم المعلوماتي والهندسة المرحّلة (ITO/ESO)',
+          label: 'الدعم المعلوماتي',
           sectorContext: 'CasaNearshore / Technopark · 19 عالمياً',
           baseExposure: 46,
           beforeAI:
@@ -2199,7 +2201,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'teller_entry',
           sectorGroup: 'finance',
-          label: 'موظف شباك بنكي / مدخل معطيات إدارية',
+          label: 'موظف شباك بنكي',
           sectorContext: 'الأبناك والتأمينات · 22% تعرض',
           baseExposure: 85,
           beforeAI:
@@ -2218,7 +2220,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'comptable',
           sectorGroup: 'finance',
-          label: 'محاسب مبتدئ / مكلف بملفات التعويضات والتأمين',
+          label: 'محاسب',
           sectorContext: 'المالية والتأمين (63,3% بالبيضاء)',
           baseExposure: 72,
           beforeAI:
@@ -2237,7 +2239,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'legal_junior',
           sectorGroup: 'finance',
-          label: 'باحث قانوني مبتدئ / مكلف بالمطابقة التنظيمية',
+          label: 'باحث قانوني',
           sectorContext: 'القطب المالي CFC ومكاتب المحاماة',
           baseExposure: 66,
           beforeAI:
@@ -2256,7 +2258,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'risk_aml',
           sectorGroup: 'finance',
-          label: 'محلل مكافحة الاحتيال (AML) ومخاطر ائتمان المقاولات',
+          label: 'محلل المخاطر',
           sectorContext: 'التجاري وفا بنك / الشعبي / CIH / CFC',
           baseExposure: 45,
           beforeAI:
@@ -2275,7 +2277,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'operator_line',
           sectorGroup: 'industry',
-          label: 'عامل على خط الإنتاج / صناعة النسيج',
+          label: 'عامل إنتاج',
           sectorContext: '400 000 عامل · 14–15% تعرض',
           baseExposure: 62,
           beforeAI:
@@ -2294,7 +2296,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'technicien',
           sectorGroup: 'industry',
-          label: 'تقني الصيانة الوقائية بالمصانع',
+          label: 'تقني الصيانة',
           sectorContext: 'الدار البيضاء / النواصر / سطات (57,6%)',
           baseExposure: 35,
           beforeAI:
@@ -2313,7 +2315,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'quality_mes',
           sectorGroup: 'industry',
-          label: 'مهندس جودة / مدمج أنظمة MES (الصناعة 4.0)',
+          label: 'مهندس جودة',
           sectorContext: 'مناولة السيارات والطيران · طلب قوي',
           baseExposure: 34,
           beforeAI:
@@ -2332,7 +2334,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'logistics_port',
           sectorGroup: 'industry',
-          label: 'منسق اللوجستيك وسلاسل التوريد والميناء الذكي',
+          label: 'منسق اللوجستيك',
           sectorContext: 'ميناء الدار البيضاء والمناطق الصناعية',
           baseExposure: 42,
           beforeAI:
@@ -2351,7 +2353,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'dev',
           sectorGroup: 'tech',
-          label: 'مطور برمجيات / Full-Stack',
+          label: 'مطور برمجيات',
           sectorContext: '34,5% من المطورين · 78,3% استعمال يومي',
           baseExposure: 48,
           beforeAI:
@@ -2370,7 +2372,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'data_ai',
           sectorGroup: 'tech',
-          label: 'مهندس البيانات والذكاء الاصطناعي (Data / ML)',
+          label: 'مهندس البيانات والذكاء الاصطناعي',
           sectorContext: 'CFC / الأبناك / الشركات الناشئة · نمو قوي',
           baseExposure: 26,
           beforeAI:
@@ -2389,7 +2391,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'cyber_cloud',
           sectorGroup: 'tech',
-          label: 'أخصائي الأمن السيبراني والحوسبة السحابية',
+          label: 'الأمن السيبراني والسحابة',
           sectorContext: 'الأبناك / CFC / CasaNearshore · خصاص كفاءات',
           baseExposure: 24,
           beforeAI:
@@ -2408,7 +2410,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'marketing_sme',
           sectorGroup: 'sme_hr_youth',
-          label: 'مكلف بالتسويق الرقمي (المقاولات الصغرى والمتوسطة)',
+          label: 'التسويق الرقمي',
           sectorContext: '152 مقاولة بالجهة · محرك نمو',
           baseExposure: 52,
           beforeAI:
@@ -2427,7 +2429,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'hr_training',
           sectorGroup: 'sme_hr_youth',
-          label: 'مكلف بالموارد البشرية والتوظيف والتكوين',
+          label: 'الموارد البشرية',
           sectorContext: 'شركات التكنولوجيا والتكوين بالبيضاء',
           baseExposure: 49,
           beforeAI:
@@ -2446,7 +2448,7 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
         {
           id: 'neet',
           sectorGroup: 'sme_hr_youth',
-          label: 'شاب حامل شهادة / دون شغل أو تكوين (NEET)',
+          label: 'شاب حامل شهادة',
           sectorContext: '2,94 مليون بالمغرب (33,6%)',
           baseExposure: 68,
           beforeAI:
@@ -2493,27 +2495,28 @@ export const TRANSLATIONS: Record<LanguageCode, LocalizedContent> = {
       title: 'المصادر والمراجع',
       groups: [
         {
-          group: 'عروض الشغل المحلية والدراسة العالمية',
+          group: 'قواعد البيانات الجهوية وتدقيق الذكاء الاصطناعي',
           items: [
-            'قاعدة بيانات عروض الشغل المحلية (skills_frequency.csv: قرابة 600 عرض و112 مهارة).',
-            'منظمة العمل الدولية (OIT) — مؤشر التعرض للذكاء الاصطناعي 2025 الذي شمل 427 مهنة.',
-            'دراسة State of Dev in Morocco — استطلاع حول المطورين والاستعمال اليومي للذكاء الاصطناعي.',
+            'demand_today_3ff6fd43.json: قاعدة 4.191 عرض شغل فريد دون تكرار (2025-08-29 ← 2026-12-20)، منها 2.299 بمهارات مستخرجة.',
+            'ai_trend_snapshot_beaf275f.json: رصد 90 يوماً لـ 7.236 ظهوراً مجمّعاً (مدينة × قطاع) و568 إشارة نصية للذكاء الاصطناعي.',
+            'models_lab_ef1a3b30.json: تدقيق 55 حالة إيجابية (الاحتفاظ بـ 39)، انحدار لوجستي L2 (PR-AUC 0,143 مقابل 0,010)، وتجميع KMeans k=2.',
+            'القاعدة المرجعية التاريخية skills_frequency.csv ومؤشر منظمة العمل الدولية 2025 (427 مهنة).',
           ],
         },
         {
-          group: 'المؤسسات المغربية والجهة',
+          group: 'المؤسسات المغربية وHCP',
           items: [
-            'المندوبية السامية للتخطيط (HCP): الإحصاء العام للسكان 2024، الحسابات الجهوية 2024، المغرب بالأرقام 2026.',
-            'المندوبية السامية للتخطيط: النشرات الإحصائية 2020 و2025 ودراسة الشباب دون شغل أو تكوين (NEET).',
+            'hcp_provinces_66130ac0.json: السلاسل السنوية ENE للإقليم والعمالة (2017–2025)، نتائج ENE 2024، ومؤشرات EMO 2026 المنفصلة منهجياً.',
+            'المندوبية السامية للتخطيط (HCP): الإحصاء العام للسكان 2024، الحسابات الجهوية 2024، المغرب بالأرقام 2026، ودراسة NEET.',
             'المركز الجهوي للاستثمار (الدار البيضاء-سطات) — برنامج التنمية الجهوية (2022–2027) وCAESD.',
           ],
         },
         {
-          group: 'البنك الدولي، القانون والإعلام',
+          group: 'البنك الدولي، القانون والحدود المنهجية',
           items: [
-            "تقارير البنك الدولي — Morocco's Jobs Landscape وEconomic Update (صيف 2026).",
+            "تقارير البنك الدولي — Morocco's Jobs Landscape وEconomic Update (صيف 2026)؛ ودراسة State of Dev in Morocco.",
             'الإطار القانوني: مدونة الشغل المغربية (القانون 65-99، المواد 66–68) وحماية المعطيات الشخصية (القانون 09-08).',
-            'تحليلات ومصادر صحفية: Maroc.ma، le360، Hespress، Médias24، AvocatLib، TEM Journal.',
+            'حدود منهجية: لا تثبت البيانات أثراً سببياً؛ اختلاف منهجية ENE وEMO 2026؛ لغة الإعلانات لا تعني بالضرورة تبنياً فعلياً.',
           ],
         },
       ],

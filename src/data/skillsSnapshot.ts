@@ -23,28 +23,28 @@ export const SKILLS_SNAPSHOT_DATA: Record<LanguageCode, SkillsSnapshotCopy> = {
     heading: 'Ce que demandent réellement les recruteurs à Casablanca-Settat',
     kpis: [
       {
-        value: '~600',
-        description: "Offres d'emploi récentes analysées dans la région et au Maroc",
+        value: '4 191',
+        description: "Offres uniques dédupliquées sauvegardées (29/08/2025 → 20/12/2026)",
         tone: 'soft_lang',
       },
       {
-        value: '48,8%',
-        description: "Exigent l'organisation, 1er critère devant la rigueur (41,8%)",
+        value: '91,0% / 19,4%',
+        description: "Présentent un signal de français / d'anglais (7,2% arabe)",
         tone: 'soft_lang',
       },
       {
-        value: '15,8% / 12,3%',
-        description: "Demandent la maîtrise du français et de l'anglais professionnels",
-        tone: 'soft_lang',
+        value: '7,85%',
+        description: "Des 7 236 apparitions groupées (90 j) comportent un signal d'IA",
+        tone: 'tech_ai',
       },
       {
-        value: '9,2%',
-        description: 'Ciblent la comptabilité, en tête des compétences de gestion',
+        value: '2 299',
+        description: 'Offres avec compétences extraites (SAP, SQL, Power BI, Python)',
         tone: 'finance_mgmt',
       },
       {
-        value: '< 1%',
-        description: "Citent l'IA pure, alors que SAP, SQL et Power BI progressent",
+        value: '100%',
+        description: 'Des annonces sauvegardées ne divulguent pas de salaire',
         tone: 'tech_ai',
       },
     ],
@@ -52,7 +52,7 @@ export const SKILLS_SNAPSHOT_DATA: Record<LanguageCode, SkillsSnapshotCopy> = {
     imageAlt:
       'Professionnels à Casablanca-Settat collaborant autour de tableaux de bord et d’outils numériques',
     synthesis:
-      "Sur le terrain, les fondamentaux humains et linguistiques — organisation, rigueur, communication et bilinguisme — dominent encore largement les offres d'emploi à Casablanca-Settat. Toutefois, la diffusion de l'IA dans les entreprises déplace progressivement l'avantage vers les profils capables d'associer ces qualités humaines à la lecture de données (SQL, Power BI), aux logiciels de gestion (SAP, ERP) et à la supervision des assistants IA.",
+      "Sur les 4 191 offres uniques analysées à Casablanca-Settat, les fondamentaux linguistiques (français dans 91,0 % des annonces, anglais dans 19,4 %) et les compétences humaines (communication, organisation, rigueur) restent dominants. Les signaux d'IA représentent 7,85 % des apparitions groupées sur 90 jours (229 mentions d'outillage direct et 339 de culture IA), avec une concentration plus marquée en marketing/contenu (13,72 %) et en logistique/industrie (8,05 %).",
   },
 
   en: {
@@ -60,28 +60,28 @@ export const SKILLS_SNAPSHOT_DATA: Record<LanguageCode, SkillsSnapshotCopy> = {
     heading: 'What Casablanca-Settat employers actually prioritize in job postings',
     kpis: [
       {
-        value: '~600',
-        description: 'Recent job postings analyzed across Casa-Settat & Morocco',
+        value: '4,191',
+        description: 'Deduplicated saved job postings (2025-08-29 → 2026-12-20)',
         tone: 'soft_lang',
       },
       {
-        value: '48.8%',
-        description: 'Require organization, ranking #1 ahead of rigor (41.8%)',
+        value: '91.0% / 19.4%',
+        description: 'Show French / English signals (7.2% Arabic)',
         tone: 'soft_lang',
       },
       {
-        value: '15.8% / 12.3%',
-        description: 'Request French and English workplace proficiency',
-        tone: 'soft_lang',
+        value: '7.85%',
+        description: 'Of 7,236 grouped 90-day appearances contain AI wording',
+        tone: 'tech_ai',
       },
       {
-        value: '9.2%',
-        description: 'Target accounting, leading management & finance skills',
+        value: '2,299',
+        description: 'Skill-tagged postings (SAP, SQL, Power BI, Python)',
         tone: 'finance_mgmt',
       },
       {
-        value: '< 1%',
-        description: 'Explicitly cite pure AI, while SAP, SQL & BI adoption rises',
+        value: '100%',
+        description: 'Of saved postings do not disclose a salary',
         tone: 'tech_ai',
       },
     ],
@@ -89,7 +89,7 @@ export const SKILLS_SNAPSHOT_DATA: Record<LanguageCode, SkillsSnapshotCopy> = {
     imageAlt:
       'Professionals in Casablanca-Settat collaborating around laptops and analytics dashboards',
     synthesis:
-      'Human fundamentals—organization, rigor, communication, and bilingual fluency—still dominate employer demand across Casablanca-Settat job postings. At the same time, accelerating AI adoption is shifting hiring expectations toward professionals who combine these core strengths with data literacy (SQL, Power BI, Tableau), ERP fluency (SAP), and active supervision of AI tools.',
+      'Across 4,191 deduplicated Casablanca-Settat job postings, language expectations (91.0% French, 19.4% English) and human fundamentals (communication, organization, rigor) still anchor employer demand. AI wording appears in 7.85% of 90-day grouped appearances (229 direct-tooling and 339 general-literacy signals), led by Marketing & Content (13.72%) and Logistics & Industry (8.05%).',
   },
 
   ar: {
@@ -97,28 +97,28 @@ export const SKILLS_SNAPSHOT_DATA: Record<LanguageCode, SkillsSnapshotCopy> = {
     heading: 'ما يطلبه المشغلون فعلياً في جهة الدار البيضاء-سطات',
     kpis: [
       {
-        value: '~600',
-        description: 'عرض شغل حديث جرى تحليله في الجهة وعلى الصعيد الوطني',
+        value: '4 191',
+        description: 'عرض شغل فريد دون تكرار محفوظ (2025-08-29 ← 2026-12-20)',
         tone: 'soft_lang',
       },
       {
-        value: '48,8%',
-        description: 'تشترط التنظيم في الصدارة متقدمةً على الدقة (41,8%)',
+        value: '91,0% / 19,4%',
+        description: 'إشارة للغة الفرنسية / الإنجليزية (7,2% العربية)',
         tone: 'soft_lang',
       },
       {
-        value: '15,8% / 12,3%',
-        description: 'تطلب إتقان اللغتين الفرنسية والإنجليزية في بيئة العمل',
-        tone: 'soft_lang',
+        value: '7,85%',
+        description: 'من 7 236 ظهوراً مجمّعاً (90 يوماً) تتضمن إشارة للذكاء الاصطناعي',
+        tone: 'tech_ai',
       },
       {
-        value: '9,2%',
-        description: 'تستهدف المحاسبة في مقدمة مهارات التدبير والمالية',
+        value: '2 299',
+        description: 'عرضاً بمهارات مستخرجة (SAP وSQL وPower BI وPython)',
         tone: 'finance_mgmt',
       },
       {
-        value: '< 1%',
-        description: 'تذكر الذكاء الاصطناعي الخالص مقابل تنامي الطلب على SAP وSQL',
+        value: '100%',
+        description: 'من الإعلانات المحفوظة لا تفصح عن الأجر',
         tone: 'tech_ai',
       },
     ],
@@ -126,6 +126,6 @@ export const SKILLS_SNAPSHOT_DATA: Record<LanguageCode, SkillsSnapshotCopy> = {
     imageAlt:
       'مهنيون بجهة الدار البيضاء-سطات يعملون بشكل مشترك على حواسيب ولوحات قيادة رقمية',
     synthesis:
-      'لا تزال الكفاءات البشرية واللغوية الأساسية — مثل التنظيم والدقة والتواصل وإتقان اللغات — تهيمن على أغلب عروض الشغل في جهة الدار البيضاء-سطات. غير أن توسع استعمال الذكاء الاصطناعي في المقاولات يدفع تدريجياً نحو تفضيل الكفاءات التي تجمع بين هذه الأساسيات وإلمام فعلي بالبيانات (SQL وPower BI) وبرمجيات التسيير (SAP وERP) والإشراف على أدوات الذكاء الاصطناعي.',
+      'ضمن 4.191 عرض شغل موحد بجهة الدار البيضاء-سطات، تواصل اللغات (الفرنسية في 91,0% والإنجليزية في 19,4%) والمهارات السلوكية الأساسية هيمنتها على طلب المشغلين. أما إشارات الذكاء الاصطناعي فتظهر في 7,85% من الظهورات المجمّعة خلال 90 يوماً (229 أداة مباشرة و339 ثقافة عامة)، تتصدرها مهن التسويق والمحتوى (13,72%) واللوجستيك والصناعة (8,05%).',
   },
 };

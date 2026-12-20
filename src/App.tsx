@@ -28,8 +28,14 @@ import { SectorComparisonView } from './components/SectorComparisonView';
 import { SubPageChrome, type DedicatedPageId } from './components/SubPageChrome';
 import { RegionalOverviewMap } from './components/RegionalOverviewMap';
 import { SkillsSnapshotBand } from './components/SkillsSnapshotBand';
+import { AiSignalsPanel } from './components/AiSignalsPanel';
+import { DemandTodayPanel } from './components/DemandTodayPanel';
+import { HcpProvincesPanel } from './components/HcpProvincesPanel';
+import { ModelsLabPanel } from './components/ModelsLabPanel';
 import { REGIONAL_MAP_DATA } from './data/regionalTerritories';
 import { SKILLS_SNAPSHOT_DATA } from './data/skillsSnapshot';
+import { OBSERVATORY_COPY } from './data/observatoryCopy';
+import { useObservatoryDatasets } from './data/observatoryTypes';
 import { SECTOR_MODELS, type SectorId } from './data/sectorModels';
 import {
   TRANSLATIONS,
@@ -147,6 +153,8 @@ export default function App() {
   const [viewMode, setViewMode] = useState<AppViewState>(getViewFromHash);
 
   const t = TRANSLATIONS[lang];
+  const obsCopy = OBSERVATORY_COPY[lang];
+  const observatory = useObservatoryDatasets();
   const sectorModuleData = SECTOR_MODELS[lang];
   const directoryCopy = HOME_DIRECTORY_COPY[lang];
 
@@ -344,6 +352,25 @@ export default function App() {
           })}
         </div>
       </div>
+
+      {observatory.hcpProvinces && (
+        <HcpProvincesPanel data={observatory.hcpProvinces} lang={lang} isDark={isDark} />
+      )}
+
+      {observatory.aiTrends && (
+        <AiSignalsPanel data={observatory.aiTrends} lang={lang} isDark={isDark} />
+      )}
+
+      {observatory.loading && (
+        <p className="rounded-lg border border-[#DCE3EC] bg-white px-4 py-3 text-xs text-[#5B708B] dark:border-[#1E324D] dark:bg-[#0E1F38] dark:text-[#9FB3CA]">
+          {obsCopy.loadingLabel}
+        </p>
+      )}
+      {observatory.error && (
+        <p className="rounded-lg border border-[#C62838]/30 bg-white px-4 py-3 text-xs text-[#C62838] dark:border-[#F05D6B]/30 dark:bg-[#0E1F38] dark:text-[#F05D6B]">
+          {obsCopy.errorLabel} {obsCopy.retryNote}
+        </p>
+      )}
     </section>
   );
 
@@ -437,6 +464,21 @@ export default function App() {
         />
       </div>
     </section>
+
+      {observatory.demandToday && (
+        <DemandTodayPanel data={observatory.demandToday} lang={lang} />
+      )}
+
+      {observatory.loading && (
+        <p className="rounded-lg border border-[#DCE3EC] bg-white px-4 py-3 text-xs text-[#5B708B] dark:border-[#1E324D] dark:bg-[#0E1F38] dark:text-[#9FB3CA]">
+          {obsCopy.loadingLabel}
+        </p>
+      )}
+      {observatory.error && (
+        <p className="rounded-lg border border-[#C62838]/30 bg-white px-4 py-3 text-xs text-[#C62838] dark:border-[#F05D6B]/30 dark:bg-[#0E1F38] dark:text-[#F05D6B]">
+          {obsCopy.errorLabel} {obsCopy.retryNote}
+        </p>
+      )}
     </div>
   );
 
@@ -458,6 +500,21 @@ export default function App() {
       </div>
 
       <ProfileSimulator roles={t.simulatorSection.roles} copy={t.simulatorSection.copy} />
+
+      {observatory.modelsLab && (
+        <ModelsLabPanel data={observatory.modelsLab} lang={lang} isDark={isDark} />
+      )}
+
+      {observatory.loading && (
+        <p className="rounded-lg border border-[#DCE3EC] bg-white px-4 py-3 text-xs text-[#5B708B] dark:border-[#1E324D] dark:bg-[#0E1F38] dark:text-[#9FB3CA]">
+          {obsCopy.loadingLabel}
+        </p>
+      )}
+      {observatory.error && (
+        <p className="rounded-lg border border-[#C62838]/30 bg-white px-4 py-3 text-xs text-[#C62838] dark:border-[#F05D6B]/30 dark:bg-[#0E1F38] dark:text-[#F05D6B]">
+          {obsCopy.errorLabel} {obsCopy.retryNote}
+        </p>
+      )}
     </section>
   );
 
@@ -997,6 +1054,8 @@ export default function App() {
 
               <RegionalOverviewMap
                 copy={REGIONAL_MAP_DATA[lang]}
+                lang={lang}
+                hcpData={observatory.hcpProvinces}
                 onNavigateToSector={handleOpenSector}
               />
 

@@ -1,0 +1,2300 @@
+﻿skill,count,category,job_type
+communication,1089,Soft Skills,Engineering & Industrial
+communication,940,Soft Skills,"Business, Finance & Legal"
+sap,896,Business & Management,"Business, Finance & Legal"
+communication,830,Soft Skills,"Tech, Data & IT"
+communication,821,Soft Skills,Other / Unclassified
+communication,819,Soft Skills,"Sales, Marketing & Communications"
+sap,807,Business & Management,Engineering & Industrial
+english,751,Languages,Engineering & Industrial
+sap,703,Business & Management,Other / Unclassified
+english,642,Languages,"Business, Finance & Legal"
+rigueur,596,Soft Skills,Other / Unclassified
+organisation,594,Soft Skills,Other / Unclassified
+english,531,Languages,"Tech, Data & IT"
+comptabilité,520,Business & Management,"Business, Finance & Legal"
+français,498,Languages,Other / Unclassified
+sap,480,Business & Management,"Operations, Logistics & Supply Chain"
+audit,468,Business & Management,"Business, Finance & Legal"
+sap,426,Business & Management,"Tech, Data & IT"
+english,400,Languages,Other / Unclassified
+communication,380,Soft Skills,"Admin, HR & Customer Support"
+rigueur,377,Soft Skills,"Business, Finance & Legal"
+agile,366,Business & Management,"Tech, Data & IT"
+english,363,Languages,"Operations, Logistics & Supply Chain"
+communication,358,Soft Skills,"Operations, Logistics & Supply Chain"
+Microsoft,358,Other Skills,Engineering & Industrial
+python,355,Programming Languages,"Tech, Data & IT"
+erp,354,Business & Management,"Business, Finance & Legal"
+sql,346,Programming Languages,"Tech, Data & IT"
+esprit d'équipe,344,Soft Skills,Other / Unclassified
+organisation,338,Soft Skills,"Business, Finance & Legal"
+Growth,328,Other Skills,"Sales, Marketing & Communications"
+Growth,325,Other Skills,Engineering & Industrial
+leadership,313,Soft Skills,"Business, Finance & Legal"
+français,306,Languages,"Sales, Marketing & Communications"
+azure,292,Cloud & DevOps,"Tech, Data & IT"
+automation,291,Automation & Workflow,Engineering & Industrial
+Microsoft Azure,283,Technology & Data,"Tech, Data & IT"
+autonomie,270,Soft Skills,Other / Unclassified
+english,270,Languages,"Sales, Marketing & Communications"
+leadership,257,Soft Skills,Engineering & Industrial
+lean,246,Business & Management,Engineering & Industrial
+SAP SuccessFactors,238,Technology & Data,Other / Unclassified
+automation,237,Automation & Workflow,"Tech, Data & IT"
+Growth,235,Other Skills,"Business, Finance & Legal"
+organisation,232,Soft Skills,"Sales, Marketing & Communications"
+Social Media,232,Other Skills,"Sales, Marketing & Communications"
+erp,229,Business & Management,Other / Unclassified
+devops,223,Cloud & DevOps,"Tech, Data & IT"
+microsoft office,220,Business & Management,Engineering & Industrial
+Microsoft,218,Other Skills,"Business, Finance & Legal"
+english,216,Languages,"Admin, HR & Customer Support"
+organisation,213,Soft Skills,"Admin, HR & Customer Support"
+Growth,211,Other Skills,"Tech, Data & IT"
+git,208,Cloud & DevOps,"Tech, Data & IT"
+java,208,Programming Languages,"Tech, Data & IT"
+autonomie,205,Soft Skills,"Sales, Marketing & Communications"
+HRIS,205,Other Skills,"Admin, HR & Customer Support"
+Internship,205,Other Skills,Other / Unclassified
+leadership,205,Soft Skills,"Sales, Marketing & Communications"
+ci/cd,204,Cloud & DevOps,"Tech, Data & IT"
+sap,200,Business & Management,"Sales, Marketing & Communications"
+Internship,198,Other Skills,Engineering & Industrial
+crm,197,Business & Management,"Sales, Marketing & Communications"
+autonomie,195,Soft Skills,"Business, Finance & Legal"
+Informa,188,Other Skills,Other / Unclassified
+rigueur,185,Soft Skills,"Admin, HR & Customer Support"
+AI,184,Data & AI,"Tech, Data & IT"
+Como,182,Other Skills,Other / Unclassified
+Business Development,181,Other Skills,"Sales, Marketing & Communications"
+MX,181,Other Skills,Engineering & Industrial
+Microsoft,177,Other Skills,"Tech, Data & IT"
+Microsoft,176,Other Skills,Other / Unclassified
+power bi,176,Data & AI,"Business, Finance & Legal"
+leadership,175,Soft Skills,Other / Unclassified
+linux,172,Cloud & DevOps,"Tech, Data & IT"
+Microsoft,172,Other Skills,"Operations, Logistics & Supply Chain"
+leadership,171,Soft Skills,"Tech, Data & IT"
+AOS,170,Other Skills,Other / Unclassified
+python,165,Programming Languages,Engineering & Industrial
+docker,164,Cloud & DevOps,"Tech, Data & IT"
+spark,163,Data & AI,Engineering & Industrial
+réactivité,161,Soft Skills,Other / Unclassified
+anglais,160,Languages,Other / Unclassified
+BEM,160,Other Skills,Other / Unclassified
+agile,157,Business & Management,Engineering & Industrial
+aws,157,Cloud & DevOps,"Tech, Data & IT"
+spark,154,Data & AI,"Tech, Data & IT"
+SAP SuccessFactors,152,Technology & Data,Engineering & Industrial
+C++,150,Programming Languages,"Tech, Data & IT"
+AI,149,Data & AI,"Sales, Marketing & Communications"
+anglais,149,Languages,"Sales, Marketing & Communications"
+comptabilité,149,Business & Management,Other / Unclassified
+Microsoft,148,Other Skills,"Sales, Marketing & Communications"
+power bi,147,Data & AI,Other / Unclassified
+rigueur,147,Soft Skills,"Sales, Marketing & Communications"
+sap,147,Business & Management,"Admin, HR & Customer Support"
+.NET,144,Other Skills,"Tech, Data & IT"
+erp,144,Business & Management,Engineering & Industrial
+C#,143,Programming Languages,"Tech, Data & IT"
+Growth,143,Other Skills,"Operations, Logistics & Supply Chain"
+Como,142,Other Skills,Engineering & Industrial
+.NET,138,Other Skills,Other / Unclassified
+automation,137,Automation & Workflow,"Business, Finance & Legal"
+erp,137,Business & Management,"Operations, Logistics & Supply Chain"
+français,137,Languages,"Business, Finance & Legal"
+audit,136,Business & Management,Engineering & Industrial
+agile,135,Business & Management,"Business, Finance & Legal"
+audit,132,Business & Management,Other / Unclassified
+français,129,Languages,"Admin, HR & Customer Support"
+kubernetes,127,Cloud & DevOps,"Tech, Data & IT"
+Growth,126,Other Skills,Other / Unclassified
+esprit d'équipe,125,Soft Skills,"Business, Finance & Legal"
+Growth,123,Other Skills,"Admin, HR & Customer Support"
+Contentful,122,Other Skills,"Sales, Marketing & Communications"
+microsoft office,122,Business & Management,Other / Unclassified
+scrum,121,Business & Management,"Tech, Data & IT"
+six sigma,121,Business & Management,Engineering & Industrial
+HRIS,119,Other Skills,Other / Unclassified
+MATLAB,119,Other Skills,Engineering & Industrial
+sens du service,119,Soft Skills,Other / Unclassified
+angular,116,Web & Frontend,"Tech, Data & IT"
+javascript,116,Programming Languages,"Tech, Data & IT"
+anglais,115,Languages,"Business, Finance & Legal"
+MX,115,Other Skills,"Business, Finance & Legal"
+spark,114,Data & AI,"Business, Finance & Legal"
+Internship,113,Other Skills,"Sales, Marketing & Communications"
+power bi,111,Data & AI,"Tech, Data & IT"
+Machine learning,110,Data & AI,"Tech, Data & IT"
+react,107,Web & Frontend,"Tech, Data & IT"
+Prospecting,106,Other Skills,"Sales, Marketing & Communications"
+python,106,Programming Languages,Other / Unclassified
+css,105,Web & Frontend,"Tech, Data & IT"
+esprit d'analyse,105,Soft Skills,"Business, Finance & Legal"
+Sales Prospecting,105,Other Skills,"Sales, Marketing & Communications"
+fiscalité,104,Business & Management,"Business, Finance & Legal"
+go,103,Programming Languages,"Business, Finance & Legal"
+contrôle de gestion,102,Business & Management,"Business, Finance & Legal"
+esprit d'analyse,102,Soft Skills,Other / Unclassified
+jenkins,101,Cloud & DevOps,"Tech, Data & IT"
+leadership,101,Soft Skills,"Operations, Logistics & Supply Chain"
+microsoft office,101,Business & Management,"Business, Finance & Legal"
+SAP SuccessFactors,101,Technology & Data,"Business, Finance & Legal"
+oracle,100,Databases,"Tech, Data & IT"
+microsoft office,99,Business & Management,"Operations, Logistics & Supply Chain"
+Internship,97,Other Skills,"Tech, Data & IT"
+esprit d'équipe,96,Soft Skills,"Sales, Marketing & Communications"
+microsoft office,96,Business & Management,"Sales, Marketing & Communications"
+AI,95,Data & AI,"Business, Finance & Legal"
+Linkedin,94,Other Skills,"Sales, Marketing & Communications"
+crm,93,Business & Management,Other / Unclassified
+Informa,93,Other Skills,Engineering & Industrial
+leadership,93,Soft Skills,"Admin, HR & Customer Support"
+Internship,91,Other Skills,"Business, Finance & Legal"
+AOS,90,Other Skills,Engineering & Industrial
+communication,90,Soft Skills,"Creative, Media & Design"
+spark,90,Data & AI,"Operations, Logistics & Supply Chain"
+Microsoft,88,Other Skills,"Admin, HR & Customer Support"
+erp,87,Business & Management,"Tech, Data & IT"
+SAP ERP,85,Technology & Data,"Business, Finance & Legal"
+sql server,85,Databases,"Tech, Data & IT"
+arabe,83,Languages,Other / Unclassified
+autonomie,83,Soft Skills,"Admin, HR & Customer Support"
+Front-End,83,Other Skills,"Tech, Data & IT"
+Internship,83,Other Skills,"Operations, Logistics & Supply Chain"
+go,82,Programming Languages,"Sales, Marketing & Communications"
+Customer success,81,Other Skills,"Sales, Marketing & Communications"
+Outreach,81,Other Skills,Engineering & Industrial
+typescript,81,Programming Languages,"Tech, Data & IT"
+E-Commerce,80,Other Skills,"Sales, Marketing & Communications"
+HRIS,80,Other Skills,"Business, Finance & Legal"
+ABAP,79,Other Skills,"Tech, Data & IT"
+AutoCad,79,Other Skills,Engineering & Industrial
+automation,79,Automation & Workflow,Other / Unclassified
+Azure DevOps,77,Technology & Data,"Tech, Data & IT"
+organisation,77,Soft Skills,"Operations, Logistics & Supply Chain"
+esprit d'équipe,76,Soft Skills,"Admin, HR & Customer Support"
+agile,75,Business & Management,Other / Unclassified
+.NET,74,Other Skills,"Sales, Marketing & Communications"
+Centro,74,Other Skills,Other / Unclassified
+github,73,Cloud & DevOps,"Tech, Data & IT"
+html,73,Web & Frontend,"Tech, Data & IT"
+arabe,72,Languages,"Sales, Marketing & Communications"
+go,72,Programming Languages,Engineering & Industrial
+Informa,72,Other Skills,"Tech, Data & IT"
+MX,72,Other Skills,"Operations, Logistics & Supply Chain"
+NoSQL,72,Other Skills,"Tech, Data & IT"
+Adobe,71,Other Skills,"Sales, Marketing & Communications"
+Internship,71,Other Skills,"Admin, HR & Customer Support"
+Social Media,71,Other Skills,"Admin, HR & Customer Support"
+spark,71,Data & AI,Other / Unclassified
+UPS,71,Other Skills,Engineering & Industrial
+BEM,69,Other Skills,Engineering & Industrial
+terraform,69,Cloud & DevOps,"Tech, Data & IT"
+etl,68,Data & AI,"Tech, Data & IT"
+Facebook,68,Other Skills,"Sales, Marketing & Communications"
+Outbound,68,Other Skills,"Sales, Marketing & Communications"
+WhatsApp,67,Other Skills,Other / Unclassified
+C++,66,Programming Languages,Engineering & Industrial
+AOS,65,Other Skills,"Tech, Data & IT"
+MX,65,Other Skills,Other / Unclassified
+Marketing Campaigns,64,Other Skills,"Sales, Marketing & Communications"
+organisation,64,Soft Skills,Engineering & Industrial
+rigueur,64,Soft Skills,"Operations, Logistics & Supply Chain"
+microsoft office,62,Business & Management,"Admin, HR & Customer Support"
+ML,62,Data & AI,"Tech, Data & IT"
+Adobe Creative Suite,61,Other Skills,"Sales, Marketing & Communications"
+C#,61,Programming Languages,Engineering & Industrial
+C++,61,Programming Languages,Other / Unclassified
+french,61,Languages,"Sales, Marketing & Communications"
+lean,61,Business & Management,"Business, Finance & Legal"
+lean,61,Business & Management,Other / Unclassified
+Outbound,61,Other Skills,"Operations, Logistics & Supply Chain"
+anglais,60,Languages,"Admin, HR & Customer Support"
+Back-End,59,Other Skills,"Tech, Data & IT"
+Outreach,59,Other Skills,"Sales, Marketing & Communications"
+Databricks,58,Other Skills,"Tech, Data & IT"
+lean,58,Business & Management,"Operations, Logistics & Supply Chain"
+power bi,58,Data & AI,Engineering & Industrial
+power bi,58,Data & AI,"Operations, Logistics & Supply Chain"
+Simulink,58,Other Skills,Engineering & Industrial
+english,57,Languages,"Creative, Media & Design"
+go,57,Programming Languages,"Tech, Data & IT"
+salesforce,56,Business & Management,"Sales, Marketing & Communications"
+BEM,55,Other Skills,"Tech, Data & IT"
+Canva,55,Other Skills,"Sales, Marketing & Communications"
+Google,55,Other Skills,"Sales, Marketing & Communications"
+rigueur,55,Soft Skills,Engineering & Industrial
+sql,55,Programming Languages,Engineering & Industrial
+ansible,54,Cloud & DevOps,"Tech, Data & IT"
+automation,54,Automation & Workflow,"Sales, Marketing & Communications"
+ci/cd,54,Cloud & DevOps,Engineering & Industrial
+crm,54,Business & Management,"Business, Finance & Legal"
+erp,54,Business & Management,"Sales, Marketing & Communications"
+mongodb,54,Databases,"Tech, Data & IT"
+organisation,54,Soft Skills,"Hospitality, Tourism & Services"
+sql,54,Programming Languages,Other / Unclassified
+power bi,53,Data & AI,"Sales, Marketing & Communications"
+spark,53,Data & AI,"Sales, Marketing & Communications"
+spring,53,Web & Frontend,"Tech, Data & IT"
+Adobe,52,Other Skills,"Creative, Media & Design"
+AI,52,Data & AI,Engineering & Industrial
+Artificial intelligence,51,Data & AI,"Tech, Data & IT"
+Como,51,Other Skills,"Business, Finance & Legal"
+Google,51,Other Skills,"Tech, Data & IT"
+microservices,51,Cloud & DevOps,"Tech, Data & IT"
+Minitab,51,Other Skills,Engineering & Industrial
+MX,50,Other Skills,"Tech, Data & IT"
+réactivité,50,Soft Skills,"Sales, Marketing & Communications"
+AngularJS,49,Other Skills,"Tech, Data & IT"
+audit,49,Business & Management,"Operations, Logistics & Supply Chain"
+.NET,48,Other Skills,"Business, Finance & Legal"
+HRIS,48,Other Skills,Engineering & Industrial
+UPS,48,Other Skills,"Operations, Logistics & Supply Chain"
+Google,47,Other Skills,Other / Unclassified
+UPS,47,Other Skills,"Business, Finance & Legal"
+automation,46,Automation & Workflow,"Operations, Logistics & Supply Chain"
+Contentful,46,Other Skills,"Business, Finance & Legal"
+rigueur,46,Soft Skills,"Hospitality, Tourism & Services"
+SAP ERP,46,Technology & Data,Other / Unclassified
+UPS,46,Other Skills,"Tech, Data & IT"
+AI,45,Data & AI,"Admin, HR & Customer Support"
+gcp,45,Cloud & DevOps,"Tech, Data & IT"
+java,45,Programming Languages,Engineering & Industrial
+kafka,45,Cloud & DevOps,"Tech, Data & IT"
+MATLAB,45,Other Skills,Other / Unclassified
+node.js,45,Web & Frontend,"Tech, Data & IT"
+SAP SuccessFactors,45,Technology & Data,"Sales, Marketing & Communications"
+Social Media,45,Other Skills,"Business, Finance & Legal"
+AutoCad,44,Other Skills,Other / Unclassified
+Call Center,44,Other Skills,"Admin, HR & Customer Support"
+french,44,Languages,"Business, Finance & Legal"
+réactivité,44,Soft Skills,"Admin, HR & Customer Support"
+SAP ERP,44,Technology & Data,"Operations, Logistics & Supply Chain"
+automation,43,Automation & Workflow,"Admin, HR & Customer Support"
+Informa,43,Other Skills,"Business, Finance & Legal"
+sens du service,43,Soft Skills,"Sales, Marketing & Communications"
+SEO,43,Other Skills,"Sales, Marketing & Communications"
+Social Media,43,Other Skills,"Tech, Data & IT"
+WhatsApp,43,Other Skills,"Sales, Marketing & Communications"
+bash,42,Programming Languages,"Tech, Data & IT"
+Bitbucket,42,Other Skills,"Tech, Data & IT"
+Conveyor,42,Other Skills,Engineering & Industrial
+Microsoft Excel,42,Technology & Data,"Business, Finance & Legal"
+scrum,42,Business & Management,"Business, Finance & Legal"
+spring,42,Web & Frontend,Engineering & Industrial
+Adobe Creative Suite,41,Other Skills,"Creative, Media & Design"
+capacité d'analyse,41,Soft Skills,Other / Unclassified
+java,41,Programming Languages,Other / Unclassified
+mysql,41,Databases,"Tech, Data & IT"
+AOS,40,Other Skills,"Business, Finance & Legal"
+crm,40,Business & Management,"Tech, Data & IT"
+anglais,39,Languages,"Tech, Data & IT"
+audit,39,Business & Management,"Tech, Data & IT"
+azure,39,Cloud & DevOps,Engineering & Industrial
+BEM,39,Other Skills,"Business, Finance & Legal"
+erp,39,Business & Management,"Admin, HR & Customer Support"
+go,39,Programming Languages,Other / Unclassified
+organisation,39,Soft Skills,"Tech, Data & IT"
+Outreach,39,Other Skills,"Business, Finance & Legal"
+spring boot,39,Web & Frontend,"Tech, Data & IT"
+Conveyor,38,Other Skills,"Operations, Logistics & Supply Chain"
+git,38,Cloud & DevOps,Engineering & Industrial
+Internship,38,Other Skills,"Creative, Media & Design"
+MATLAB,38,Other Skills,"Tech, Data & IT"
+sap,38,Business & Management,"Creative, Media & Design"
+SAP ERP,38,Technology & Data,"Tech, Data & IT"
+SAP SuccessFactors,38,Technology & Data,"Operations, Logistics & Supply Chain"
+travail en équipe,38,Soft Skills,Other / Unclassified
+Android,37,Other Skills,"Tech, Data & IT"
+autonomie,37,Soft Skills,"Tech, Data & IT"
+business intelligence,37,Data & AI,"Tech, Data & IT"
+HRIS,37,Other Skills,"Tech, Data & IT"
+Social Media,37,Other Skills,Other / Unclassified
+tableau,37,Data & AI,"Tech, Data & IT"
+UML,37,Other Skills,"Tech, Data & IT"
+AI,36,Data & AI,Other / Unclassified
+crm,36,Business & Management,"Admin, HR & Customer Support"
+python,36,Programming Languages,"Business, Finance & Legal"
+Business Development,35,Other Skills,"Business, Finance & Legal"
+IA,35,Data & AI,Other / Unclassified
+NLP,35,Data & AI,"Tech, Data & IT"
+SAP SuccessFactors,35,Technology & Data,"Admin, HR & Customer Support"
+sens du service,35,Soft Skills,"Admin, HR & Customer Support"
+français,34,Languages,"Operations, Logistics & Supply Chain"
+Grafana,34,Other Skills,"Tech, Data & IT"
+leadership,34,Soft Skills,"Hospitality, Tourism & Services"
+vue,34,Web & Frontend,"Tech, Data & IT"
+agile,33,Business & Management,"Sales, Marketing & Communications"
+anglais,33,Languages,"Operations, Logistics & Supply Chain"
+autonomie,33,Soft Skills,Engineering & Industrial
+Branding,33,Other Skills,"Sales, Marketing & Communications"
+Centro,33,Other Skills,Engineering & Industrial
+Cognex,33,Other Skills,Engineering & Industrial
+communication,33,Soft Skills,Education & Training
+Como,33,Other Skills,"Tech, Data & IT"
+Contentful,33,Other Skills,"Tech, Data & IT"
+hadoop,33,Data & AI,"Tech, Data & IT"
+json,33,Web & Frontend,"Tech, Data & IT"
+SAP ABAP,33,Technology & Data,"Tech, Data & IT"
+tableau,33,Data & AI,"Business, Finance & Legal"
+Linkedin,32,Other Skills,"Admin, HR & Customer Support"
+linux,32,Cloud & DevOps,Engineering & Industrial
+Microsoft Azure,32,Technology & Data,Engineering & Industrial
+réactivité,32,Soft Skills,"Operations, Logistics & Supply Chain"
+spark,32,Data & AI,"Admin, HR & Customer Support"
+spring,32,Web & Frontend,Other / Unclassified
+sql,32,Programming Languages,"Business, Finance & Legal"
+ABAP,31,Other Skills,"Business, Finance & Legal"
+Artificial intelligence,31,Data & AI,"Business, Finance & Legal"
+scala,31,Programming Languages,"Tech, Data & IT"
+audit,30,Business & Management,"Admin, HR & Customer Support"
+C#,30,Programming Languages,Other / Unclassified
+Call Center,30,Other Skills,Other / Unclassified
+devops,30,Cloud & DevOps,Engineering & Industrial
+github actions,30,Cloud & DevOps,"Tech, Data & IT"
+java,30,Programming Languages,"Business, Finance & Legal"
+SAP SuccessFactors,30,Technology & Data,"Tech, Data & IT"
+Splunk,30,Other Skills,"Tech, Data & IT"
+.NET,29,Other Skills,Engineering & Industrial
+azure,29,Cloud & DevOps,"Business, Finance & Legal"
+capacité d'analyse,29,Soft Skills,"Business, Finance & Legal"
+deep learning,29,Data & AI,"Tech, Data & IT"
+DSpace,29,Other Skills,Engineering & Industrial
+esprit d'équipe,29,Soft Skills,Engineering & Industrial
+IA,29,Data & AI,"Tech, Data & IT"
+LLM,29,Data & AI,"Tech, Data & IT"
+MX,29,Other Skills,"Admin, HR & Customer Support"
+soap,29,Web & Frontend,"Tech, Data & IT"
+sql,29,Programming Languages,"Operations, Logistics & Supply Chain"
+vue.js,29,Web & Frontend,"Tech, Data & IT"
+agile,28,Business & Management,"Admin, HR & Customer Support"
+analyse financière,28,Business & Management,"Business, Finance & Legal"
+javascript,28,Programming Languages,Engineering & Industrial
+jenkins,28,Cloud & DevOps,Engineering & Industrial
+scrum,28,Business & Management,Engineering & Industrial
+shell,28,Programming Languages,"Tech, Data & IT"
+arabe,27,Languages,"Business, Finance & Legal"
+NumPy,27,Other Skills,"Tech, Data & IT"
+NUnit,27,Other Skills,"Tech, Data & IT"
+Outbound,27,Other Skills,Other / Unclassified
+pytorch,27,Data & AI,"Tech, Data & IT"
+réactivité,27,Soft Skills,"Business, Finance & Legal"
+UPS,27,Other Skills,"Sales, Marketing & Communications"
+.NET,26,Other Skills,"Admin, HR & Customer Support"
+Atlassian Jira,26,Technology & Data,"Tech, Data & IT"
+communication,26,Soft Skills,"Hospitality, Tourism & Services"
+CVS,26,Other Skills,Engineering & Industrial
+français,26,Languages,"Tech, Data & IT"
+lean,26,Business & Management,"Tech, Data & IT"
+Microsoft ASP.NET,26,Other Skills,"Tech, Data & IT"
+Microsoft Azure,26,Technology & Data,"Business, Finance & Legal"
+Microsoft Excel,26,Technology & Data,"Operations, Logistics & Supply Chain"
+Office 365,26,Other Skills,Other / Unclassified
+rigueur,26,Soft Skills,"Tech, Data & IT"
+Simulink,26,Other Skills,"Tech, Data & IT"
+tableau,26,Data & AI,Engineering & Industrial
+tableau,26,Data & AI,Other / Unclassified
+Advertising,25,Other Skills,"Sales, Marketing & Communications"
+apache,25,Cloud & DevOps,"Tech, Data & IT"
+communication,25,Soft Skills,Healthcare & Life Sciences
+Customer success,25,Other Skills,"Admin, HR & Customer Support"
+esprit d'équipe,25,Soft Skills,"Hospitality, Tourism & Services"
+français,25,Languages,Engineering & Industrial
+french,25,Languages,"Admin, HR & Customer Support"
+Generative AI,25,Data & AI,"Tech, Data & IT"
+Google,25,Other Skills,"Business, Finance & Legal"
+Outbound,25,Other Skills,Engineering & Industrial
+SAP ERP,25,Technology & Data,Engineering & Industrial
+Simulink,25,Other Skills,Other / Unclassified
+CATIA,24,Other Skills,Engineering & Industrial
+eCommerce,24,Other Skills,"Sales, Marketing & Communications"
+français,24,Languages,"Hospitality, Tourism & Services"
+french,24,Languages,Other / Unclassified
+HRIS,24,Other Skills,"Sales, Marketing & Communications"
+kanban,24,Business & Management,"Business, Finance & Legal"
+Keyence,24,Other Skills,Engineering & Industrial
+LabVIEW,24,Other Skills,Engineering & Industrial
+réactivité,24,Soft Skills,Engineering & Industrial
+tensorflow,24,Data & AI,"Tech, Data & IT"
+UPS,24,Other Skills,Other / Unclassified
+autonomie,23,Soft Skills,"Operations, Logistics & Supply Chain"
+Business Development,23,Other Skills,"Tech, Data & IT"
+Figma,23,Other Skills,"Creative, Media & Design"
+IA,23,Data & AI,"Business, Finance & Legal"
+IA,23,Data & AI,"Sales, Marketing & Communications"
+Linkedin,23,Other Skills,Other / Unclassified
+Outreach,23,Other Skills,"Operations, Logistics & Supply Chain"
+UML,23,Other Skills,Engineering & Industrial
+VMware,23,Other Skills,"Tech, Data & IT"
+arabe,22,Languages,"Admin, HR & Customer Support"
+aws,22,Cloud & DevOps,"Business, Finance & Legal"
+Customer success,22,Other Skills,"Business, Finance & Legal"
+esprit d'équipe,22,Soft Skills,"Operations, Logistics & Supply Chain"
+google cloud,22,Cloud & DevOps,"Tech, Data & IT"
+kanban,22,Business & Management,Engineering & Industrial
+kotlin,22,Programming Languages,"Tech, Data & IT"
+linux,22,Cloud & DevOps,Other / Unclassified
+Meister,22,Other Skills,Other / Unclassified
+Novi,22,Other Skills,Other / Unclassified
+oracle,22,Databases,Engineering & Industrial
+réactivité,22,Soft Skills,"Hospitality, Tourism & Services"
+scrum,22,Business & Management,Other / Unclassified
+Adobe,21,Other Skills,"Tech, Data & IT"
+Adobe Creative Suite,21,Other Skills,"Tech, Data & IT"
+Advertising,21,Other Skills,"Creative, Media & Design"
+ANSYS,21,Other Skills,Engineering & Industrial
+CVS,21,Other Skills,"Business, Finance & Legal"
+Django,21,Other Skills,"Tech, Data & IT"
+gitlab,21,Cloud & DevOps,"Tech, Data & IT"
+Google Ads,21,Other Skills,"Sales, Marketing & Communications"
+GraphQL,21,Other Skills,"Tech, Data & IT"
+oracle,21,Databases,"Operations, Logistics & Supply Chain"
+Recognize,21,Other Skills,Engineering & Industrial
+SAP S/4HANA,21,Technology & Data,"Business, Finance & Legal"
+Selenium,21,Other Skills,Engineering & Industrial
+sens du service,21,Soft Skills,"Hospitality, Tourism & Services"
+SonarQube,21,Other Skills,"Tech, Data & IT"
+UNIX,21,Other Skills,"Tech, Data & IT"
+Atento,20,Other Skills,Other / Unclassified
+Azure Databricks,20,Technology & Data,"Tech, Data & IT"
+docker,20,Cloud & DevOps,Engineering & Industrial
+go,20,Programming Languages,"Admin, HR & Customer Support"
+go,20,Programming Languages,"Creative, Media & Design"
+Linkedin,20,Other Skills,"Tech, Data & IT"
+pack office,20,Business & Management,"Admin, HR & Customer Support"
+react,20,Web & Frontend,"Business, Finance & Legal"
+react,20,Web & Frontend,Engineering & Industrial
+SAP HANA,20,Technology & Data,"Tech, Data & IT"
+sens du service,20,Soft Skills,"Business, Finance & Legal"
+ServiceNow,20,Other Skills,"Tech, Data & IT"
+tableau,20,Data & AI,"Operations, Logistics & Supply Chain"
+Windchill,20,Other Skills,Engineering & Industrial
+Adobe,19,Other Skills,Other / Unclassified
+Contentful,19,Other Skills,"Admin, HR & Customer Support"
+E-Commerce,19,Other Skills,"Business, Finance & Legal"
+esprit d'analyse,19,Soft Skills,"Sales, Marketing & Communications"
+Hydrogen,19,Other Skills,Engineering & Industrial
+IA,19,Data & AI,Engineering & Industrial
+javascript,19,Programming Languages,"Business, Finance & Legal"
+Microsoft Excel,19,Technology & Data,Engineering & Industrial
+python,19,Programming Languages,"Admin, HR & Customer Support"
+six sigma,19,Business & Management,"Business, Finance & Legal"
+vba,19,Programming Languages,Other / Unclassified
+adaptabilité,18,Soft Skills,"Business, Finance & Legal"
+anglais,18,Languages,Engineering & Industrial
+Branding,18,Other Skills,"Creative, Media & Design"
+business intelligence,18,Data & AI,"Business, Finance & Legal"
+Cisco,18,Other Skills,"Tech, Data & IT"
+comptabilité,18,Business & Management,"Admin, HR & Customer Support"
+contrôle de gestion,18,Business & Management,Other / Unclassified
+devops,18,Cloud & DevOps,"Business, Finance & Legal"
+english,18,Languages,Education & Training
+Facebook,18,Other Skills,Other / Unclassified
+Microsoft Word,18,Other Skills,Engineering & Industrial
+ML,18,Data & AI,Engineering & Industrial
+pack office,18,Business & Management,"Business, Finance & Legal"
+polyvalence,18,Soft Skills,Other / Unclassified
+Power Automate,18,Automation & Workflow,Engineering & Industrial
+Power Automate,18,Automation & Workflow,"Tech, Data & IT"
+salesforce,18,Business & Management,"Business, Finance & Legal"
+anglais,17,Languages,"Hospitality, Tourism & Services"
+api rest,17,Web & Frontend,"Tech, Data & IT"
+Atlassian Jira,17,Technology & Data,Engineering & Industrial
+bilingue,17,Languages,"Admin, HR & Customer Support"
+Bootstrap,17,Other Skills,"Tech, Data & IT"
+Contractor,17,Other Skills,"Sales, Marketing & Communications"
+Demand Generation,17,Other Skills,"Sales, Marketing & Communications"
+esprit d'équipe,17,Soft Skills,"Tech, Data & IT"
+express,17,Web & Frontend,Other / Unclassified
+french,17,Languages,"Operations, Logistics & Supply Chain"
+gestion de projet,17,Business & Management,"Business, Finance & Legal"
+Google Analytics,17,Other Skills,"Sales, Marketing & Communications"
+html,17,Web & Frontend,Other / Unclassified
+Informa,17,Other Skills,"Sales, Marketing & Communications"
+microsoft office,17,Business & Management,"Tech, Data & IT"
+Microsoft Word,17,Other Skills,"Sales, Marketing & Communications"
+postgresql,17,Databases,"Tech, Data & IT"
+rabbitmq,17,Cloud & DevOps,"Tech, Data & IT"
+six sigma,17,Business & Management,"Operations, Logistics & Supply Chain"
+six sigma,17,Business & Management,Other / Unclassified
+Skype,17,Other Skills,"Tech, Data & IT"
+travail en équipe,17,Soft Skills,"Business, Finance & Legal"
+Venda,17,Other Skills,Other / Unclassified
+YouTube,17,Other Skills,"Sales, Marketing & Communications"
+arabic,16,Languages,"Sales, Marketing & Communications"
+AutoCad,16,Other Skills,"Creative, Media & Design"
+Cutover,16,Other Skills,"Business, Finance & Legal"
+go,16,Programming Languages,"Operations, Logistics & Supply Chain"
+modélisation,16,Data & AI,Other / Unclassified
+OMRON,16,Other Skills,Engineering & Industrial
+pack office,16,Business & Management,Other / Unclassified
+Prometheus,16,Other Skills,"Tech, Data & IT"
+Real Estate,16,Other Skills,"Tech, Data & IT"
+Social Media,16,Other Skills,Engineering & Industrial
+tableau,16,Data & AI,"Sales, Marketing & Communications"
+Windows Server,16,Other Skills,"Tech, Data & IT"
+ZK,16,Other Skills,Other / Unclassified
+ABAP,15,Other Skills,Other / Unclassified
+Adobe Photoshop,15,Other Skills,"Creative, Media & Design"
+Azure DevOps,15,Technology & Data,Engineering & Industrial
+Blue Yonder,15,Other Skills,"Operations, Logistics & Supply Chain"
+Branding,15,Other Skills,Other / Unclassified
+Business Development,15,Other Skills,Other / Unclassified
+Contentful,15,Other Skills,Engineering & Industrial
+css,15,Web & Frontend,"Sales, Marketing & Communications"
+devops,15,Cloud & DevOps,Other / Unclassified
+esprit d'analyse,15,Soft Skills,"Admin, HR & Customer Support"
+gestion du stress,15,Soft Skills,Other / Unclassified
+Google Workspace,15,Other Skills,Other / Unclassified
+Gradle,15,Other Skills,"Tech, Data & IT"
+Growth,15,Other Skills,"Creative, Media & Design"
+kanban,15,Business & Management,"Operations, Logistics & Supply Chain"
+kanban,15,Business & Management,"Tech, Data & IT"
+kubernetes,15,Cloud & DevOps,Engineering & Industrial
+Linkedin,15,Other Skills,Engineering & Industrial
+Machine learning,15,Data & AI,Engineering & Industrial
+Methode,15,Other Skills,Other / Unclassified
+Microsoft Excel,15,Technology & Data,"Tech, Data & IT"
+oracle,15,Databases,Other / Unclassified
+pack office,15,Business & Management,"Sales, Marketing & Communications"
+Skype,15,Other Skills,"Sales, Marketing & Communications"
+Ubuntu,15,Other Skills,"Tech, Data & IT"
+UI/UX,15,Other Skills,"Tech, Data & IT"
+vue,15,Web & Frontend,"Business, Finance & Legal"
+adaptabilité,14,Soft Skills,Other / Unclassified
+Adobe InDesign,14,Other Skills,"Creative, Media & Design"
+AOS,14,Other Skills,"Sales, Marketing & Communications"
+Artificial intelligence,14,Data & AI,Other / Unclassified
+Azure SQL,14,Technology & Data,"Tech, Data & IT"
+Branding,14,Other Skills,"Admin, HR & Customer Support"
+CATIA,14,Other Skills,Other / Unclassified
+computer vision,14,Data & AI,"Tech, Data & IT"
+Content Marketing,14,Other Skills,"Sales, Marketing & Communications"
+Contractor,14,Other Skills,Engineering & Industrial
+css,14,Web & Frontend,Engineering & Industrial
+Flask,14,Other Skills,"Tech, Data & IT"
+Front-End,14,Other Skills,"Business, Finance & Legal"
+jQuery,14,Other Skills,"Tech, Data & IT"
+kanban,14,Business & Management,Other / Unclassified
+Machine learning,14,Data & AI,"Business, Finance & Legal"
+Novi,14,Other Skills,Engineering & Industrial
+oracle,14,Databases,"Business, Finance & Legal"
+Power Automate,14,Automation & Workflow,"Business, Finance & Legal"
+salesforce,14,Business & Management,"Tech, Data & IT"
+scikit-learn,14,Data & AI,"Tech, Data & IT"
+spark,14,Data & AI,"Creative, Media & Design"
+Adobe Creative Suite,13,Other Skills,Other / Unclassified
+angular,13,Web & Frontend,Engineering & Industrial
+Artificial intelligence,13,Data & AI,Engineering & Industrial
+aws,13,Cloud & DevOps,Engineering & Industrial
+azure,13,Cloud & DevOps,Other / Unclassified
+bilingue,13,Languages,"Sales, Marketing & Communications"
+capacité d'analyse,13,Soft Skills,"Sales, Marketing & Communications"
+Centro,13,Other Skills,"Business, Finance & Legal"
+comptabilité,13,Business & Management,"Sales, Marketing & Communications"
+E-Commerce,13,Other Skills,Other / Unclassified
+E-Commerce,13,Other Skills,"Tech, Data & IT"
+esprit d'analyse,13,Soft Skills,Engineering & Industrial
+Facebook,13,Other Skills,"Admin, HR & Customer Support"
+gitlab ci,13,Cloud & DevOps,"Tech, Data & IT"
+Google Cloud Platform,13,Technology & Data,"Tech, Data & IT"
+html,13,Web & Frontend,Engineering & Industrial
+IBM AIX,13,Other Skills,"Tech, Data & IT"
+leadership,13,Soft Skills,Healthcare & Life Sciences
+Marketing Campaigns,13,Other Skills,"Business, Finance & Legal"
+Microsoft,13,Other Skills,Education & Training
+Microsoft Azure,13,Technology & Data,Other / Unclassified
+Oracle Database,13,Other Skills,"Tech, Data & IT"
+Outbound,13,Other Skills,"Business, Finance & Legal"
+Outreach,13,Other Skills,"Admin, HR & Customer Support"
+Real Estate,13,Other Skills,Other / Unclassified
+Redux,13,Other Skills,"Tech, Data & IT"
+Sales Enablement,13,Other Skills,"Sales, Marketing & Communications"
+Salto,13,Other Skills,Engineering & Industrial
+SAP Fiori,13,Technology & Data,"Tech, Data & IT"
+sql,13,Programming Languages,"Admin, HR & Customer Support"
+Account Based Marketing,12,Other Skills,"Sales, Marketing & Communications"
+Agorapulse,12,Other Skills,"Tech, Data & IT"
+AI,12,Data & AI,"Operations, Logistics & Supply Chain"
+Android,12,Other Skills,Other / Unclassified
+arabic,12,Languages,"Business, Finance & Legal"
+Atlassian,12,Other Skills,Other / Unclassified
+audit,12,Business & Management,"Sales, Marketing & Communications"
+aws,12,Cloud & DevOps,"Admin, HR & Customer Support"
+azure,12,Cloud & DevOps,"Admin, HR & Customer Support"
+capacité d'analyse,12,Soft Skills,"Admin, HR & Customer Support"
+Centro,12,Other Skills,"Hospitality, Tourism & Services"
+english,12,Languages,Healthcare & Life Sciences
+express,12,Web & Frontend,"Tech, Data & IT"
+Full Time Job,12,Other Skills,"Tech, Data & IT"
+IBM,12,Other Skills,Engineering & Industrial
+IBM,12,Other Skills,"Tech, Data & IT"
+Informa,12,Other Skills,"Operations, Logistics & Supply Chain"
+lean,12,Business & Management,"Admin, HR & Customer Support"
+Microsoft,12,Other Skills,"Creative, Media & Design"
+Microsoft Azure,12,Technology & Data,"Admin, HR & Customer Support"
+Microsoft Excel,12,Technology & Data,Other / Unclassified
+MX,12,Other Skills,"Sales, Marketing & Communications"
+mysql,12,Databases,Engineering & Industrial
+polyvalence,12,Soft Skills,"Business, Finance & Legal"
+Real Estate,12,Other Skills,Engineering & Industrial
+Spring Framework,12,Other Skills,"Tech, Data & IT"
+SuccessFactors,12,Other Skills,"Admin, HR & Customer Support"
+vba,12,Programming Languages,"Business, Finance & Legal"
+Vite,12,Other Skills,Other / Unclassified
+VMware,12,Other Skills,Other / Unclassified
+Amazon Web Services,11,Other Skills,"Tech, Data & IT"
+AOS,11,Other Skills,"Operations, Logistics & Supply Chain"
+Apache Airflow,11,Other Skills,"Tech, Data & IT"
+Atlassian,11,Other Skills,"Tech, Data & IT"
+automation,11,Automation & Workflow,"Creative, Media & Design"
+Back-End,11,Other Skills,"Business, Finance & Legal"
+BEM,11,Other Skills,"Sales, Marketing & Communications"
+Business Development,11,Other Skills,Engineering & Industrial
+ci/cd,11,Cloud & DevOps,"Business, Finance & Legal"
+Como,11,Other Skills,"Operations, Logistics & Supply Chain"
+Como,11,Other Skills,"Sales, Marketing & Communications"
+comptabilité,11,Business & Management,"Operations, Logistics & Supply Chain"
+css,11,Web & Frontend,Other / Unclassified
+DBT,11,Other Skills,"Tech, Data & IT"
+Gerrit,11,Other Skills,"Tech, Data & IT"
+git,11,Cloud & DevOps,Other / Unclassified
+Google,11,Other Skills,"Admin, HR & Customer Support"
+GraphQL,11,Other Skills,"Business, Finance & Legal"
+java,11,Programming Languages,"Admin, HR & Customer Support"
+JDA,11,Other Skills,"Operations, Logistics & Supply Chain"
+JUnit,11,Other Skills,"Tech, Data & IT"
+lean,11,Business & Management,"Sales, Marketing & Communications"
+microsoft office,11,Business & Management,Education & Training
+Microsoft SQL Server,11,Other Skills,"Tech, Data & IT"
+OpenID Connect,11,Other Skills,"Tech, Data & IT"
+organisation,11,Soft Skills,"Creative, Media & Design"
+organisation,11,Soft Skills,Healthcare & Life Sciences
+Recognize,11,Other Skills,Other / Unclassified
+Ruby,11,Programming Languages,"Tech, Data & IT"
+SAP S/4HANA,11,Technology & Data,Other / Unclassified
+spring,11,Web & Frontend,"Operations, Logistics & Supply Chain"
+sql server,11,Databases,Engineering & Industrial
+Windchill,11,Other Skills,Other / Unclassified
+agile,10,Business & Management,"Operations, Logistics & Supply Chain"
+Agorapulse,10,Other Skills,"Admin, HR & Customer Support"
+analyse de données,10,Data & AI,"Business, Finance & Legal"
+AOS,10,Other Skills,"Admin, HR & Customer Support"
+Atlassian Confluence,10,Other Skills,Other / Unclassified
+autonomie,10,Soft Skills,"Hospitality, Tourism & Services"
+BEM,10,Other Skills,"Operations, Logistics & Supply Chain"
+css,10,Web & Frontend,"Creative, Media & Design"
+CVS,10,Other Skills,Other / Unclassified
+Dell,10,Other Skills,"Tech, Data & IT"
+elasticsearch,10,Databases,"Tech, Data & IT"
+etl,10,Data & AI,Engineering & Industrial
+Facebook,10,Other Skills,"Tech, Data & IT"
+french,10,Languages,"Tech, Data & IT"
+Google,10,Other Skills,Engineering & Industrial
+HRIS,10,Other Skills,"Operations, Logistics & Supply Chain"
+html,10,Web & Frontend,"Creative, Media & Design"
+html,10,Web & Frontend,"Sales, Marketing & Communications"
+Informa,10,Other Skills,"Admin, HR & Customer Support"
+Internship,10,Other Skills,Healthcare & Life Sciences
+iOS,10,Other Skills,"Tech, Data & IT"
+Keyence,10,Other Skills,Other / Unclassified
+Metadata,10,Other Skills,"Tech, Data & IT"
+microservices,10,Cloud & DevOps,"Business, Finance & Legal"
+microservices,10,Cloud & DevOps,Engineering & Industrial
+Microsoft.NET,10,Other Skills,"Tech, Data & IT"
+node.js,10,Web & Frontend,"Business, Finance & Legal"
+oracle,10,Databases,"Admin, HR & Customer Support"
+Perl,10,Other Skills,"Tech, Data & IT"
+power bi,10,Data & AI,"Admin, HR & Customer Support"
+Real Estate,10,Other Skills,"Admin, HR & Customer Support"
+Real Estate,10,Other Skills,"Business, Finance & Legal"
+sap,10,Business & Management,Education & Training
+scrum,10,Business & Management,"Admin, HR & Customer Support"
+SEO,10,Other Skills,Other / Unclassified
+soap,10,Web & Frontend,Engineering & Industrial
+Social Media,10,Other Skills,"Creative, Media & Design"
+Svelte,10,Other Skills,"Tech, Data & IT"
+Vite,10,Other Skills,"Tech, Data & IT"
+vue,10,Web & Frontend,"Sales, Marketing & Communications"
+WhatsApp,10,Other Skills,"Admin, HR & Customer Support"
+Adobe Photoshop,9,Other Skills,Other / Unclassified
+Agosto,9,Other Skills,Other / Unclassified
+angular,9,Web & Frontend,"Business, Finance & Legal"
+ANSYS,9,Other Skills,Other / Unclassified
+AppDynamics,9,Other Skills,"Tech, Data & IT"
+Ativo,9,Other Skills,Engineering & Industrial
+Atlassian Jira,9,Technology & Data,Other / Unclassified
+Blue Yonder,9,Other Skills,"Tech, Data & IT"
+business intelligence,9,Data & AI,Other / Unclassified
+Canva,9,Other Skills,Other / Unclassified
+CATIA,9,Other Skills,"Creative, Media & Design"
+Centricity,9,Other Skills,"Business, Finance & Legal"
+crm,9,Business & Management,"Operations, Logistics & Supply Chain"
+CVS,9,Other Skills,"Sales, Marketing & Communications"
+Debian,9,Other Skills,"Tech, Data & IT"
+docker,9,Cloud & DevOps,"Business, Finance & Legal"
+espagnol,9,Languages,"Admin, HR & Customer Support"
+esprit d'analyse,9,Soft Skills,"Operations, Logistics & Supply Chain"
+esprit d'analyse,9,Soft Skills,"Tech, Data & IT"
+express,9,Web & Frontend,"Business, Finance & Legal"
+Facebook,9,Other Skills,"Business, Finance & Legal"
+french,9,Languages,Engineering & Industrial
+gestion de projet,9,Business & Management,Other / Unclassified
+Google Sheets,9,Other Skills,"Sales, Marketing & Communications"
+IBM,9,Other Skills,"Business, Finance & Legal"
+Icinga,9,Other Skills,"Tech, Data & IT"
+leadership,9,Soft Skills,Education & Training
+Linkedin,9,Other Skills,"Business, Finance & Legal"
+linux,9,Cloud & DevOps,"Admin, HR & Customer Support"
+Microsoft 365,9,Other Skills,"Sales, Marketing & Communications"
+Microsoft Power BI,9,Technology & Data,"Business, Finance & Legal"
+Microsoft Power BI,9,Technology & Data,"Tech, Data & IT"
+ML,9,Data & AI,"Business, Finance & Legal"
+ML,9,Data & AI,Other / Unclassified
+New Relic,9,Other Skills,"Tech, Data & IT"
+Office 365,9,Other Skills,"Tech, Data & IT"
+Outbound,9,Other Skills,"Admin, HR & Customer Support"
+php,9,Programming Languages,"Business, Finance & Legal"
+php,9,Programming Languages,"Tech, Data & IT"
+polyvalence,9,Soft Skills,"Sales, Marketing & Communications"
+Postman,9,Other Skills,Engineering & Industrial
+PTC Creo,9,Other Skills,"Creative, Media & Design"
+Recognize,9,Other Skills,"Business, Finance & Legal"
+salesforce,9,Business & Management,Other / Unclassified
+SAP S/4HANA Finance,9,Technology & Data,"Business, Finance & Legal"
+sens du service,9,Soft Skills,"Tech, Data & IT"
+spark,9,Data & AI,Healthcare & Life Sciences
+Splunk,9,Other Skills,Engineering & Industrial
+SuccessFactors,9,Other Skills,"Business, Finance & Legal"
+SuccessFactors,9,Other Skills,Other / Unclassified
+travail en équipe,9,Soft Skills,"Sales, Marketing & Communications"
+Twitter,9,Other Skills,"Sales, Marketing & Communications"
+typescript,9,Programming Languages,Engineering & Industrial
+vba,9,Programming Languages,Engineering & Industrial
+Apache Spark,8,Other Skills,"Tech, Data & IT"
+Artifactory,8,Other Skills,"Tech, Data & IT"
+Artificial intelligence,8,Data & AI,"Admin, HR & Customer Support"
+AutoCad,8,Other Skills,"Business, Finance & Legal"
+azure,8,Cloud & DevOps,"Sales, Marketing & Communications"
+Back-End,8,Other Skills,Engineering & Industrial
+BT,8,Other Skills,Other / Unclassified
+business intelligence,8,Data & AI,Engineering & Industrial
+Centro,8,Other Skills,"Tech, Data & IT"
+Cisco,8,Other Skills,"Admin, HR & Customer Support"
+Claude,8,Data & AI,"Tech, Data & IT"
+DataSphere,8,Other Skills,"Tech, Data & IT"
+E-Commerce,8,Other Skills,"Operations, Logistics & Supply Chain"
+express,8,Web & Frontend,"Sales, Marketing & Communications"
+Facebook,8,Other Skills,Engineering & Industrial
+Front-End,8,Other Skills,Engineering & Industrial
+google cloud,8,Cloud & DevOps,Other / Unclassified
+HubSpot,8,Other Skills,"Sales, Marketing & Communications"
+IBM,8,Other Skills,Other / Unclassified
+json,8,Web & Frontend,Engineering & Industrial
+linux,8,Cloud & DevOps,"Business, Finance & Legal"
+Marketing Campaigns,8,Other Skills,"Tech, Data & IT"
+Martech,8,Other Skills,"Business, Finance & Legal"
+Methode,8,Other Skills,"Business, Finance & Legal"
+Microsoft,8,Other Skills,Healthcare & Life Sciences
+Microsoft 365,8,Other Skills,Engineering & Industrial
+Microsoft Azure,8,Technology & Data,"Sales, Marketing & Communications"
+microsoft office,8,Business & Management,"Creative, Media & Design"
+Microsoft Word,8,Other Skills,"Admin, HR & Customer Support"
+modélisation,8,Data & AI,"Tech, Data & IT"
+Netcore,8,Other Skills,"Tech, Data & IT"
+Outreach,8,Other Skills,Other / Unclassified
+polyvalence,8,Soft Skills,"Admin, HR & Customer Support"
+redis,8,Databases,"Tech, Data & IT"
+Ruby,8,Programming Languages,"Business, Finance & Legal"
+RxJS,8,Other Skills,"Tech, Data & IT"
+SAP GRC,8,Technology & Data,"Business, Finance & Legal"
+SAP GRC,8,Technology & Data,"Tech, Data & IT"
+Sap Solution Manager,8,Technology & Data,"Tech, Data & IT"
+soap,8,Web & Frontend,"Business, Finance & Legal"
+Workstream,8,Other Skills,"Business, Finance & Legal"
+Xamarin,8,Other Skills,"Tech, Data & IT"
+ABAP,7,Other Skills,"Admin, HR & Customer Support"
+adaptabilité,7,Soft Skills,"Admin, HR & Customer Support"
+agile,7,Business & Management,"Creative, Media & Design"
+Agorapulse,7,Other Skills,"Sales, Marketing & Communications"
+AI,7,Data & AI,"Creative, Media & Design"
+analyse financière,7,Business & Management,Other / Unclassified
+Android,7,Other Skills,Engineering & Industrial
+AngularJS,7,Other Skills,"Business, Finance & Legal"
+arabe,7,Languages,"Hospitality, Tourism & Services"
+Artificial intelligence,7,Data & AI,"Sales, Marketing & Communications"
+Atlassian Jira,7,Technology & Data,"Business, Finance & Legal"
+audit,7,Business & Management,"Creative, Media & Design"
+Automation Anywhere,7,Other Skills,Engineering & Industrial
+autonomie,7,Soft Skills,"Creative, Media & Design"
+Call Center,7,Other Skills,Engineering & Industrial
+ci/cd,7,Cloud & DevOps,Other / Unclassified
+commercetools,7,Other Skills,"Business, Finance & Legal"
+crm,7,Business & Management,Engineering & Industrial
+DSpace,7,Other Skills,"Tech, Data & IT"
+E-Commerce,7,Other Skills,"Admin, HR & Customer Support"
+espagnol,7,Languages,"Sales, Marketing & Communications"
+express,7,Web & Frontend,Engineering & Industrial
+Gatsby,7,Other Skills,"Business, Finance & Legal"
+gcp,7,Cloud & DevOps,"Business, Finance & Legal"
+git,7,Cloud & DevOps,"Business, Finance & Legal"
+Glassdoor,7,Other Skills,"Admin, HR & Customer Support"
+Google,7,Other Skills,"Operations, Logistics & Supply Chain"
+Google Sheets,7,Other Skills,"Business, Finance & Legal"
+Google Sheets,7,Other Skills,Other / Unclassified
+Growth,7,Other Skills,Education & Training
+Growth,7,Other Skills,Healthcare & Life Sciences
+Hyperion,7,Other Skills,"Business, Finance & Legal"
+Informatica,7,Other Skills,"Tech, Data & IT"
+J2EE,7,Other Skills,"Tech, Data & IT"
+javascript,7,Programming Languages,Other / Unclassified
+Juniper Networks,7,Other Skills,"Admin, HR & Customer Support"
+kafka,7,Cloud & DevOps,Engineering & Industrial
+LabVIEW,7,Other Skills,Other / Unclassified
+Marketo,7,Other Skills,"Sales, Marketing & Communications"
+Metrics Driven,7,Other Skills,"Business, Finance & Legal"
+Microsoft 365,7,Other Skills,"Tech, Data & IT"
+Microsoft Word,7,Other Skills,"Business, Finance & Legal"
+Next.js,7,Other Skills,"Tech, Data & IT"
+NextGen,7,Other Skills,"Tech, Data & IT"
+Oracle Cloud,7,Technology & Data,"Tech, Data & IT"
+Outreach,7,Other Skills,"Tech, Data & IT"
+php,7,Programming Languages,Engineering & Industrial
+Prometheus,7,Other Skills,Engineering & Industrial
+Prompt engineering,7,Data & AI,"Tech, Data & IT"
+Real Estate,7,Other Skills,"Operations, Logistics & Supply Chain"
+Remix,7,Other Skills,"Business, Finance & Legal"
+réactivité,7,Soft Skills,"Tech, Data & IT"
+salesforce,7,Business & Management,"Admin, HR & Customer Support"
+SAP Financial Accounting,7,Technology & Data,"Business, Finance & Legal"
+SAP Sales,7,Technology & Data,"Business, Finance & Legal"
+SAP Sales,7,Technology & Data,"Sales, Marketing & Communications"
+SAP SuccessFactors,7,Technology & Data,Healthcare & Life Sciences
+Skype,7,Other Skills,Other / Unclassified
+SonarQube,7,Other Skills,Engineering & Industrial
+sql,7,Programming Languages,"Sales, Marketing & Communications"
+SUSE,7,Other Skills,"Tech, Data & IT"
+swift,7,Programming Languages,"Business, Finance & Legal"
+UPS,7,Other Skills,"Admin, HR & Customer Support"
+vba,7,Programming Languages,"Tech, Data & IT"
+Windchill,7,Other Skills,"Creative, Media & Design"
+ABAP,6,Other Skills,Engineering & Industrial
+Adobe,6,Other Skills,"Admin, HR & Customer Support"
+Adobe Illustrator,6,Other Skills,"Sales, Marketing & Communications"
+Adobe Photoshop,6,Other Skills,"Sales, Marketing & Communications"
+Alteryx,6,Other Skills,"Tech, Data & IT"
+analyse de données,6,Data & AI,Other / Unclassified
+Android,6,Other Skills,"Creative, Media & Design"
+anglais,6,Languages,"Creative, Media & Design"
+angular,6,Web & Frontend,Other / Unclassified
+Angular Material,6,Other Skills,"Tech, Data & IT"
+AngularJS,6,Other Skills,Engineering & Industrial
+apache,6,Cloud & DevOps,"Business, Finance & Legal"
+arabe,6,Languages,"Operations, Logistics & Supply Chain"
+Arduino,6,Other Skills,"Tech, Data & IT"
+autonomie,6,Soft Skills,Healthcare & Life Sciences
+aws,6,Cloud & DevOps,Other / Unclassified
+Blockchain,6,Other Skills,"Tech, Data & IT"
+Branding,6,Other Skills,"Business, Finance & Legal"
+BT,6,Other Skills,"Sales, Marketing & Communications"
+capacité d'analyse,6,Soft Skills,"Tech, Data & IT"
+cassandra,6,Databases,"Tech, Data & IT"
+Centricity,6,Other Skills,"Sales, Marketing & Communications"
+COBOL,6,Other Skills,Other / Unclassified
+Continuous Deployment,6,Other Skills,"Tech, Data & IT"
+Contractor,6,Other Skills,"Admin, HR & Customer Support"
+CVS,6,Other Skills,"Creative, Media & Design"
+CVS,6,Other Skills,"Operations, Logistics & Supply Chain"
+Display Marketing,6,Other Skills,"Creative, Media & Design"
+E-Commerce,6,Other Skills,"Creative, Media & Design"
+eCommerce,6,Other Skills,"Business, Finance & Legal"
+espagnol,6,Languages,Other / Unclassified
+Ethereum,6,Other Skills,"Tech, Data & IT"
+express,6,Web & Frontend,"Admin, HR & Customer Support"
+Ext JS,6,Other Skills,"Tech, Data & IT"
+fiscalité,6,Business & Management,Other / Unclassified
+french,6,Languages,"Creative, Media & Design"
+gestion budgétaire,6,Business & Management,"Business, Finance & Legal"
+gestion de projet,6,Business & Management,Engineering & Industrial
+gestion de projet,6,Business & Management,"Sales, Marketing & Communications"
+Gradle,6,Other Skills,Engineering & Industrial
+GraphQL,6,Other Skills,Engineering & Industrial
+html,6,Web & Frontend,"Business, Finance & Legal"
+IA,6,Data & AI,"Admin, HR & Customer Support"
+Juniper Networks,6,Other Skills,"Tech, Data & IT"
+Machine learning,6,Data & AI,Other / Unclassified
+Martech,6,Other Skills,Engineering & Industrial
+MATLAB,6,Other Skills,"Business, Finance & Legal"
+Methode,6,Other Skills,"Sales, Marketing & Communications"
+ML,6,Data & AI,"Admin, HR & Customer Support"
+mongodb,6,Databases,Other / Unclassified
+node.js,6,Web & Frontend,Engineering & Industrial
+OutSystems,6,Other Skills,"Tech, Data & IT"
+php,6,Programming Languages,Other / Unclassified
+Postman,6,Other Skills,"Tech, Data & IT"
+power bi,6,Data & AI,Healthcare & Life Sciences
+PTC Creo,6,Other Skills,Engineering & Industrial
+python,6,Programming Languages,Education & Training
+react,6,Web & Frontend,Other / Unclassified
+rigueur,6,Soft Skills,Healthcare & Life Sciences
+Robot Framework,6,Other Skills,Engineering & Industrial
+Ruby,6,Programming Languages,Engineering & Industrial
+réactivité,6,Soft Skills,"Creative, Media & Design"
+Salto,6,Other Skills,Other / Unclassified
+SAP ABAP,6,Technology & Data,"Business, Finance & Legal"
+SAP ERP,6,Technology & Data,"Sales, Marketing & Communications"
+SAP ERP Central Component (ECC),6,Technology & Data,"Business, Finance & Legal"
+SAP Quality Management,6,Technology & Data,"Tech, Data & IT"
+SAS,6,Other Skills,Engineering & Industrial
+shell,6,Programming Languages,"Admin, HR & Customer Support"
+Shopify,6,Other Skills,"Sales, Marketing & Communications"
+six sigma,6,Business & Management,"Admin, HR & Customer Support"
+Solidity,6,Other Skills,"Tech, Data & IT"
+spring,6,Web & Frontend,"Business, Finance & Legal"
+Support Hero,6,Other Skills,"Admin, HR & Customer Support"
+t-sql,6,Programming Languages,"Tech, Data & IT"
+tableau,6,Data & AI,"Admin, HR & Customer Support"
+Talend,6,Other Skills,"Tech, Data & IT"
+UiPath,6,Other Skills,"Tech, Data & IT"
+Vite,6,Other Skills,"Sales, Marketing & Communications"
+vue,6,Web & Frontend,Other / Unclassified
+WhatsApp,6,Other Skills,"Business, Finance & Legal"
+Windchill,6,Other Skills,"Business, Finance & Legal"
+Workstream,6,Other Skills,"Tech, Data & IT"
+Adobe,5,Other Skills,"Business, Finance & Legal"
+Adobe,5,Other Skills,Engineering & Industrial
+Adobe Creative Suite,5,Other Skills,"Admin, HR & Customer Support"
+Adobe Creative Suite,5,Other Skills,"Business, Finance & Legal"
+Adobe Premiere Pro,5,Other Skills,"Sales, Marketing & Communications"
+Adobe XD,5,Other Skills,"Creative, Media & Design"
+agile,5,Business & Management,Education & Training
+Altium,5,Other Skills,Engineering & Industrial
+analyse de données,5,Data & AI,"Sales, Marketing & Communications"
+analyse de données,5,Data & AI,"Tech, Data & IT"
+Apache Hadoop,5,Other Skills,"Tech, Data & IT"
+Apache Kafka,5,Other Skills,"Tech, Data & IT"
+arabic,5,Languages,"Operations, Logistics & Supply Chain"
+Arduino,5,Other Skills,Other / Unclassified
+Atlassian,5,Other Skills,"Business, Finance & Legal"
+audit,5,Business & Management,"Hospitality, Tourism & Services"
+AutoCad,5,Other Skills,"Operations, Logistics & Supply Chain"
+automation,5,Automation & Workflow,Education & Training
+Azure DevOps,5,Technology & Data,"Business, Finance & Legal"
+Azure Monitor,5,Technology & Data,"Tech, Data & IT"
+bilingue,5,Languages,"Business, Finance & Legal"
+bilingue,5,Languages,Other / Unclassified
+Bitbucket,5,Other Skills,Engineering & Industrial
+Branding,5,Other Skills,"Operations, Logistics & Supply Chain"
+BT,5,Other Skills,"Business, Finance & Legal"
+business intelligence,5,Data & AI,"Sales, Marketing & Communications"
+C++,5,Programming Languages,"Business, Finance & Legal"
+Call Center,5,Other Skills,"Business, Finance & Legal"
+Call Center,5,Other Skills,"Sales, Marketing & Communications"
+capacité d'analyse,5,Soft Skills,Engineering & Industrial
+Citrix,5,Other Skills,"Tech, Data & IT"
+Como,5,Other Skills,"Admin, HR & Customer Support"
+Conceptboard,5,Other Skills,"Tech, Data & IT"
+Contractor,5,Other Skills,Healthcare & Life Sciences
+Copilot,5,Data & AI,"Business, Finance & Legal"
+css,5,Web & Frontend,"Business, Finance & Legal"
+Cutover,5,Other Skills,"Operations, Logistics & Supply Chain"
+Cutover,5,Other Skills,"Tech, Data & IT"
+CVS,5,Other Skills,"Tech, Data & IT"
+elasticsearch,5,Databases,Engineering & Industrial
+Engagez,5,Other Skills,"Business, Finance & Legal"
+erp,5,Business & Management,"Creative, Media & Design"
+esprit d'analyse,5,Soft Skills,"Hospitality, Tourism & Services"
+etl,5,Data & AI,"Business, Finance & Legal"
+express,5,Web & Frontend,"Operations, Logistics & Supply Chain"
+Figma,5,Other Skills,"Sales, Marketing & Communications"
+Front-End,5,Other Skills,"Creative, Media & Design"
+gestion budgétaire,5,Business & Management,Other / Unclassified
+Google,5,Other Skills,Healthcare & Life Sciences
+Google Analytics,5,Other Skills,"Tech, Data & IT"
+google cloud,5,Cloud & DevOps,"Business, Finance & Legal"
+Grafana,5,Other Skills,Engineering & Industrial
+IA,5,Data & AI,"Creative, Media & Design"
+Ionic,5,Other Skills,"Tech, Data & IT"
+jenkins,5,Cloud & DevOps,Other / Unclassified
+json,5,Web & Frontend,Other / Unclassified
+Kinaxis,5,Other Skills,"Operations, Logistics & Supply Chain"
+kubernetes,5,Cloud & DevOps,"Admin, HR & Customer Support"
+kubernetes,5,Cloud & DevOps,"Business, Finance & Legal"
+leadership,5,Soft Skills,"Creative, Media & Design"
+LinkedIn Recruiter,5,Other Skills,"Admin, HR & Customer Support"
+microsoft office,5,Business & Management,Healthcare & Life Sciences
+Microsoft Windows Server,5,Other Skills,"Tech, Data & IT"
+modélisation,5,Data & AI,"Business, Finance & Legal"
+modélisation,5,Data & AI,Engineering & Industrial
+mysql,5,Databases,"Business, Finance & Legal"
+Netezza,5,Other Skills,"Tech, Data & IT"
+node.js,5,Web & Frontend,Other / Unclassified
+Office 365,5,Other Skills,Engineering & Industrial
+OpenSearch,5,Other Skills,"Tech, Data & IT"
+Oracle Enterprise Manager,5,Other Skills,"Tech, Data & IT"
+PrimeNG,5,Other Skills,"Tech, Data & IT"
+Prospecting,5,Other Skills,"Business, Finance & Legal"
+react,5,Web & Frontend,"Sales, Marketing & Communications"
+Recognize,5,Other Skills,"Tech, Data & IT"
+rigueur,5,Soft Skills,"Creative, Media & Design"
+RxJS,5,Other Skills,Engineering & Industrial
+SAP Analytics Cloud,5,Technology & Data,"Tech, Data & IT"
+SAP ERP,5,Technology & Data,"Admin, HR & Customer Support"
+SAP ERP Central Component (ECC),5,Technology & Data,"Tech, Data & IT"
+SAP Hybris,5,Technology & Data,"Tech, Data & IT"
+SAP NetWeaver,5,Technology & Data,"Tech, Data & IT"
+SAS,5,Other Skills,"Business, Finance & Legal"
+SEO,5,Other Skills,"Tech, Data & IT"
+ServiceNow,5,Other Skills,"Business, Finance & Legal"
+shell,5,Programming Languages,Engineering & Industrial
+six sigma,5,Business & Management,"Sales, Marketing & Communications"
+SmartRecruiters,5,Other Skills,"Business, Finance & Legal"
+Tandem,5,Other Skills,Engineering & Industrial
+Teamtailor,5,Other Skills,"Tech, Data & IT"
+terraform,5,Cloud & DevOps,Engineering & Industrial
+travail en équipe,5,Soft Skills,"Operations, Logistics & Supply Chain"
+travail en équipe,5,Soft Skills,"Tech, Data & IT"
+typescript,5,Programming Languages,Other / Unclassified
+UI/UX,5,Other Skills,"Creative, Media & Design"
+Venda,5,Other Skills,"Business, Finance & Legal"
+WhatsApp,5,Other Skills,"Tech, Data & IT"
+Windows Server,5,Other Skills,"Admin, HR & Customer Support"
+WordPress,5,Other Skills,"Sales, Marketing & Communications"
+YouTube,5,Other Skills,Other / Unclassified
+ZK,5,Other Skills,"Operations, Logistics & Supply Chain"
+.NET,4,Other Skills,"Operations, Logistics & Supply Chain"
+ABAP,4,Other Skills,"Operations, Logistics & Supply Chain"
+Adobe,4,Other Skills,Education & Training
+Adobe Creative Suite,4,Other Skills,Education & Training
+Adobe Creative Suite,4,Other Skills,Engineering & Industrial
+ADP,4,Other Skills,"Admin, HR & Customer Support"
+ADP,4,Other Skills,Engineering & Industrial
+Advertising,4,Other Skills,"Business, Finance & Legal"
+Algolia,4,Other Skills,"Tech, Data & IT"
+Alteryx,4,Other Skills,"Business, Finance & Legal"
+Alteryx,4,Other Skills,"Operations, Logistics & Supply Chain"
+Altium,4,Other Skills,"Creative, Media & Design"
+api rest,4,Web & Frontend,Engineering & Industrial
+APS,4,Other Skills,"Tech, Data & IT"
+arabic,4,Languages,"Admin, HR & Customer Support"
+Ativo,4,Other Skills,Other / Unclassified
+AutoCad,4,Other Skills,"Admin, HR & Customer Support"
+AutoCad,4,Other Skills,"Tech, Data & IT"
+Automation Anywhere,4,Other Skills,"Tech, Data & IT"
+Automic,4,Other Skills,"Admin, HR & Customer Support"
+aws,4,Cloud & DevOps,"Sales, Marketing & Communications"
+Azure Synapse Analytics,4,Technology & Data,"Tech, Data & IT"
+BEM,4,Other Skills,"Admin, HR & Customer Support"
+Blockchain,4,Other Skills,"Business, Finance & Legal"
+BMC Remedy,4,Other Skills,"Tech, Data & IT"
+Boomi,4,Other Skills,"Business, Finance & Legal"
+Boomi,4,Other Skills,"Tech, Data & IT"
+Branding,4,Other Skills,"Tech, Data & IT"
+BT,4,Other Skills,Engineering & Industrial
+BT,4,Other Skills,"Tech, Data & IT"
+Bynder,4,Other Skills,"Tech, Data & IT"
+C++,4,Programming Languages,"Creative, Media & Design"
+Canva,4,Other Skills,"Creative, Media & Design"
+ChatGPT,4,Data & AI,Other / Unclassified
+ChatGPT,4,Data & AI,"Sales, Marketing & Communications"
+Cisco,4,Other Skills,"Business, Finance & Legal"
+Cisco,4,Other Skills,Engineering & Industrial
+Claude,4,Data & AI,"Sales, Marketing & Communications"
+commercetools,4,Other Skills,"Tech, Data & IT"
+Como,4,Other Skills,"Hospitality, Tourism & Services"
+comptabilité,4,Business & Management,"Hospitality, Tourism & Services"
+Concur,4,Other Skills,"Business, Finance & Legal"
+Concur,4,Other Skills,"Tech, Data & IT"
+Continuous Deployment,4,Other Skills,Engineering & Industrial
+Contractor,4,Other Skills,Other / Unclassified
+Customer success,4,Other Skills,"Tech, Data & IT"
+CyberArk,4,Other Skills,"Tech, Data & IT"
+DataSphere,4,Other Skills,Other / Unclassified
+deep learning,4,Data & AI,"Business, Finance & Legal"
+Delphi,4,Other Skills,Other / Unclassified
+esprit d'équipe,4,Soft Skills,"Creative, Media & Design"
+Fortinet,4,Other Skills,"Tech, Data & IT"
+Full Time Job,4,Other Skills,"Sales, Marketing & Communications"
+gcp,4,Cloud & DevOps,"Sales, Marketing & Communications"
+gestion de projet,4,Business & Management,"Tech, Data & IT"
+gitlab,4,Cloud & DevOps,Engineering & Industrial
+Glassdoor,4,Other Skills,"Sales, Marketing & Communications"
+Google Kubernetes Engine,4,Technology & Data,"Tech, Data & IT"
+Google Workspace,4,Other Skills,"Admin, HR & Customer Support"
+html,4,Web & Frontend,"Admin, HR & Customer Support"
+IBM Planning Analytics,4,Other Skills,"Business, Finance & Legal"
+Informa,4,Other Skills,"Hospitality, Tourism & Services"
+Internship,4,Other Skills,Education & Training
+J2EE,4,Other Skills,"Business, Finance & Legal"
+javascript,4,Programming Languages,"Creative, Media & Design"
+json,4,Web & Frontend,"Business, Finance & Legal"
+kanban,4,Business & Management,"Admin, HR & Customer Support"
+Kerberos,4,Other Skills,"Tech, Data & IT"
+Kinaxis,4,Other Skills,"Business, Finance & Legal"
+Kronos,4,Other Skills,"Admin, HR & Customer Support"
+Kronos,4,Other Skills,"Business, Finance & Legal"
+kubernetes,4,Cloud & DevOps,Other / Unclassified
+LabVIEW,4,Other Skills,"Business, Finance & Legal"
+LabVIEW,4,Other Skills,"Tech, Data & IT"
+laravel,4,Web & Frontend,"Tech, Data & IT"
+MacOS,4,Other Skills,"Tech, Data & IT"
+Microsoft Dynamics,4,Other Skills,"Business, Finance & Legal"
+Microsoft Excel,4,Technology & Data,"Sales, Marketing & Communications"
+Microsoft PowerPoint,4,Other Skills,Engineering & Industrial
+Microsoft Teams,4,Other Skills,"Operations, Logistics & Supply Chain"
+Microsoft Teams,4,Other Skills,Other / Unclassified
+Microsoft Teams,4,Other Skills,"Sales, Marketing & Communications"
+Microsoft Word,4,Other Skills,"Operations, Logistics & Supply Chain"
+Microsoft Word,4,Other Skills,Other / Unclassified
+MLflow,4,Other Skills,"Tech, Data & IT"
+mysql,4,Databases,Other / Unclassified
+Novi,4,Other Skills,"Tech, Data & IT"
+OMRON,4,Other Skills,Other / Unclassified
+oracle,4,Databases,"Sales, Marketing & Communications"
+Perl,4,Other Skills,Engineering & Industrial
+Pinterest,4,Other Skills,"Sales, Marketing & Communications"
+Planisware,4,Other Skills,Other / Unclassified
+Post-production,4,Engineering & Operations,"Tech, Data & IT"
+ProvenExpert,4,Other Skills,"Sales, Marketing & Communications"
+pytorch,4,Data & AI,Engineering & Industrial
+Recognize,4,Other Skills,"Admin, HR & Customer Support"
+Sales Prospecting,4,Other Skills,"Business, Finance & Legal"
+salesforce,4,Business & Management,Engineering & Industrial
+Salto,4,Other Skills,"Tech, Data & IT"
+sap,4,Business & Management,Healthcare & Life Sciences
+SAP Analytics Cloud,4,Technology & Data,Other / Unclassified
+SAP Cloud Platform,4,Technology & Data,"Tech, Data & IT"
+SAP Controlling,4,Technology & Data,"Business, Finance & Legal"
+SAP CRM,4,Technology & Data,"Sales, Marketing & Communications"
+SAP Fiori,4,Technology & Data,"Admin, HR & Customer Support"
+SAP Fiori,4,Technology & Data,"Business, Finance & Legal"
+SAP S/4HANA,4,Technology & Data,"Tech, Data & IT"
+SAP S/4HANA Finance,4,Technology & Data,Other / Unclassified
+sens du service,4,Soft Skills,Engineering & Industrial
+ServiceNow,4,Other Skills,"Admin, HR & Customer Support"
+ServiceNow,4,Other Skills,Other / Unclassified
+Shopify,4,Other Skills,"Business, Finance & Legal"
+six sigma,4,Business & Management,"Tech, Data & IT"
+Skype,4,Other Skills,"Operations, Logistics & Supply Chain"
+Snowflake,4,Other Skills,"Tech, Data & IT"
+Social Media,4,Other Skills,"Operations, Logistics & Supply Chain"
+SQLite,4,Databases,Other / Unclassified
+Tableau Prep,4,Technology & Data,"Tech, Data & IT"
+tensorflow,4,Data & AI,Engineering & Industrial
+travail en équipe,4,Soft Skills,"Admin, HR & Customer Support"
+Twitter,4,Other Skills,"Tech, Data & IT"
+typescript,4,Programming Languages,"Business, Finance & Legal"
+UKG,4,Other Skills,"Admin, HR & Customer Support"
+UNIX,4,Other Skills,"Admin, HR & Customer Support"
+UNIX,4,Other Skills,Engineering & Industrial
+vba,4,Programming Languages,"Operations, Logistics & Supply Chain"
+Vercel,4,Other Skills,"Tech, Data & IT"
+Vite,4,Other Skills,"Business, Finance & Legal"
+VMware ESXi,4,Other Skills,"Tech, Data & IT"
+Vodafone,4,Other Skills,"Business, Finance & Legal"
+vue,4,Web & Frontend,Engineering & Industrial
+Webpack,4,Other Skills,"Tech, Data & IT"
+WebStorm,4,Other Skills,"Tech, Data & IT"
+Windchill,4,Other Skills,"Tech, Data & IT"
+Windows Server,4,Other Skills,"Business, Finance & Legal"
+Windows Server,4,Other Skills,Engineering & Industrial
+Workstream,4,Other Skills,"Admin, HR & Customer Support"
+Zoom,4,Other Skills,"Business, Finance & Legal"
+adaptabilité,3,Soft Skills,"Tech, Data & IT"
+Adobe After Effects,3,Other Skills,"Creative, Media & Design"
+Adobe Photoshop,3,Other Skills,"Tech, Data & IT"
+Adobe Premiere Pro,3,Other Skills,"Creative, Media & Design"
+ADP,3,Other Skills,"Business, Finance & Legal"
+Advertising,3,Other Skills,"Tech, Data & IT"
+AI,3,Data & AI,"Hospitality, Tourism & Services"
+Altium,3,Other Skills,"Business, Finance & Legal"
+analyse de données,3,Data & AI,"Admin, HR & Customer Support"
+analyse de données,3,Data & AI,"Operations, Logistics & Supply Chain"
+ansible,3,Cloud & DevOps,"Admin, HR & Customer Support"
+ansible,3,Cloud & DevOps,Engineering & Industrial
+apache,3,Cloud & DevOps,Other / Unclassified
+APS,3,Other Skills,"Business, Finance & Legal"
+arabe,3,Languages,"Tech, Data & IT"
+Arduino,3,Other Skills,Engineering & Industrial
+Artificial intelligence,3,Data & AI,"Hospitality, Tourism & Services"
+audit,3,Business & Management,Education & Training
+audit,3,Business & Management,Healthcare & Life Sciences
+Autodesk,3,Other Skills,Other / Unclassified
+Axure,3,Other Skills,"Creative, Media & Design"
+Azure Pipelines,3,Technology & Data,"Tech, Data & IT"
+bash,3,Programming Languages,Engineering & Industrial
+bash,3,Programming Languages,Other / Unclassified
+BEM,3,Other Skills,"Hospitality, Tourism & Services"
+Borlabs Cookie,3,Other Skills,"Tech, Data & IT"
+Boundary,3,Other Skills,Engineering & Industrial
+BT,3,Other Skills,"Admin, HR & Customer Support"
+C,3,Other Skills,"Tech, Data & IT"
+Call Center,3,Other Skills,Education & Training
+Canva,3,Other Skills,"Business, Finance & Legal"
+Carta,3,Other Skills,Other / Unclassified
+Celonis,3,Other Skills,Engineering & Industrial
+Centro,3,Other Skills,Education & Training
+ChatGPT,3,Data & AI,"Tech, Data & IT"
+Cisco Catalyst,3,Other Skills,"Tech, Data & IT"
+Cloudera,3,Other Skills,"Tech, Data & IT"
+Cognex,3,Other Skills,"Tech, Data & IT"
+Cognigy,3,Other Skills,Other / Unclassified
+Como,3,Other Skills,Education & Training
+computer vision,3,Data & AI,"Business, Finance & Legal"
+Conceptboard,3,Other Skills,"Sales, Marketing & Communications"
+Contentful,3,Other Skills,"Creative, Media & Design"
+Continuous Deployment,3,Other Skills,Healthcare & Life Sciences
+contrôle de gestion,3,Business & Management,"Admin, HR & Customer Support"
+Copilot,3,Data & AI,Engineering & Industrial
+Copywriter,3,Other Skills,"Sales, Marketing & Communications"
+Customer success,3,Other Skills,Engineering & Industrial
+Cutover,3,Other Skills,"Sales, Marketing & Communications"
+DataWeave,3,Other Skills,Engineering & Industrial
+deep learning,3,Data & AI,Other / Unclassified
+Demandbase,3,Other Skills,"Sales, Marketing & Communications"
+docker,3,Cloud & DevOps,Other / Unclassified
+E-Commerce,3,Other Skills,"Hospitality, Tourism & Services"
+eCommerce,3,Other Skills,"Admin, HR & Customer Support"
+eCommerce,3,Other Skills,"Tech, Data & IT"
+Engagez,3,Other Skills,"Sales, Marketing & Communications"
+erp,3,Business & Management,Education & Training
+erp,3,Business & Management,"Hospitality, Tourism & Services"
+esprit d'équipe,3,Soft Skills,Healthcare & Life Sciences
+Ethers,3,Other Skills,"Tech, Data & IT"
+etl,3,Data & AI,Other / Unclassified
+Facebook,3,Other Skills,"Creative, Media & Design"
+Facebook,3,Other Skills,"Operations, Logistics & Supply Chain"
+Figma,3,Other Skills,"Tech, Data & IT"
+fiscalité,3,Business & Management,Engineering & Industrial
+fiscalité,3,Business & Management,"Sales, Marketing & Communications"
+français,3,Languages,Healthcare & Life Sciences
+Full Time Job,3,Other Skills,"Admin, HR & Customer Support"
+Full Time Job,3,Other Skills,"Business, Finance & Legal"
+Gatsby,3,Other Skills,Engineering & Industrial
+gcp,3,Cloud & DevOps,"Admin, HR & Customer Support"
+Generative AI,3,Data & AI,"Business, Finance & Legal"
+Gerrit,3,Other Skills,Engineering & Industrial
+gestion de projet,3,Business & Management,"Admin, HR & Customer Support"
+gestion du stress,3,Soft Skills,"Admin, HR & Customer Support"
+gestion du stress,3,Soft Skills,"Hospitality, Tourism & Services"
+git,3,Cloud & DevOps,"Sales, Marketing & Communications"
+github,3,Cloud & DevOps,Engineering & Industrial
+github actions,3,Cloud & DevOps,Engineering & Industrial
+go,3,Programming Languages,Healthcare & Life Sciences
+Google AdWords,3,Other Skills,"Sales, Marketing & Communications"
+google cloud,3,Cloud & DevOps,Engineering & Industrial
+gRPC,3,Other Skills,Engineering & Industrial
+gRPC,3,Other Skills,"Tech, Data & IT"
+hadoop,3,Data & AI,Engineering & Industrial
+HRIS,3,Other Skills,"Creative, Media & Design"
+html,3,Web & Frontend,Education & Training
+html,3,Web & Frontend,"Operations, Logistics & Supply Chain"
+HubSpot,3,Other Skills,Other / Unclassified
+Hydrogen,3,Other Skills,"Business, Finance & Legal"
+Hydrogen,3,Other Skills,"Operations, Logistics & Supply Chain"
+IIS,3,Other Skills,Engineering & Industrial
+Informatica,3,Other Skills,Other / Unclassified
+iOS,3,Other Skills,"Creative, Media & Design"
+javascript,3,Programming Languages,"Admin, HR & Customer Support"
+JBoss,3,Other Skills,"Tech, Data & IT"
+Jupyter,3,Other Skills,"Tech, Data & IT"
+Keyence,3,Other Skills,"Tech, Data & IT"
+Kinaxis,3,Other Skills,"Tech, Data & IT"
+kotlin,3,Programming Languages,Other / Unclassified
+Leadfeeder,3,Other Skills,"Tech, Data & IT"
+Linkedin,3,Other Skills,"Operations, Logistics & Supply Chain"
+LinkedIn Sales Navigator,3,Other Skills,"Sales, Marketing & Communications"
+Lucene,3,Other Skills,"Tech, Data & IT"
+Machine learning,3,Data & AI,"Admin, HR & Customer Support"
+mariadb,3,Databases,"Business, Finance & Legal"
+mariadb,3,Databases,"Tech, Data & IT"
+MATLAB,3,Other Skills,"Creative, Media & Design"
+Meister,3,Other Skills,Engineering & Industrial
+Methode,3,Other Skills,Engineering & Industrial
+Metrics Driven,3,Other Skills,"Sales, Marketing & Communications"
+Microsoft Advertising,3,Other Skills,"Tech, Data & IT"
+Microsoft Dynamics,3,Other Skills,Other / Unclassified
+Microsoft Excel,3,Technology & Data,"Admin, HR & Customer Support"
+Microsoft Intune,3,Other Skills,"Business, Finance & Legal"
+Microsoft Outlook,3,Other Skills,Engineering & Industrial
+Microsoft PowerPoint,3,Other Skills,"Sales, Marketing & Communications"
+Microsoft SignalR,3,Other Skills,"Tech, Data & IT"
+Microsoft System Center,3,Other Skills,"Tech, Data & IT"
+Microsoft Teams,3,Other Skills,"Creative, Media & Design"
+Midjourney,3,Data & AI,"Tech, Data & IT"
+Minitab,3,Other Skills,Other / Unclassified
+ML,3,Data & AI,"Sales, Marketing & Communications"
+MobX,3,Other Skills,"Tech, Data & IT"
+mongodb,3,Databases,Engineering & Industrial
+MuleSoft Anypoint Platform,3,Other Skills,Engineering & Industrial
+n8n,3,Automation & Workflow,"Business, Finance & Legal"
+n8n,3,Automation & Workflow,"Tech, Data & IT"
+National Instruments,3,Other Skills,Engineering & Industrial
+National Instruments,3,Other Skills,Other / Unclassified
+NetSuite,3,Other Skills,Engineering & Industrial
+NoSQL,3,Other Skills,Other / Unclassified
+Objective-C,3,Other Skills,"Admin, HR & Customer Support"
+Office 365,3,Other Skills,"Business, Finance & Legal"
+Okta,3,Other Skills,"Tech, Data & IT"
+Oracle Database,3,Other Skills,"Admin, HR & Customer Support"
+Outbound,3,Other Skills,"Tech, Data & IT"
+Perl,3,Other Skills,Other / Unclassified
+PFS,3,Other Skills,"Operations, Logistics & Supply Chain"
+php,3,Programming Languages,"Admin, HR & Customer Support"
+postgresql,3,Databases,Engineering & Industrial
+Power Automate,3,Automation & Workflow,Other / Unclassified
+PTC Windchill,3,Other Skills,Engineering & Industrial
+PWA,3,Other Skills,Engineering & Industrial
+python,3,Programming Languages,"Sales, Marketing & Communications"
+pytorch,3,Data & AI,"Admin, HR & Customer Support"
+pytorch,3,Data & AI,Other / Unclassified
+Ranorex,3,Other Skills,Engineering & Industrial
+react,3,Web & Frontend,"Operations, Logistics & Supply Chain"
+React Native,3,Other Skills,"Tech, Data & IT"
+Recognize,3,Other Skills,"Operations, Logistics & Supply Chain"
+Recognize,3,Other Skills,"Sales, Marketing & Communications"
+redis,3,Databases,"Business, Finance & Legal"
+redis,3,Databases,Engineering & Industrial
+Remix,3,Other Skills,Engineering & Industrial
+Ruby,3,Programming Languages,"Admin, HR & Customer Support"
+salesforce,3,Business & Management,"Operations, Logistics & Supply Chain"
+Salto,3,Other Skills,"Business, Finance & Legal"
+Salto,3,Other Skills,"Operations, Logistics & Supply Chain"
+sap,3,Business & Management,"Hospitality, Tourism & Services"
+SAP ABAP,3,Technology & Data,Engineering & Industrial
+SAP ABAP,3,Technology & Data,Other / Unclassified
+SAP Business Warehouse,3,Technology & Data,"Business, Finance & Legal"
+SAP HANA,3,Technology & Data,"Business, Finance & Legal"
+SAP S/4HANA Finance,3,Technology & Data,"Tech, Data & IT"
+SAP Sales,3,Technology & Data,"Admin, HR & Customer Support"
+Sap Solution Manager,3,Technology & Data,"Business, Finance & Legal"
+scikit-learn,3,Data & AI,"Admin, HR & Customer Support"
+scrum,3,Business & Management,"Sales, Marketing & Communications"
+SEMrush,3,Other Skills,"Sales, Marketing & Communications"
+SEO,3,Other Skills,"Business, Finance & Legal"
+shell,3,Programming Languages,"Operations, Logistics & Supply Chain"
+soap,3,Web & Frontend,Other / Unclassified
+Solr,3,Other Skills,"Tech, Data & IT"
+spring,3,Web & Frontend,"Admin, HR & Customer Support"
+spring boot,3,Web & Frontend,"Business, Finance & Legal"
+sql server,3,Databases,"Admin, HR & Customer Support"
+sql server,3,Databases,"Business, Finance & Legal"
+sql server,3,Databases,Other / Unclassified
+SQLite,3,Databases,"Tech, Data & IT"
+Stata,3,Other Skills,Other / Unclassified
+swift,3,Programming Languages,"Admin, HR & Customer Support"
+swift,3,Programming Languages,Engineering & Industrial
+Swimlane,3,Other Skills,"Business, Finance & Legal"
+Teamtailor,3,Other Skills,"Admin, HR & Customer Support"
+Teamtailor,3,Other Skills,"Sales, Marketing & Communications"
+tensorflow,3,Data & AI,"Admin, HR & Customer Support"
+UI/UX,3,Other Skills,Other / Unclassified
+UiPath,3,Other Skills,"Business, Finance & Legal"
+UiPath,3,Other Skills,Engineering & Industrial
+UML,3,Other Skills,Other / Unclassified
+Unity3D,3,Other Skills,"Creative, Media & Design"
+UPS,3,Other Skills,Healthcare & Life Sciences
+vba,3,Programming Languages,"Sales, Marketing & Communications"
+Wonderlic,3,Other Skills,Engineering & Industrial
+Workday Payroll,3,Other Skills,"Business, Finance & Legal"
+XSLT,3,Other Skills,"Business, Finance & Legal"
+ZK,3,Other Skills,Engineering & Industrial
+Zoom,3,Other Skills,Engineering & Industrial
+Zuora,3,Other Skills,Engineering & Industrial
+.NET,2,Other Skills,Healthcare & Life Sciences
+.NET,2,Other Skills,"Hospitality, Tourism & Services"
+1Password,2,Other Skills,"Tech, Data & IT"
+adaptabilité,2,Soft Skills,Engineering & Industrial
+adaptabilité,2,Soft Skills,"Sales, Marketing & Communications"
+Adecco,2,Other Skills,Other / Unclassified
+Adobe Captivate,2,Other Skills,Education & Training
+Adobe Illustrator,2,Other Skills,"Creative, Media & Design"
+Adobe Illustrator,2,Other Skills,Engineering & Industrial
+Adobe Illustrator,2,Other Skills,Other / Unclassified
+Adobe InDesign,2,Other Skills,Engineering & Industrial
+Adobe InDesign,2,Other Skills,Other / Unclassified
+Adobe InDesign,2,Other Skills,"Sales, Marketing & Communications"
+Ahrefs,2,Other Skills,"Sales, Marketing & Communications"
+AI,2,Data & AI,Education & Training
+Alteryx,2,Other Skills,Engineering & Industrial
+analyse financière,2,Business & Management,"Admin, HR & Customer Support"
+Android,2,Other Skills,"Business, Finance & Legal"
+Android,2,Other Skills,"Sales, Marketing & Communications"
+angular,2,Web & Frontend,Education & Training
+AngularJS,2,Other Skills,Other / Unclassified
+ANSYS,2,Other Skills,"Admin, HR & Customer Support"
+ANSYS,2,Other Skills,"Creative, Media & Design"
+apache,2,Cloud & DevOps,Engineering & Industrial
+Apache Tomcat,2,Other Skills,"Business, Finance & Legal"
+api rest,2,Web & Frontend,"Operations, Logistics & Supply Chain"
+AppDynamics,2,Other Skills,Engineering & Industrial
+Appium,2,Other Skills,Engineering & Industrial
+APS,2,Other Skills,Engineering & Industrial
+arabe,2,Languages,Engineering & Industrial
+arabic,2,Languages,Other / Unclassified
+arabic,2,Languages,"Tech, Data & IT"
+Ativo,2,Other Skills,"Operations, Logistics & Supply Chain"
+Ativo,2,Other Skills,"Tech, Data & IT"
+Atlassian,2,Other Skills,Engineering & Industrial
+AutoCad,2,Other Skills,"Sales, Marketing & Communications"
+Autodesk,2,Other Skills,"Creative, Media & Design"
+Autodesk,2,Other Skills,Engineering & Industrial
+Automation Anywhere,2,Other Skills,"Operations, Logistics & Supply Chain"
+Automation Anywhere,2,Other Skills,Other / Unclassified
+AWS IoT,2,Technology & Data,Other / Unclassified
+Azure DevOps,2,Technology & Data,Other / Unclassified
+Back-End,2,Other Skills,"Admin, HR & Customer Support"
+Back-End,2,Other Skills,"Sales, Marketing & Communications"
+Bitbucket,2,Other Skills,"Business, Finance & Legal"
+Bizzabo,2,Other Skills,"Sales, Marketing & Communications"
+Blazor,2,Other Skills,"Tech, Data & IT"
+Blue Yonder,2,Other Skills,"Business, Finance & Legal"
+Borlabs Cookie,2,Other Skills,"Sales, Marketing & Communications"
+Business Development,2,Other Skills,"Admin, HR & Customer Support"
+business intelligence,2,Data & AI,"Admin, HR & Customer Support"
+C#,2,Programming Languages,"Business, Finance & Legal"
+C++,2,Programming Languages,"Sales, Marketing & Communications"
+capacité d'analyse,2,Soft Skills,"Operations, Logistics & Supply Chain"
+CATIA,2,Other Skills,"Tech, Data & IT"
+Centricity,2,Other Skills,"Operations, Logistics & Supply Chain"
+Centricity,2,Other Skills,Other / Unclassified
+Centro,2,Other Skills,"Sales, Marketing & Communications"
+ci/cd,2,Cloud & DevOps,Education & Training
+CircleCI,2,Other Skills,Education & Training
+Cisco,2,Other Skills,Other / Unclassified
+Cisco,2,Other Skills,"Sales, Marketing & Communications"
+Cisco Nexus,2,Other Skills,"Tech, Data & IT"
+Claude,2,Data & AI,"Business, Finance & Legal"
+Claude,2,Data & AI,Other / Unclassified
+Cloudflare,2,Other Skills,"Tech, Data & IT"
+COBOL,2,Other Skills,Engineering & Industrial
+COBOL,2,Other Skills,"Tech, Data & IT"
+Cogent Communications,2,Other Skills,Engineering & Industrial
+Cognex,2,Other Skills,Other / Unclassified
+Cognigy,2,Other Skills,"Tech, Data & IT"
+Commvault,2,Other Skills,"Admin, HR & Customer Support"
+Como,2,Other Skills,"Creative, Media & Design"
+comptabilité,2,Business & Management,Engineering & Industrial
+computer vision,2,Data & AI,Engineering & Industrial
+computer vision,2,Data & AI,Other / Unclassified
+Conceptboard,2,Other Skills,"Business, Finance & Legal"
+Contentful,2,Other Skills,Education & Training
+Contentful,2,Other Skills,"Operations, Logistics & Supply Chain"
+Contentstack,2,Other Skills,Education & Training
+Continuous Deployment,2,Other Skills,"Business, Finance & Legal"
+Contractor,2,Other Skills,"Business, Finance & Legal"
+Contractor,2,Other Skills,"Tech, Data & IT"
+contrôle de gestion,2,Business & Management,"Tech, Data & IT"
+Conveyor,2,Other Skills,"Business, Finance & Legal"
+Copilot,2,Data & AI,"Tech, Data & IT"
+Copywriter,2,Other Skills,"Creative, Media & Design"
+Coupa,2,Other Skills,"Admin, HR & Customer Support"
+Coupa,2,Other Skills,"Business, Finance & Legal"
+crm,2,Business & Management,"Creative, Media & Design"
+Cropping,2,Other Skills,"Sales, Marketing & Communications"
+css,2,Web & Frontend,"Admin, HR & Customer Support"
+CVS,2,Other Skills,"Admin, HR & Customer Support"
+Databricks,2,Other Skills,Other / Unclassified
+Dataiku,2,Other Skills,"Tech, Data & IT"
+DataSphere,2,Other Skills,"Business, Finance & Legal"
+Dell,2,Other Skills,"Sales, Marketing & Communications"
+devops,2,Cloud & DevOps,"Admin, HR & Customer Support"
+devops,2,Cloud & DevOps,Education & Training
+DHL,2,Other Skills,"Business, Finance & Legal"
+DHL,2,Other Skills,Other / Unclassified
+Display Marketing,2,Other Skills,"Sales, Marketing & Communications"
+Django,2,Other Skills,Other / Unclassified
+Drupal,2,Other Skills,Education & Training
+DSpace,2,Other Skills,"Business, Finance & Legal"
+DSpace,2,Other Skills,Other / Unclassified
+Dynatrace,2,Other Skills,"Tech, Data & IT"
+eCommerce,2,Other Skills,"Operations, Logistics & Supply Chain"
+eCommerce,2,Other Skills,Other / Unclassified
+Edenred,2,Other Skills,Other / Unclassified
+EMC NetWorker,2,Other Skills,"Admin, HR & Customer Support"
+espagnol,2,Languages,Engineering & Industrial
+esprit d'analyse,2,Soft Skills,Healthcare & Life Sciences
+etl,2,Data & AI,"Admin, HR & Customer Support"
+Facebook Ads,2,Other Skills,"Sales, Marketing & Communications"
+Figma,2,Other Skills,"Business, Finance & Legal"
+Firebase,2,Other Skills,"Tech, Data & IT"
+Fortinet,2,Other Skills,"Business, Finance & Legal"
+Fortinet,2,Other Skills,Engineering & Industrial
+français,2,Languages,"Creative, Media & Design"
+Front-End,2,Other Skills,Education & Training
+Front-End,2,Other Skills,"Sales, Marketing & Communications"
+Gainsight,2,Other Skills,"Admin, HR & Customer Support"
+Gatsby,2,Other Skills,Education & Training
+Gemini,2,Data & AI,Other / Unclassified
+Gemini,2,Data & AI,"Tech, Data & IT"
+Generative AI,2,Data & AI,"Admin, HR & Customer Support"
+gestion budgétaire,2,Business & Management,Engineering & Industrial
+gestion budgétaire,2,Business & Management,"Sales, Marketing & Communications"
+gestion de projet,2,Business & Management,"Hospitality, Tourism & Services"
+gestion de projet,2,Business & Management,"Operations, Logistics & Supply Chain"
+gestion du stress,2,Soft Skills,"Business, Finance & Legal"
+gitlab,2,Cloud & DevOps,Other / Unclassified
+Glassdoor,2,Other Skills,"Tech, Data & IT"
+GLPI,2,Other Skills,"Business, Finance & Legal"
+GNU Make,2,Other Skills,"Tech, Data & IT"
+Google Ads,2,Other Skills,"Operations, Logistics & Supply Chain"
+Google Drive,2,Other Skills,"Business, Finance & Legal"
+Google My Business,2,Other Skills,"Admin, HR & Customer Support"
+Google Sheets,2,Other Skills,"Admin, HR & Customer Support"
+Google Sheets,2,Other Skills,"Tech, Data & IT"
+Google Workspace,2,Other Skills,"Business, Finance & Legal"
+Google Workspace,2,Other Skills,"Operations, Logistics & Supply Chain"
+Google Workspace,2,Other Skills,"Sales, Marketing & Communications"
+Google Workspace,2,Other Skills,"Tech, Data & IT"
+hadoop,2,Data & AI,Other / Unclassified
+Hootsuite,2,Other Skills,"Sales, Marketing & Communications"
+Hopin,2,Other Skills,"Sales, Marketing & Communications"
+HubSpot,2,Other Skills,"Admin, HR & Customer Support"
+Hydrogen,2,Other Skills,"Admin, HR & Customer Support"
+IA,2,Data & AI,"Operations, Logistics & Supply Chain"
+IIS,2,Other Skills,Other / Unclassified
+Infoblox,2,Other Skills,Engineering & Industrial
+iOS,2,Other Skills,Engineering & Industrial
+iOS,2,Other Skills,"Sales, Marketing & Communications"
+java,2,Programming Languages,Education & Training
+java,2,Programming Languages,"Sales, Marketing & Communications"
+javascript,2,Programming Languages,Education & Training
+javascript,2,Programming Languages,"Sales, Marketing & Communications"
+Jekyll,2,Other Skills,Education & Training
+jenkins,2,Cloud & DevOps,Education & Training
+Jetpack,2,Other Skills,"Tech, Data & IT"
+Jira Service Desk,2,Technology & Data,Engineering & Industrial
+jQuery,2,Other Skills,"Business, Finance & Legal"
+Juniper Networks,2,Other Skills,"Business, Finance & Legal"
+K2,2,Other Skills,"Tech, Data & IT"
+kafka,2,Cloud & DevOps,"Business, Finance & Legal"
+Keyless,2,Other Skills,Other / Unclassified
+Konica Minolta,2,Other Skills,"Tech, Data & IT"
+kotlin,2,Programming Languages,Engineering & Industrial
+Leadfeeder,2,Other Skills,"Sales, Marketing & Communications"
+Linkedin,2,Other Skills,"Creative, Media & Design"
+Linkedin,2,Other Skills,"Hospitality, Tourism & Services"
+LLM,2,Data & AI,"Business, Finance & Legal"
+LLM,2,Data & AI,Other / Unclassified
+Machine learning,2,Data & AI,"Sales, Marketing & Communications"
+Mapbox,2,Other Skills,"Tech, Data & IT"
+mariadb,2,Databases,Engineering & Industrial
+Martech,2,Other Skills,"Sales, Marketing & Communications"
+Meister,2,Other Skills,Education & Training
+Methode,2,Other Skills,"Hospitality, Tourism & Services"
+Methode,2,Other Skills,"Tech, Data & IT"
+Microsoft 365,2,Other Skills,"Admin, HR & Customer Support"
+Microsoft 365,2,Other Skills,Other / Unclassified
+Microsoft Advertising,2,Other Skills,"Sales, Marketing & Communications"
+Microsoft Defender,2,Other Skills,"Tech, Data & IT"
+Microsoft Dynamics,2,Other Skills,"Tech, Data & IT"
+Microsoft Dynamics 365,2,Other Skills,"Tech, Data & IT"
+Microsoft Intune,2,Other Skills,"Tech, Data & IT"
+Microsoft Outlook,2,Other Skills,"Admin, HR & Customer Support"
+Microsoft Outlook,2,Other Skills,"Business, Finance & Legal"
+Microsoft Power Apps,2,Other Skills,"Business, Finance & Legal"
+Microsoft Power Apps,2,Other Skills,"Tech, Data & IT"
+Microsoft Power BI,2,Technology & Data,Engineering & Industrial
+Microsoft PowerPoint,2,Other Skills,Other / Unclassified
+Microsoft SharePoint,2,Other Skills,"Tech, Data & IT"
+Microsoft SharePoint Online,2,Other Skills,"Tech, Data & IT"
+Microsoft SQL Server,2,Other Skills,Engineering & Industrial
+Microsoft Teams,2,Other Skills,"Business, Finance & Legal"
+Microsoft Teams,2,Other Skills,"Tech, Data & IT"
+Microsoft Visual Studio,2,Other Skills,"Tech, Data & IT"
+Microsoft Word,2,Other Skills,Healthcare & Life Sciences
+MobileIron,2,Other Skills,Other / Unclassified
+MX,2,Other Skills,"Creative, Media & Design"
+n8n,2,Automation & Workflow,Engineering & Industrial
+n8n,2,Automation & Workflow,"Sales, Marketing & Communications"
+Nette Framework,2,Other Skills,Other / Unclassified
+Nginx,2,Other Skills,"Business, Finance & Legal"
+NLP,2,Data & AI,Engineering & Industrial
+NoSQL,2,Other Skills,Engineering & Industrial
+NS1,2,Other Skills,Engineering & Industrial
+NS1,2,Other Skills,"Tech, Data & IT"
+OMRON,2,Other Skills,"Tech, Data & IT"
+OpenSSL,2,Other Skills,Engineering & Industrial
+OpenStack,2,Other Skills,"Tech, Data & IT"
+Oracle Exadata,2,Other Skills,"Tech, Data & IT"
+organisation,2,Soft Skills,Education & Training
+OWASP,2,Other Skills,"Business, Finance & Legal"
+OWASP,2,Other Skills,"Tech, Data & IT"
+Pardot,2,Other Skills,"Sales, Marketing & Communications"
+Planisware,2,Other Skills,"Tech, Data & IT"
+polyvalence,2,Soft Skills,"Operations, Logistics & Supply Chain"
+Post-production,2,Engineering & Operations,Engineering & Industrial
+postgresql,2,Databases,"Admin, HR & Customer Support"
+postgresql,2,Databases,"Business, Finance & Legal"
+power bi,2,Data & AI,"Creative, Media & Design"
+PrimeFaces,2,Other Skills,"Business, Finance & Legal"
+Prompt engineering,2,Data & AI,Engineering & Industrial
+Prompt engineering,2,Data & AI,Other / Unclassified
+Prospecting,2,Other Skills,Other / Unclassified
+PTC Creo,2,Other Skills,Other / Unclassified
+PWA,2,Other Skills,"Business, Finance & Legal"
+python,2,Programming Languages,"Operations, Logistics & Supply Chain"
+QuickBooks,2,Other Skills,"Business, Finance & Legal"
+rabbitmq,2,Cloud & DevOps,"Business, Finance & Legal"
+rabbitmq,2,Cloud & DevOps,Engineering & Industrial
+react,2,Web & Frontend,"Creative, Media & Design"
+react,2,Web & Frontend,Education & Training
+React Native,2,Other Skills,"Creative, Media & Design"
+Relatia,2,Other Skills,Other / Unclassified
+RSS,2,Other Skills,Other / Unclassified
+Rubrik,2,Other Skills,"Admin, HR & Customer Support"
+Ruby,2,Programming Languages,Education & Training
+Ruby,2,Programming Languages,"Operations, Logistics & Supply Chain"
+Salesforce Marketing Cloud,2,Technology & Data,"Sales, Marketing & Communications"
+Salsify,2,Other Skills,"Business, Finance & Legal"
+SAP Analytics Cloud,2,Technology & Data,"Business, Finance & Legal"
+SAP Analytics Cloud,2,Technology & Data,"Operations, Logistics & Supply Chain"
+SAP Ariba,2,Technology & Data,"Admin, HR & Customer Support"
+SAP Business Warehouse,2,Technology & Data,"Tech, Data & IT"
+SAP BW/4HANA,2,Technology & Data,"Tech, Data & IT"
+SAP Controlling,2,Technology & Data,Other / Unclassified
+SAP CRM,2,Technology & Data,Engineering & Industrial
+SAP CRM,2,Technology & Data,Other / Unclassified
+SAP Enable Now,2,Technology & Data,"Tech, Data & IT"
+SAP ERP Central Component (ECC),2,Technology & Data,Other / Unclassified
+SAP Fiori,2,Technology & Data,Engineering & Industrial
+SAP Hybris,2,Technology & Data,"Business, Finance & Legal"
+SAP Lumira,2,Technology & Data,Other / Unclassified
+SAP Materials Management,2,Technology & Data,Other / Unclassified
+SAP S/4HANA,2,Technology & Data,Engineering & Industrial
+SAP S/4HANA Finance,2,Technology & Data,Engineering & Industrial
+SAP Sales,2,Technology & Data,Other / Unclassified
+Sap Solution Manager,2,Technology & Data,Engineering & Industrial
+Sap Solution Manager,2,Technology & Data,Other / Unclassified
+SAP SuccessFactors,2,Technology & Data,"Creative, Media & Design"
+SAP Warehouse Management,2,Technology & Data,Engineering & Industrial
+SAP Warehouse Management,2,Technology & Data,"Operations, Logistics & Supply Chain"
+SAS,2,Other Skills,Other / Unclassified
+Selenium,2,Other Skills,Other / Unclassified
+Selenium,2,Other Skills,"Tech, Data & IT"
+Sendoso,2,Other Skills,"Sales, Marketing & Communications"
+SEO,2,Other Skills,"Operations, Logistics & Supply Chain"
+ServiceNow,2,Other Skills,Engineering & Industrial
+ServiceNow,2,Other Skills,"Sales, Marketing & Communications"
+shell,2,Programming Languages,Other / Unclassified
+Sigfox,2,Other Skills,Other / Unclassified
+Simulink,2,Other Skills,"Business, Finance & Legal"
+Simulink,2,Other Skills,"Creative, Media & Design"
+Sitecore,2,Other Skills,Education & Training
+six sigma,2,Business & Management,"Creative, Media & Design"
+Skype,2,Other Skills,"Admin, HR & Customer Support"
+SmartRecruiters,2,Other Skills,"Admin, HR & Customer Support"
+SmartRecruiters,2,Other Skills,Engineering & Industrial
+SmartRecruiters,2,Other Skills,"Operations, Logistics & Supply Chain"
+SmartRecruiters,2,Other Skills,"Tech, Data & IT"
+Social Media,2,Other Skills,Education & Training
+SonarQube,2,Other Skills,Other / Unclassified
+spark,2,Data & AI,"Hospitality, Tourism & Services"
+Splunk,2,Other Skills,"Business, Finance & Legal"
+Splunk,2,Other Skills,Other / Unclassified
+spring,2,Web & Frontend,Healthcare & Life Sciences
+spring,2,Web & Frontend,"Sales, Marketing & Communications"
+SuccessFactors,2,Other Skills,"Tech, Data & IT"
+SUSE,2,Other Skills,"Admin, HR & Customer Support"
+Sybase,2,Other Skills,"Tech, Data & IT"
+tableau,2,Data & AI,Education & Training
+Talend,2,Other Skills,Engineering & Industrial
+Tandem,2,Other Skills,"Business, Finance & Legal"
+Tandem,2,Other Skills,"Operations, Logistics & Supply Chain"
+tensorflow,2,Data & AI,Other / Unclassified
+Timesheets,2,Other Skills,Engineering & Industrial
+traitement de données,2,Data & AI,"Business, Finance & Legal"
+traitement de données,2,Data & AI,Other / Unclassified
+traitement de données,2,Data & AI,"Tech, Data & IT"
+travail en équipe,2,Soft Skills,Engineering & Industrial
+Trello,2,Other Skills,Other / Unclassified
+Trello,2,Other Skills,"Sales, Marketing & Communications"
+Tricentis,2,Other Skills,"Tech, Data & IT"
+trilingue,2,Languages,"Business, Finance & Legal"
+trilingue,2,Languages,Other / Unclassified
+Twitter,2,Other Skills,"Admin, HR & Customer Support"
+UI/UX,2,Other Skills,"Sales, Marketing & Communications"
+UML,2,Other Skills,"Business, Finance & Legal"
+UPS,2,Other Skills,"Creative, Media & Design"
+Visual Basic .NET,2,Other Skills,"Tech, Data & IT"
+VMware,2,Other Skills,"Admin, HR & Customer Support"
+VMware,2,Other Skills,Engineering & Industrial
+Vodafone,2,Other Skills,Other / Unclassified
+vue,2,Web & Frontend,Education & Training
+Webflow,2,Other Skills,"Sales, Marketing & Communications"
+WebRTC,2,Other Skills,"Tech, Data & IT"
+Websocket,2,Other Skills,Other / Unclassified
+Websocket,2,Other Skills,"Tech, Data & IT"
+WhatsApp,2,Other Skills,Healthcare & Life Sciences
+WhatsApp,2,Other Skills,"Hospitality, Tourism & Services"
+WhatsApp,2,Other Skills,"Operations, Logistics & Supply Chain"
+Windchill,2,Other Skills,"Operations, Logistics & Supply Chain"
+Windows 11,2,Other Skills,"Admin, HR & Customer Support"
+Workable,2,Other Skills,"Operations, Logistics & Supply Chain"
+Workstream,2,Other Skills,Engineering & Industrial
+Workstream,2,Other Skills,Other / Unclassified
+Xamarin,2,Other Skills,Engineering & Industrial
+YouTube,2,Other Skills,"Admin, HR & Customer Support"
+YouTube,2,Other Skills,"Tech, Data & IT"
+Zapier,2,Automation & Workflow,"Tech, Data & IT"
+Zoom,2,Other Skills,"Creative, Media & Design"
+Zoom,2,Other Skills,"Tech, Data & IT"
+Zuora,2,Other Skills,"Operations, Logistics & Supply Chain"
+Adobe Acrobat DC,1,Other Skills,"Sales, Marketing & Communications"
+Adobe After Effects,1,Other Skills,Other / Unclassified
+Adobe After Effects,1,Other Skills,"Sales, Marketing & Communications"
+Adobe FrameMaker,1,Other Skills,Other / Unclassified
+Adobe Illustrator,1,Other Skills,"Admin, HR & Customer Support"
+Adobe Illustrator,1,Other Skills,"Business, Finance & Legal"
+Adobe Photoshop,1,Other Skills,Engineering & Industrial
+Adobe Premiere Pro,1,Other Skills,Engineering & Industrial
+Adobe Premiere Pro,1,Other Skills,Other / Unclassified
+Adobe XD,1,Other Skills,"Sales, Marketing & Communications"
+ADP,1,Other Skills,"Operations, Logistics & Supply Chain"
+ADP,1,Other Skills,Other / Unclassified
+ADP,1,Other Skills,"Sales, Marketing & Communications"
+Advertising,1,Other Skills,Other / Unclassified
+agile,1,Business & Management,Healthcare & Life Sciences
+agile,1,Business & Management,"Hospitality, Tourism & Services"
+Agorapulse,1,Other Skills,"Business, Finance & Legal"
+Agorapulse,1,Other Skills,Other / Unclassified
+Agosto,1,Other Skills,Engineering & Industrial
+Amazon Advertising,1,Other Skills,"Sales, Marketing & Communications"
+Amazon ECS,1,Other Skills,Engineering & Industrial
+Amazon Inspector,1,Other Skills,"Tech, Data & IT"
+Amazon RDS,1,Other Skills,Engineering & Industrial
+Amazon Web Services,1,Other Skills,Engineering & Industrial
+AMS,1,Other Skills,"Business, Finance & Legal"
+AMS,1,Other Skills,"Creative, Media & Design"
+AMS,1,Other Skills,Engineering & Industrial
+AMS,1,Other Skills,Other / Unclassified
+analyse de données,1,Data & AI,Engineering & Industrial
+analyse de données,1,Data & AI,Healthcare & Life Sciences
+analyse financière,1,Business & Management,"Tech, Data & IT"
+Android,1,Other Skills,Education & Training
+Android Studio,1,Other Skills,Other / Unclassified
+Android Studio,1,Other Skills,"Tech, Data & IT"
+anglais,1,Languages,Education & Training
+anglais,1,Languages,Healthcare & Life Sciences
+angular,1,Web & Frontend,Healthcare & Life Sciences
+AngularJS,1,Other Skills,Healthcare & Life Sciences
+ansible,1,Cloud & DevOps,Other / Unclassified
+AOS,1,Other Skills,"Hospitality, Tourism & Services"
+Apache Flink,1,Other Skills,"Tech, Data & IT"
+Apache JMeter,1,Other Skills,"Tech, Data & IT"
+Apache Kafka,1,Other Skills,Other / Unclassified
+Apache Spark,1,Other Skills,"Business, Finance & Legal"
+api rest,1,Web & Frontend,Other / Unclassified
+arabe,1,Languages,"Creative, Media & Design"
+arabic,1,Languages,Engineering & Industrial
+ArchiMate,1,Other Skills,Engineering & Industrial
+ArchiMate,1,Other Skills,"Tech, Data & IT"
+Arduino,1,Other Skills,Education & Training
+Articulate 360,1,Other Skills,"Sales, Marketing & Communications"
+Artificial intelligence,1,Data & AI,"Creative, Media & Design"
+Artificial intelligence,1,Data & AI,Healthcare & Life Sciences
+Aruba Networks,1,Other Skills,"Tech, Data & IT"
+Asana,1,Other Skills,Other / Unclassified
+Asana,1,Other Skills,"Sales, Marketing & Communications"
+Ativo,1,Other Skills,"Business, Finance & Legal"
+Atlassian Bitbucket,1,Other Skills,"Tech, Data & IT"
+Atlassian Confluence,1,Other Skills,"Business, Finance & Legal"
+Atlassian Jira,1,Technology & Data,"Admin, HR & Customer Support"
+Atlassian Jira,1,Technology & Data,"Sales, Marketing & Communications"
+Autodesk,1,Other Skills,"Business, Finance & Legal"
+Autodesk EAGLE,1,Other Skills,Engineering & Industrial
+Autodesk Revit,1,Other Skills,"Tech, Data & IT"
+automation,1,Automation & Workflow,Healthcare & Life Sciences
+automation,1,Automation & Workflow,"Hospitality, Tourism & Services"
+Automation Anywhere,1,Other Skills,"Business, Finance & Legal"
+Avid Pro Tools,1,Other Skills,"Sales, Marketing & Communications"
+AVISO,1,Other Skills,Engineering & Industrial
+aws,1,Cloud & DevOps,Healthcare & Life Sciences
+AWS Lambda,1,Technology & Data,Engineering & Industrial
+AWS Lambda,1,Technology & Data,Healthcare & Life Sciences
+AWS Lambda,1,Technology & Data,"Tech, Data & IT"
+azure,1,Cloud & DevOps,Healthcare & Life Sciences
+Azure Artifacts,1,Technology & Data,"Tech, Data & IT"
+Azure Boards,1,Technology & Data,"Tech, Data & IT"
+Azure Defender,1,Technology & Data,"Tech, Data & IT"
+Azure DevOps,1,Technology & Data,Healthcare & Life Sciences
+Azure Kubernetes Service,1,Technology & Data,"Tech, Data & IT"
+Azure Stream Analytics,1,Technology & Data,Other / Unclassified
+Azure Stream Analytics,1,Technology & Data,"Tech, Data & IT"
+Babel,1,Other Skills,"Sales, Marketing & Communications"
+Babel,1,Other Skills,"Tech, Data & IT"
+Back-End,1,Other Skills,Other / Unclassified
+bash,1,Programming Languages,"Admin, HR & Customer Support"
+bilingue,1,Languages,"Tech, Data & IT"
+Bitbucket,1,Other Skills,Other / Unclassified
+Bitrise,1,Other Skills,"Tech, Data & IT"
+Blackline,1,Other Skills,"Business, Finance & Legal"
+Blackline,1,Other Skills,Other / Unclassified
+Blockchain,1,Other Skills,"Operations, Logistics & Supply Chain"
+BMC Remedy,1,Other Skills,"Admin, HR & Customer Support"
+BMC Remedy,1,Other Skills,"Business, Finance & Legal"
+BMC Remedy,1,Other Skills,Other / Unclassified
+Boomi,1,Other Skills,"Sales, Marketing & Communications"
+Bootstrap,1,Other Skills,Healthcare & Life Sciences
+Boundary,1,Other Skills,Other / Unclassified
+Boundary,1,Other Skills,"Sales, Marketing & Communications"
+BRT,1,Other Skills,"Admin, HR & Customer Support"
+BRT,1,Other Skills,"Business, Finance & Legal"
+BRT,1,Other Skills,"Tech, Data & IT"
+BT,1,Other Skills,Healthcare & Life Sciences
+BT,1,Other Skills,"Hospitality, Tourism & Services"
+Bugzilla,1,Other Skills,"Admin, HR & Customer Support"
+Bugzilla,1,Other Skills,Other / Unclassified
+Buildout,1,Other Skills,Engineering & Industrial
+Business Development,1,Other Skills,"Creative, Media & Design"
+Business Development,1,Other Skills,Education & Training
+business intelligence,1,Data & AI,"Operations, Logistics & Supply Chain"
+C#,1,Programming Languages,Healthcare & Life Sciences
+C#,1,Programming Languages,"Sales, Marketing & Communications"
+Canva,1,Other Skills,"Admin, HR & Customer Support"
+Canva,1,Other Skills,"Operations, Logistics & Supply Chain"
+Canva,1,Other Skills,"Tech, Data & IT"
+Canva AI,1,Data & AI,Other / Unclassified
+Canva AI,1,Data & AI,"Sales, Marketing & Communications"
+capacité d'analyse,1,Soft Skills,"Creative, Media & Design"
+Carta,1,Other Skills,Engineering & Industrial
+cassandra,1,Databases,"Business, Finance & Legal"
+cassandra,1,Databases,Engineering & Industrial
+cassandra,1,Databases,Other / Unclassified
+Celonis,1,Other Skills,"Business, Finance & Legal"
+Celonis,1,Other Skills,Other / Unclassified
+Centricity,1,Other Skills,"Admin, HR & Customer Support"
+Centricity,1,Other Skills,"Creative, Media & Design"
+Centricity,1,Other Skills,Engineering & Industrial
+Centricity,1,Other Skills,"Tech, Data & IT"
+Chargebee,1,Other Skills,"Tech, Data & IT"
+ChatGPT,1,Data & AI,"Admin, HR & Customer Support"
+ChatGPT,1,Data & AI,"Business, Finance & Legal"
+ChurnZero,1,Other Skills,"Admin, HR & Customer Support"
+ci/cd,1,Cloud & DevOps,Healthcare & Life Sciences
+CircleCI,1,Other Skills,"Tech, Data & IT"
+Cisco Switches,1,Other Skills,"Tech, Data & IT"
+Citrix,1,Other Skills,Engineering & Industrial
+Citrix,1,Other Skills,Other / Unclassified
+Claude,1,Data & AI,"Admin, HR & Customer Support"
+Claude,1,Data & AI,Engineering & Industrial
+Cloudera,1,Other Skills,"Business, Finance & Legal"
+Cloudera,1,Other Skills,Engineering & Industrial
+COBOL,1,Other Skills,"Admin, HR & Customer Support"
+COBOL,1,Other Skills,"Business, Finance & Legal"
+Cognex,1,Other Skills,"Business, Finance & Legal"
+Commvault,1,Other Skills,"Tech, Data & IT"
+comptabilité,1,Business & Management,"Tech, Data & IT"
+Conceptboard,1,Other Skills,"Admin, HR & Customer Support"
+Concur,1,Other Skills,"Sales, Marketing & Communications"
+Content Marketing,1,Other Skills,Other / Unclassified
+Content Marketing,1,Other Skills,"Tech, Data & IT"
+Contentful,1,Other Skills,Other / Unclassified
+Contractor,1,Other Skills,"Operations, Logistics & Supply Chain"
+contrôle de gestion,1,Business & Management,Engineering & Industrial
+contrôle de gestion,1,Business & Management,"Sales, Marketing & Communications"
+Conveyor,1,Other Skills,"Admin, HR & Customer Support"
+Conveyor,1,Other Skills,Other / Unclassified
+Conveyor,1,Other Skills,"Sales, Marketing & Communications"
+Copilot,1,Data & AI,Other / Unclassified
+Corel,1,Other Skills,Other / Unclassified
+Couchbase,1,Other Skills,"Tech, Data & IT"
+Covisint,1,Other Skills,"Sales, Marketing & Communications"
+crm,1,Business & Management,Education & Training
+crm,1,Business & Management,"Hospitality, Tourism & Services"
+css,1,Web & Frontend,Healthcare & Life Sciences
+CUDA,1,Other Skills,Engineering & Industrial
+CUDA,1,Other Skills,"Tech, Data & IT"
+Customer success,1,Other Skills,Other / Unclassified
+Cutover,1,Other Skills,Other / Unclassified
+CVS,1,Other Skills,"Hospitality, Tourism & Services"
+Dart,1,Other Skills,Engineering & Industrial
+Dart,1,Other Skills,Other / Unclassified
+Databricks,1,Other Skills,"Business, Finance & Legal"
+Dataiku,1,Other Skills,Engineering & Industrial
+deep learning,1,Data & AI,Engineering & Industrial
+Dell,1,Other Skills,"Admin, HR & Customer Support"
+Dell,1,Other Skills,"Business, Finance & Legal"
+Dell,1,Other Skills,Other / Unclassified
+Delphi,1,Other Skills,Engineering & Industrial
+Delphi,1,Other Skills,"Tech, Data & IT"
+Demandware,1,Other Skills,"Tech, Data & IT"
+devops,1,Cloud & DevOps,Healthcare & Life Sciences
+devops,1,Cloud & DevOps,"Sales, Marketing & Communications"
+DHL,1,Other Skills,"Admin, HR & Customer Support"
+DHL,1,Other Skills,Engineering & Industrial
+DHL,1,Other Skills,"Operations, Logistics & Supply Chain"
+DHL,1,Other Skills,"Sales, Marketing & Communications"
+Dotdigital,1,Other Skills,"Sales, Marketing & Communications"
+DreamWeaver,1,Other Skills,Other / Unclassified
+Drupal,1,Other Skills,"Tech, Data & IT"
+DX,1,Other Skills,Engineering & Industrial
+Dynatrace,1,Other Skills,"Business, Finance & Legal"
+E-Commerce,1,Other Skills,Engineering & Industrial
+Eclipse IDE,1,Other Skills,"Business, Finance & Legal"
+eCommerce,1,Other Skills,"Hospitality, Tourism & Services"
+EJB,1,Other Skills,Engineering & Industrial
+elasticsearch,1,Databases,"Business, Finance & Legal"
+Engagez,1,Other Skills,Other / Unclassified
+EPiServer,1,Other Skills,"Sales, Marketing & Communications"
+espagnol,1,Languages,"Business, Finance & Legal"
+espagnol,1,Languages,"Operations, Logistics & Supply Chain"
+espagnol,1,Languages,"Tech, Data & IT"
+etl,1,Data & AI,"Operations, Logistics & Supply Chain"
+express,1,Web & Frontend,"Hospitality, Tourism & Services"
+Facebook,1,Other Skills,"Hospitality, Tourism & Services"
+FedEx,1,Other Skills,Engineering & Industrial
+Figma,1,Other Skills,Other / Unclassified
+FirstSpirit,1,Other Skills,"Sales, Marketing & Communications"
+fiscalité,1,Business & Management,"Admin, HR & Customer Support"
+fiscalité,1,Business & Management,"Operations, Logistics & Supply Chain"
+fiscalité,1,Business & Management,"Tech, Data & IT"
+Fivetran,1,Other Skills,"Tech, Data & IT"
+Flask,1,Other Skills,"Business, Finance & Legal"
+Fortinet,1,Other Skills,"Admin, HR & Customer Support"
+Front-End,1,Other Skills,"Admin, HR & Customer Support"
+Front-End,1,Other Skills,Other / Unclassified
+Full Time Job,1,Other Skills,Other / Unclassified
+gcp,1,Cloud & DevOps,Engineering & Industrial
+gcp,1,Cloud & DevOps,Other / Unclassified
+Gemini,1,Data & AI,Engineering & Industrial
+Generative AI,1,Data & AI,Engineering & Industrial
+Generative AI,1,Data & AI,Other / Unclassified
+Genesys,1,Other Skills,Other / Unclassified
+Genesys,1,Other Skills,"Tech, Data & IT"
+git,1,Cloud & DevOps,"Admin, HR & Customer Support"
+git,1,Cloud & DevOps,"Operations, Logistics & Supply Chain"
+github,1,Cloud & DevOps,"Business, Finance & Legal"
+github,1,Cloud & DevOps,Other / Unclassified
+gitlab,1,Cloud & DevOps,"Business, Finance & Legal"
+gitlab ci,1,Cloud & DevOps,Engineering & Industrial
+Glassdoor,1,Other Skills,"Business, Finance & Legal"
+go,1,Programming Languages,"Hospitality, Tourism & Services"
+GoAnywhere,1,Other Skills,"Business, Finance & Legal"
+Google,1,Other Skills,"Creative, Media & Design"
+Google,1,Other Skills,"Hospitality, Tourism & Services"
+Google Ads,1,Other Skills,"Admin, HR & Customer Support"
+Google Ads,1,Other Skills,"Business, Finance & Legal"
+Google Ads,1,Other Skills,Other / Unclassified
+Google Ads,1,Other Skills,"Tech, Data & IT"
+Google Analytics,1,Other Skills,"Business, Finance & Legal"
+Google Analytics,1,Other Skills,"Hospitality, Tourism & Services"
+Google Cloud Platform,1,Technology & Data,"Business, Finance & Legal"
+Google Cloud Platform,1,Technology & Data,Engineering & Industrial
+Google Drive,1,Other Skills,Engineering & Industrial
+Google Drive,1,Other Skills,Other / Unclassified
+Google Optimize,1,Other Skills,"Sales, Marketing & Communications"
+Google Workspace,1,Other Skills,Engineering & Industrial
+Grafana,1,Other Skills,"Admin, HR & Customer Support"
+Grafana,1,Other Skills,"Business, Finance & Legal"
+Grafana,1,Other Skills,Other / Unclassified
+hadoop,1,Data & AI,"Business, Finance & Legal"
+HashiCorp Consul,1,Other Skills,"Tech, Data & IT"
+HRIS,1,Other Skills,Healthcare & Life Sciences
+html,1,Web & Frontend,Healthcare & Life Sciences
+HubSpot,1,Other Skills,"Business, Finance & Legal"
+Hydrogen,1,Other Skills,Other / Unclassified
+Hydrogen,1,Other Skills,"Sales, Marketing & Communications"
+Hydrogen,1,Other Skills,"Tech, Data & IT"
+Hyperion,1,Other Skills,"Tech, Data & IT"
+IA,1,Data & AI,Education & Training
+IA,1,Data & AI,"Hospitality, Tourism & Services"
+IBM,1,Other Skills,"Sales, Marketing & Communications"
+IBM Cognos Analytics,1,Other Skills,"Business, Finance & Legal"
+IBM Cognos Analytics,1,Other Skills,Other / Unclassified
+IBM Cognos Analytics,1,Other Skills,"Sales, Marketing & Communications"
+IBM Cognos TM1,1,Other Skills,"Business, Finance & Legal"
+Icinga,1,Other Skills,"Admin, HR & Customer Support"
+Icinga,1,Other Skills,"Business, Finance & Legal"
+IIS,1,Other Skills,"Admin, HR & Customer Support"
+Informatica,1,Other Skills,"Business, Finance & Legal"
+InsightSquared,1,Other Skills,"Sales, Marketing & Communications"
+Intland,1,Other Skills,Other / Unclassified
+iOS,1,Other Skills,"Business, Finance & Legal"
+iOS,1,Other Skills,Other / Unclassified
+javascript,1,Programming Languages,Healthcare & Life Sciences
+JBoss,1,Other Skills,Engineering & Industrial
+JDA,1,Other Skills,"Business, Finance & Legal"
+JDA,1,Other Skills,Other / Unclassified
+jenkins,1,Cloud & DevOps,"Business, Finance & Legal"
+Jonas,1,Other Skills,"Creative, Media & Design"
+Jonas,1,Other Skills,Other / Unclassified
+jQuery,1,Other Skills,Healthcare & Life Sciences
+json,1,Web & Frontend,"Admin, HR & Customer Support"
+json,1,Web & Frontend,"Sales, Marketing & Communications"
+JUnit,1,Other Skills,Other / Unclassified
+kafka,1,Cloud & DevOps,Other / Unclassified
+Kahoot,1,Other Skills,Other / Unclassified
+Keyence,1,Other Skills,"Business, Finance & Legal"
+Kronos,1,Other Skills,"Operations, Logistics & Supply Chain"
+lean,1,Business & Management,"Creative, Media & Design"
+LinkedIn Recruiter,1,Other Skills,"Hospitality, Tourism & Services"
+LinkedIn Recruiter,1,Other Skills,Other / Unclassified
+LinkedIn Sales Navigator,1,Other Skills,"Tech, Data & IT"
+linux,1,Cloud & DevOps,Education & Training
+LLM,1,Data & AI,Engineering & Industrial
+LLM,1,Data & AI,"Sales, Marketing & Communications"
+Looker,1,Other Skills,Engineering & Industrial
+Looker,1,Other Skills,"Sales, Marketing & Communications"
+Looker,1,Other Skills,"Tech, Data & IT"
+MacOS,1,Other Skills,Other / Unclassified
+mariadb,1,Databases,Other / Unclassified
+Marketing Campaigns,1,Other Skills,"Creative, Media & Design"
+Marketing Campaigns,1,Other Skills,Healthcare & Life Sciences
+Marketing Campaigns,1,Other Skills,Other / Unclassified
+Marketo,1,Other Skills,"Tech, Data & IT"
+Martech,1,Other Skills,Other / Unclassified
+Metadata,1,Other Skills,Engineering & Industrial
+Metadata,1,Other Skills,"Operations, Logistics & Supply Chain"
+Metadata,1,Other Skills,"Sales, Marketing & Communications"
+Methode,1,Other Skills,"Admin, HR & Customer Support"
+microservices,1,Cloud & DevOps,"Admin, HR & Customer Support"
+microservices,1,Cloud & DevOps,"Sales, Marketing & Communications"
+Microsoft 365,1,Other Skills,"Business, Finance & Legal"
+Microsoft 365,1,Other Skills,"Operations, Logistics & Supply Chain"
+Microsoft Active Directory,1,Other Skills,"Tech, Data & IT"
+Microsoft ASP.NET,1,Other Skills,Engineering & Industrial
+Microsoft ASP.NET,1,Other Skills,Other / Unclassified
+Microsoft Azure,1,Technology & Data,Healthcare & Life Sciences
+Microsoft Dynamics,1,Other Skills,"Sales, Marketing & Communications"
+Microsoft Dynamics 365,1,Other Skills,"Business, Finance & Legal"
+Microsoft Dynamics CRM,1,Other Skills,"Sales, Marketing & Communications"
+Microsoft Excel,1,Technology & Data,Healthcare & Life Sciences
+Microsoft Intune,1,Other Skills,"Admin, HR & Customer Support"
+Microsoft Outlook,1,Other Skills,"Operations, Logistics & Supply Chain"
+Microsoft Power Automate,1,Other Skills,Engineering & Industrial
+Microsoft Power Automate,1,Other Skills,Other / Unclassified
+Microsoft Power Automate,1,Other Skills,"Tech, Data & IT"
+Microsoft Power BI,1,Technology & Data,Other / Unclassified
+Microsoft Power BI,1,Technology & Data,"Sales, Marketing & Communications"
+Microsoft PowerPoint,1,Other Skills,"Business, Finance & Legal"
+Microsoft PowerPoint,1,Other Skills,"Operations, Logistics & Supply Chain"
+Microsoft SharePoint,1,Other Skills,Engineering & Industrial
+Microsoft SharePoint,1,Other Skills,Healthcare & Life Sciences
+Microsoft SharePoint Online,1,Other Skills,Engineering & Industrial
+Microsoft SignalR,1,Other Skills,Other / Unclassified
+Microsoft Teams,1,Other Skills,Engineering & Industrial
+Microsoft Visual Studio,1,Other Skills,Engineering & Industrial
+Microsoft.NET,1,Other Skills,"Operations, Logistics & Supply Chain"
+MicroStrategy,1,Other Skills,"Tech, Data & IT"
+Midjourney,1,Data & AI,Other / Unclassified
+Midjourney,1,Data & AI,"Sales, Marketing & Communications"
+Minitab,1,Other Skills,"Admin, HR & Customer Support"
+Minitab,1,Other Skills,"Business, Finance & Legal"
+Minitab,1,Other Skills,"Operations, Logistics & Supply Chain"
+modélisation,1,Data & AI,"Creative, Media & Design"
+mongodb,1,Databases,"Business, Finance & Legal"
+mongodb,1,Databases,"Sales, Marketing & Communications"
+Moodle,1,Other Skills,Other / Unclassified
+MUI,1,Other Skills,Other / Unclassified
+MUI,1,Other Skills,"Tech, Data & IT"
+MX,1,Other Skills,Education & Training
+mysql,1,Databases,"Admin, HR & Customer Support"
+mysql,1,Databases,"Operations, Logistics & Supply Chain"
+NetSuite,1,Other Skills,"Business, Finance & Legal"
+Next.js,1,Other Skills,"Business, Finance & Legal"
+NLP,1,Data & AI,"Business, Finance & Legal"
+NLP,1,Data & AI,Other / Unclassified
+Northstar,1,Other Skills,"Operations, Logistics & Supply Chain"
+NoSQL,1,Other Skills,"Business, Finance & Legal"
+NoSQL,1,Other Skills,Healthcare & Life Sciences
+Novi,1,Other Skills,Education & Training
+Novi,1,Other Skills,"Operations, Logistics & Supply Chain"
+NUnit,1,Other Skills,Healthcare & Life Sciences
+Objective-C,1,Other Skills,"Tech, Data & IT"
+Office 365,1,Other Skills,"Admin, HR & Customer Support"
+Office 365,1,Other Skills,"Operations, Logistics & Supply Chain"
+Office 365,1,Other Skills,"Sales, Marketing & Communications"
+OMRON,1,Other Skills,"Business, Finance & Legal"
+OpenID Connect,1,Other Skills,"Business, Finance & Legal"
+OpenStack,1,Other Skills,Other / Unclassified
+Optimizely,1,Other Skills,"Sales, Marketing & Communications"
+Optimizely,1,Other Skills,"Tech, Data & IT"
+Oracle Database,1,Other Skills,"Business, Finance & Legal"
+Oracle Database,1,Other Skills,Engineering & Industrial
+Oracle Enterprise Manager,1,Other Skills,"Business, Finance & Legal"
+Outreach.io,1,Other Skills,"Sales, Marketing & Communications"
+OutSystems,1,Other Skills,"Business, Finance & Legal"
+OutSystems,1,Other Skills,Other / Unclassified
+pack office,1,Business & Management,"Hospitality, Tourism & Services"
+Paintshop Pro,1,Other Skills,Other / Unclassified
+Perl,1,Other Skills,"Admin, HR & Customer Support"
+Personio,1,Other Skills,"Business, Finance & Legal"
+Personio,1,Other Skills,"Sales, Marketing & Communications"
+Planhat,1,Other Skills,"Admin, HR & Customer Support"
+Planisware,1,Other Skills,Engineering & Industrial
+Plotly,1,Other Skills,"Tech, Data & IT"
+polyvalence,1,Soft Skills,Engineering & Industrial
+polyvalence,1,Soft Skills,Healthcare & Life Sciences
+polyvalence,1,Soft Skills,"Tech, Data & IT"
+Post-production,1,Engineering & Operations,"Sales, Marketing & Communications"
+Power Automate,1,Automation & Workflow,"Operations, Logistics & Supply Chain"
+Power Automate,1,Automation & Workflow,"Sales, Marketing & Communications"
+power bi,1,Data & AI,Education & Training
+power bi,1,Data & AI,"Hospitality, Tourism & Services"
+PrimeNG,1,Other Skills,Other / Unclassified
+Prometheus,1,Other Skills,"Business, Finance & Legal"
+PTC Creo,1,Other Skills,"Business, Finance & Legal"
+PTC Windchill,1,Other Skills,"Business, Finance & Legal"
+PWA,1,Other Skills,"Operations, Logistics & Supply Chain"
+python,1,Programming Languages,"Creative, Media & Design"
+pytorch,1,Data & AI,"Business, Finance & Legal"
+QlikView,1,Other Skills,"Tech, Data & IT"
+Qualtrics,1,Other Skills,"Admin, HR & Customer Support"
+Qualtrics,1,Other Skills,Other / Unclassified
+Qualtrics,1,Other Skills,"Tech, Data & IT"
+QuickBooks,1,Other Skills,Other / Unclassified
+QuickBooks,1,Other Skills,"Tech, Data & IT"
+rabbitmq,1,Cloud & DevOps,Other / Unclassified
+Ranorex,1,Other Skills,Other / Unclassified
+React Native,1,Other Skills,"Business, Finance & Legal"
+React Native,1,Other Skills,Engineering & Industrial
+Real Estate,1,Other Skills,"Creative, Media & Design"
+Real Estate,1,Other Skills,"Sales, Marketing & Communications"
+Recognize,1,Other Skills,"Creative, Media & Design"
+Recognize,1,Other Skills,Education & Training
+Recurly,1,Other Skills,"Tech, Data & IT"
+Redux,1,Other Skills,Other / Unclassified
+rigueur,1,Soft Skills,Education & Training
+RMS,1,Other Skills,"Business, Finance & Legal"
+RMS,1,Other Skills,Engineering & Industrial
+RMS,1,Other Skills,"Sales, Marketing & Communications"
+Robot Framework,1,Other Skills,Other / Unclassified
+Rubrik,1,Other Skills,"Tech, Data & IT"
+Ruby,1,Programming Languages,"Sales, Marketing & Communications"
+réactivité,1,Soft Skills,Education & Training
+réactivité,1,Soft Skills,Healthcare & Life Sciences
+Sales Enablement,1,Other Skills,"Business, Finance & Legal"
+Salesforce Commerce Cloud,1,Technology & Data,"Tech, Data & IT"
+Salesforce Marketing Cloud,1,Technology & Data,Other / Unclassified
+Salesforce Service Cloud,1,Technology & Data,"Business, Finance & Legal"
+Salto,1,Other Skills,"Creative, Media & Design"
+SAP ABAP,1,Technology & Data,"Admin, HR & Customer Support"
+SAP Business Warehouse,1,Technology & Data,"Operations, Logistics & Supply Chain"
+SAP Business Warehouse,1,Technology & Data,Other / Unclassified
+SAP Cloud Platform,1,Technology & Data,"Business, Finance & Legal"
+SAP Cloud Platform,1,Technology & Data,Other / Unclassified
+SAP CRM,1,Technology & Data,"Business, Finance & Legal"
+SAP CRM,1,Technology & Data,"Tech, Data & IT"
+SAP Data Migration,1,Technology & Data,"Business, Finance & Legal"
+SAP Enable Now,1,Technology & Data,"Business, Finance & Legal"
+SAP ERP,1,Technology & Data,"Creative, Media & Design"
+SAP Financial Accounting,1,Technology & Data,Other / Unclassified
+SAP Financial Accounting,1,Technology & Data,"Tech, Data & IT"
+SAP GRC,1,Technology & Data,Other / Unclassified
+SAP HANA,1,Technology & Data,Engineering & Industrial
+SAP Master Data Governance,1,Technology & Data,Engineering & Industrial
+SAP Master Data Governance,1,Technology & Data,"Tech, Data & IT"
+SAP NetWeaver,1,Technology & Data,"Business, Finance & Legal"
+SAP Product Lifecycle Management,1,Technology & Data,"Admin, HR & Customer Support"
+SAP Product Lifecycle Management,1,Technology & Data,Engineering & Industrial
+SAP Product Lifecycle Management,1,Technology & Data,Other / Unclassified
+SAP Product Lifecycle Management,1,Technology & Data,"Tech, Data & IT"
+SAP Quality Management,1,Technology & Data,Engineering & Industrial
+SAP S/4HANA,1,Technology & Data,Education & Training
+SAP S/4HANA,1,Technology & Data,"Operations, Logistics & Supply Chain"
+SAP S/4HANA,1,Technology & Data,"Sales, Marketing & Communications"
+SAP S/4HANA Finance,1,Technology & Data,Education & Training
+SAP Sales and Distribution,1,Technology & Data,Other / Unclassified
+SAP Strategic Enterprise Management,1,Technology & Data,Other / Unclassified
+SAP SuccessFactors,1,Technology & Data,Education & Training
+SAP Treasury and Risk Management,1,Technology & Data,"Business, Finance & Legal"
+SAS,1,Other Skills,"Tech, Data & IT"
+scala,1,Programming Languages,Engineering & Industrial
+scrum,1,Business & Management,"Creative, Media & Design"
+scrum,1,Business & Management,Healthcare & Life Sciences
+sens du service,1,Soft Skills,Healthcare & Life Sciences
+SEO,1,Other Skills,"Hospitality, Tourism & Services"
+Shopify,1,Other Skills,Engineering & Industrial
+Shopify,1,Other Skills,Other / Unclassified
+Shopify,1,Other Skills,"Tech, Data & IT"
+Sieben,1,Other Skills,"Business, Finance & Legal"
+six sigma,1,Business & Management,Healthcare & Life Sciences
+SmartRecruiters,1,Other Skills,"Sales, Marketing & Communications"
+Smartsheet,1,Other Skills,"Business, Finance & Legal"
+Snowflake,1,Other Skills,Other / Unclassified
+soap,1,Web & Frontend,"Admin, HR & Customer Support"
+SourceTree,1,Other Skills,"Tech, Data & IT"
+Splunk,1,Other Skills,"Admin, HR & Customer Support"
+spring boot,1,Web & Frontend,Engineering & Industrial
+Spryker,1,Other Skills,"Business, Finance & Legal"
+Spryker,1,Other Skills,"Tech, Data & IT"
+sql,1,Programming Languages,Healthcare & Life Sciences
+Streamlit,1,Other Skills,"Tech, Data & IT"
+Stripe,1,Other Skills,"Sales, Marketing & Communications"
+Stripe,1,Other Skills,"Tech, Data & IT"
+SuccessFactors,1,Other Skills,"Sales, Marketing & Communications"
+SWC,1,Other Skills,"Tech, Data & IT"
+swift,1,Programming Languages,"Tech, Data & IT"
+symfony,1,Web & Frontend,"Tech, Data & IT"
+t-sql,1,Programming Languages,"Business, Finance & Legal"
+tableau,1,Data & AI,"Creative, Media & Design"
+tableau,1,Data & AI,"Hospitality, Tourism & Services"
+Talend,1,Other Skills,"Admin, HR & Customer Support"
+Tandem,1,Other Skills,"Sales, Marketing & Communications"
+Teamtailor,1,Other Skills,"Business, Finance & Legal"
+Teamtailor,1,Other Skills,Other / Unclassified
+Tegrity,1,Other Skills,"Tech, Data & IT"
+tensorflow,1,Data & AI,"Business, Finance & Legal"
+Teradata Analytics Platform,1,Other Skills,Other / Unclassified
+terraform,1,Cloud & DevOps,"Business, Finance & Legal"
+terraform,1,Cloud & DevOps,Other / Unclassified
+ThingWorx,1,Other Skills,"Business, Finance & Legal"
+ThingWorx,1,Other Skills,Engineering & Industrial
+ThingWorx,1,Other Skills,Other / Unclassified
+Timesheets,1,Other Skills,"Admin, HR & Customer Support"
+Timesheets,1,Other Skills,"Sales, Marketing & Communications"
+traitement de données,1,Data & AI,Engineering & Industrial
+travail en équipe,1,Soft Skills,Education & Training
+Trello,1,Other Skills,"Business, Finance & Legal"
+Trello,1,Other Skills,"Tech, Data & IT"
+Tricentis,1,Other Skills,"Business, Finance & Legal"
+Tricentis,1,Other Skills,Engineering & Industrial
+trilingue,1,Languages,"Admin, HR & Customer Support"
+typescript,1,Programming Languages,"Sales, Marketing & Communications"
+Ubuntu,1,Other Skills,Other / Unclassified
+UI/UX,1,Other Skills,"Admin, HR & Customer Support"
+UiPath,1,Other Skills,Other / Unclassified
+UKG,1,Other Skills,"Business, Finance & Legal"
+UML,1,Other Skills,"Creative, Media & Design"
+vba,1,Programming Languages,"Admin, HR & Customer Support"
+Venda,1,Other Skills,"Hospitality, Tourism & Services"
+VirtualBox,1,Other Skills,Other / Unclassified
+Visual Studio Code,1,Other Skills,Engineering & Industrial
+Visual Studio Code,1,Other Skills,"Tech, Data & IT"
+Vite,1,Other Skills,"Admin, HR & Customer Support"
+Vite,1,Other Skills,"Creative, Media & Design"
+VMware,1,Other Skills,"Sales, Marketing & Communications"
+vue,1,Web & Frontend,"Admin, HR & Customer Support"
+Vue Storefront,1,Other Skills,"Tech, Data & IT"
+vue.js,1,Web & Frontend,Engineering & Industrial
+WalkMe,1,Other Skills,Other / Unclassified
+webMethods,1,Other Skills,"Tech, Data & IT"
+Webpack,1,Other Skills,Other / Unclassified
+Weights & Biases,1,Other Skills,"Tech, Data & IT"
+WhatsApp,1,Other Skills,Engineering & Industrial
+Windchill,1,Other Skills,"Admin, HR & Customer Support"
+Windows 11,1,Other Skills,Other / Unclassified
+Windows 11,1,Other Skills,"Sales, Marketing & Communications"
+Windows 11,1,Other Skills,"Tech, Data & IT"
+Windows Server,1,Other Skills,Other / Unclassified
+WordPress,1,Other Skills,"Business, Finance & Legal"
+WordPress,1,Other Skills,"Creative, Media & Design"
+WordPress,1,Other Skills,Other / Unclassified
+WordPress,1,Other Skills,"Tech, Data & IT"
+Workable,1,Other Skills,Engineering & Industrial
+Workable,1,Other Skills,"Tech, Data & IT"
+Workstream,1,Other Skills,"Operations, Logistics & Supply Chain"
+XSLT,1,Other Skills,Other / Unclassified
+YouTube,1,Other Skills,"Business, Finance & Legal"
+YouTube,1,Other Skills,"Creative, Media & Design"
+Zapier,1,Automation & Workflow,"Sales, Marketing & Communications"
+ZeroMQ,1,Other Skills,Other / Unclassified
+ZK,1,Other Skills,"Admin, HR & Customer Support"
+ZK,1,Other Skills,"Business, Finance & Legal"
+Zoom,1,Other Skills,"Admin, HR & Customer Support"
+Zoom,1,Other Skills,"Operations, Logistics & Supply Chain"
+Zoom,1,Other Skills,"Sales, Marketing & Communications"
+ZoomInfo,1,Other Skills,"Sales, Marketing & Communications"

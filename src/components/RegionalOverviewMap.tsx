@@ -7,8 +7,18 @@ import {
   type RegionalMapCopy,
 } from '../data/regionalTerritories';
 
+import type { LanguageCode } from '../data/translations';
+import { OBSERVATORY_COPY } from '../data/observatoryCopy';
+import {
+  formatLocalePercent,
+  getLatestProvinceRate,
+  type HcpProvincesData,
+} from '../data/observatoryTypes';
+
 interface RegionalOverviewMapProps {
   copy: RegionalMapCopy;
+  lang?: LanguageCode;
+  hcpData?: HcpProvincesData | null;
   onNavigateToSector: (sectorId: SectorId) => void;
 }
 
@@ -21,8 +31,11 @@ const ACCENT_TONE_TEXT: Record<'blue' | 'green' | 'orange', string> = {
 
 export function RegionalOverviewMap({
   copy,
+  lang = 'fr',
+  hcpData = null,
   onNavigateToSector,
 }: RegionalOverviewMapProps) {
+  const hcpCopy = OBSERVATORY_COPY[lang].hcpProvinces;
   const [selectedId, setSelectedId] = useState<ProvinceId | null>(null);
   const [stageSize, setStageSize] = useState<{ width: number; height: number }>({
     width: 900,
@@ -39,6 +52,7 @@ export function RegionalOverviewMap({
     ? REGIONAL_TERRITORY_SHAPES.find((t) => t.id === activeId) ?? null
     : null;
   const activeText = activeId ? copy.territories[activeId] : null;
+  const activeHcp = activeId ? getLatestProvinceRate(hcpData, activeId) : null;
 
   useEffect(() => {
     const el = stageRef.current;
@@ -298,6 +312,32 @@ export function RegionalOverviewMap({
                     {activeText.vocations}
                   </dd>
                 </div>
+
+                {activeHcp && (
+                  <div className="border-t border-[#EDF1F6] pt-2 dark:border-[#1E324D]">
+                    <dt className="block text-[11px] font-semibold text-[#5B708B] dark:text-[#9FB3CA]">
+                      {hcpCopy.mapCardLabel}
+                    </dt>
+                    <dd className="font-mono-tabular mt-0.5 flex flex-wrap gap-x-3 gap-y-0.5 text-[#0F2440] dark:text-[#EDF3FA]">
+                      <span>
+                        {hcpCopy.mapUnemploymentShort}:{' '}
+                        <strong className="text-[#C62838] dark:text-[#F05D6B]">
+                          {activeHcp.unemployment_rate !== null
+                            ? formatLocalePercent(activeHcp.unemployment_rate, lang, 1)
+                            : hcpCopy.noDataDash}
+                        </strong>
+                      </span>
+                      <span>
+                        {hcpCopy.mapActivityShort}:{' '}
+                        <strong className="text-[#087A4B] dark:text-[#34D399]">
+                          {activeHcp.activity_rate !== null
+                            ? formatLocalePercent(activeHcp.activity_rate, lang, 1)
+                            : hcpCopy.noDataDash}
+                        </strong>
+                      </span>
+                    </dd>
+                  </div>
+                )}
               </dl>
 
               {/* Bottom Action Link */}
@@ -380,6 +420,31 @@ export function RegionalOverviewMap({
                   {activeText.vocations}
                 </dd>
               </div>
+              {activeHcp && (
+                <div className="border-t border-[#EDF1F6] pt-2 dark:border-[#1E324D]">
+                  <dt className="block text-[11px] font-semibold text-[#5B708B] dark:text-[#9FB3CA]">
+                    {hcpCopy.mapCardLabel}
+                  </dt>
+                  <dd className="font-mono-tabular mt-0.5 flex flex-wrap gap-x-3 gap-y-0.5 text-[#0F2440] dark:text-[#EDF3FA]">
+                    <span>
+                      {hcpCopy.mapUnemploymentShort}:{' '}
+                      <strong className="text-[#C62838] dark:text-[#F05D6B]">
+                        {activeHcp.unemployment_rate !== null
+                          ? formatLocalePercent(activeHcp.unemployment_rate, lang, 1)
+                          : hcpCopy.noDataDash}
+                      </strong>
+                    </span>
+                    <span>
+                      {hcpCopy.mapActivityShort}:{' '}
+                      <strong className="text-[#087A4B] dark:text-[#34D399]">
+                        {activeHcp.activity_rate !== null
+                          ? formatLocalePercent(activeHcp.activity_rate, lang, 1)
+                          : hcpCopy.noDataDash}
+                      </strong>
+                    </span>
+                  </dd>
+                </div>
+              )}
             </dl>
 
             <div className="flex items-center justify-between gap-2 border-t border-[#EDF1F6] bg-[#FAFBFD] px-4 py-3 dark:border-[#1E324D] dark:bg-[#0B192E]">
