@@ -9,10 +9,13 @@ import {
   type ChartConfiguration,
   type Plugin,
 } from 'chart.js';
-import { AlertCircle, ArrowUpDown, Search, X } from 'lucide-react';
+import { AlertCircle, ArrowUpDown, ChevronLeft, ChevronRight, Search, X } from 'lucide-react';
 import type { LanguageCode } from '../data/translations';
 import { OBSERVATORY_COPY } from '../data/observatoryCopy';
 import {
+  ORDERED_PROVINCE_IDS,
+  PROVINCE_ID_TO_HCP_NAME,
+  aggregateByProvinceSector,
   formatLocaleNumber,
   formatLocalePercent,
   type AiTrendSnapshotData,
@@ -29,8 +32,11 @@ interface AiSignalsPanelProps {
 export function AiSignalsPanel({ data, lang, isDark }: AiSignalsPanelProps) {
   const copy = OBSERVATORY_COPY[lang].aiSignals;
   const [query, setQuery] = useState('');
-  const [minSample, setMinSample] = useState<0 | 25>(25);
+  const [selectedProvince, setSelectedProvince] = useState<string>('all');
+  const [minSample, setMinSample] = useState<0 | 25>(0);
   const [sortBy, setSortBy] = useState<'appearances' | 'rate'>('appearances');
+  const [page, setPage] = useState(1);
+  const [pageSize, setPageSize] = useState<10 | 20 | 50>(10);
 
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const chartRef = useRef<Chart<'bar'> | null>(null);
@@ -164,15 +170,27 @@ export function AiSignalsPanel({ data, lang, isDark }: AiSignalsPanelProps) {
     };
   }, [sortedSectors, copy, lang, isDark]);
 
+  const provinceGroups = useMemo(
+    () => aggregateByProvinceSector(data.city_sector_groups),
+    [data.city_sector_groups]
+  );
+
   const filteredGroups = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return data.city_sector_groups
+    return provinceGroups
       .filter((row) => {
+        if (selectedProvince !== 'all' && row.provinceId !== selectedProvince) return false;
         if (row.grouped_appearances < minSample) return false;
         if (!q) return true;
+        const localizedProvince = (
+          copy.provinces[row.provinceId] ?? PROVINCE_ID_TO_HCP_NAME[row.provinceId]
+        ).toLowerCase();
+        const canonicalProvince = PROVINCE_ID_TO_HCP_NAME[row.provinceId].toLowerCase();
         const localizedSector = (copy.sectors[row.sector] ?? row.sector).toLowerCase();
         return (
-          row.city.toLowerCase().includes(q) ||
+          localizedProvince.includes(q) ||
+          canonicalProvince.includes(q) ||
+          row.provinceId.toLowerCase().includes(q) ||
           row.sector.toLowerCase().includes(q) ||
           localizedSector.includes(q)
         );
@@ -189,9 +207,38 @@ export function AiSignalsPanel({ data, lang, isDark }: AiSignalsPanelProps) {
           b.mention_rate_percent - a.mention_rate_percent
         );
       });
-  }, [data.city_sector_groups, minSample, query, sortBy, copy.sectors]);
+  }, [provinceGroups, selectedProvince, minSample, query, sortBy, copy.provinces, copy.sectors]);
 
-  const displayedRows = filteredGroups.slice(0, 18);
+  useEffect(() => {
+    setPage(1);
+  }, [query, selectedProvince, minSample, sortBy, pageSize]);
+
+  const totalRows = filteredGroups.length;
+  const totalPages = Math.max(1, Math.ceil(totalRows / pageSize));
+  const currentPage = Math.min(Math.max(1, page), totalPages);
+  const startIndex = (currentPage - 1) * pageSize;
+  const endIndex = Math.min(startIndex + pageSize, totalRows);
+  const displayedRows = filteredGroups.slice(startIndex, endIndex);
+
+  const pageItems = useMemo(() => {
+    const pages: Array<number | 'ellipsis'> = [];
+    if (totalPages <= 7) {
+      for (let i = 1; i <= totalPages; i += 1) {
+        pages.push(i);
+      }
+      return pages;
+    }
+    pages.push(1);
+    const start = Math.max(2, currentPage - 1);
+    const end = Math.min(totalPages - 1, currentPage + 1);
+    if (start > 2) pages.push('ellipsis');
+    for (let i = start; i <= end; i += 1) {
+      pages.push(i);
+    }
+    if (end < totalPages - 1) pages.push('ellipsis');
+    pages.push(totalPages);
+    return pages;
+  }, [currentPage, totalPages]);
 
   return (
     <section
@@ -279,7 +326,7 @@ export function AiSignalsPanel({ data, lang, isDark }: AiSignalsPanelProps) {
         </div>
       </div>
 
-      {/* Interactive City x Sector Table */}
+      {/* Interactive Province x Sector Table */}
       <div className="space-y-4 border-t border-[#DCE3EC] pt-6 dark:border-[#1E324D]">
         <div className="flex flex-col justify-between gap-3 lg:flex-row lg:items-center">
           <h3 className="text-base font-bold text-[#0F2440] dark:text-[#EDF3FA]">
@@ -287,7 +334,21 @@ export function AiSignalsPanel({ data, lang, isDark }: AiSignalsPanelProps) {
           </h3>
 
           <div className="flex flex-wrap items-center gap-2">
-            <div className="relative min-w-[200px] flex-1 sm:flex-none">
+            <select
+              value={selectedProvince}
+              onChange={(e) => setSelectedProvince(e.target.value)}
+              aria-label={copy.colCity}
+              className="min-h-[36px] rounded-lg border border-[#DCE3EC] bg-[#F7F9FB] px-3 py-1.5 text-xs font-medium text-[#0F2440] focus:border-[#164B8C] focus:bg-white focus:outline-none dark:border-[#1E324D] dark:bg-[#132948] dark:text-[#EDF3FA]"
+            >
+              <option value="all">{copy.allProvincesLabel}</option>
+              {ORDERED_PROVINCE_IDS.map((provinceId) => (
+                <option key={provinceId} value={provinceId}>
+                  {copy.provinces[provinceId] ?? PROVINCE_ID_TO_HCP_NAME[provinceId]}
+                </option>
+              ))}
+            </select>
+
+            <div className="relative min-w-[190px] flex-1 sm:flex-none">
               <Search
                 className="pointer-events-none absolute top-1/2 start-3 h-3.5 w-3.5 -translate-y-1/2 text-[#5B708B] dark:text-[#8CA3BE]"
                 aria-hidden="true"
@@ -315,17 +376,6 @@ export function AiSignalsPanel({ data, lang, isDark }: AiSignalsPanelProps) {
             <div className="inline-flex items-center gap-1 rounded-lg border border-[#DCE3EC] bg-[#F7F9FB] p-0.5 dark:border-[#1E324D] dark:bg-[#0B192E]">
               <button
                 type="button"
-                onClick={() => setMinSample(25)}
-                className={`min-h-[30px] rounded-md px-2.5 py-1 text-xs font-semibold whitespace-nowrap shrink-0 transition-colors ${
-                  minSample === 25
-                    ? 'bg-[#164B8C] text-white dark:bg-[#5D9CEC] dark:text-[#091526]'
-                    : 'text-[#44556B] hover:text-[#0F2440] dark:text-[#B6C7DC] dark:hover:text-[#EDF3FA]'
-                }`}
-              >
-                {copy.minSample25}
-              </button>
-              <button
-                type="button"
                 onClick={() => setMinSample(0)}
                 className={`min-h-[30px] rounded-md px-2.5 py-1 text-xs font-semibold whitespace-nowrap shrink-0 transition-colors ${
                   minSample === 0
@@ -334,6 +384,17 @@ export function AiSignalsPanel({ data, lang, isDark }: AiSignalsPanelProps) {
                 }`}
               >
                 {copy.minSampleAll}
+              </button>
+              <button
+                type="button"
+                onClick={() => setMinSample(25)}
+                className={`min-h-[30px] rounded-md px-2.5 py-1 text-xs font-semibold whitespace-nowrap shrink-0 transition-colors ${
+                  minSample === 25
+                    ? 'bg-[#164B8C] text-white dark:bg-[#5D9CEC] dark:text-[#091526]'
+                    : 'text-[#44556B] hover:text-[#0F2440] dark:text-[#B6C7DC] dark:hover:text-[#EDF3FA]'
+                }`}
+              >
+                {copy.minSample25}
               </button>
             </div>
 
@@ -349,51 +410,134 @@ export function AiSignalsPanel({ data, lang, isDark }: AiSignalsPanelProps) {
         </div>
 
         {displayedRows.length > 0 ? (
-          <div className="overflow-x-auto rounded-lg border border-[#DCE3EC] dark:border-[#1E324D]">
-            <table className="w-full min-w-[600px] border-collapse text-xs">
-              <thead>
-                <tr className="border-b border-[#DCE3EC] bg-[#F7F9FB] text-[#5B708B] dark:border-[#1E324D] dark:bg-[#0B192E] dark:text-[#9FB3CA]">
-                  <th className="px-4 py-2.5 text-start font-semibold">{copy.colCity}</th>
-                  <th className="px-4 py-2.5 text-start font-semibold">{copy.colSector}</th>
-                  <th className="px-4 py-2.5 text-end font-semibold">{copy.colAppearances}</th>
-                  <th className="px-4 py-2.5 text-end font-semibold">{copy.colDirect}</th>
-                  <th className="px-4 py-2.5 text-end font-semibold">{copy.colLiteracy}</th>
-                  <th className="px-4 py-2.5 text-end font-semibold">{copy.colRate}</th>
-                </tr>
-              </thead>
-              <tbody>
-                {displayedRows.map((row) => (
-                  <tr
-                    key={`${row.city}-${row.sector}`}
-                    className="border-b border-[#EDF1F6] last:border-b-0 hover:bg-[#F7F9FB]/80 dark:border-[#1E324D] dark:hover:bg-[#132948]/50"
-                  >
-                    <td className="px-4 py-2.5 font-medium text-[#0F2440] dark:text-[#EDF3FA]">
-                      <span>{row.city}</span>
-                      {row.grouped_appearances < 25 && (
-                        <span className="ms-2 text-[11px] font-normal text-[#5B708B] dark:text-[#9FB3CA]">
-                          · {copy.smallSampleHint}
-                        </span>
-                      )}
-                    </td>
-                    <td className="px-4 py-2.5 text-[#44556B] dark:text-[#B6C7DC]">
-                      {copy.sectors[row.sector] ?? row.sector}
-                    </td>
-                    <td className="font-mono-tabular px-4 py-2.5 text-end text-[#0F2440] dark:text-[#EDF3FA]">
-                      {formatLocaleNumber(row.grouped_appearances, lang)}
-                    </td>
-                    <td className="font-mono-tabular px-4 py-2.5 text-end text-[#164B8C] dark:text-[#63A4F5]">
-                      {formatLocaleNumber(row.direct_ai_tooling, lang)}
-                    </td>
-                    <td className="font-mono-tabular px-4 py-2.5 text-end text-[#087A4B] dark:text-[#24C284]">
-                      {formatLocaleNumber(row.general_ai_literacy, lang)}
-                    </td>
-                    <td className="font-mono-tabular px-4 py-2.5 text-end font-semibold text-[#0F2440] dark:text-[#EDF3FA]">
-                      {formatLocalePercent(row.mention_rate_percent, lang, 2)}
-                    </td>
+          <div className="space-y-3">
+            <div className="overflow-x-auto rounded-lg border border-[#DCE3EC] dark:border-[#1E324D]">
+              <table className="w-full min-w-[600px] border-collapse text-xs">
+                <thead>
+                  <tr className="border-b border-[#DCE3EC] bg-[#F7F9FB] text-[#5B708B] dark:border-[#1E324D] dark:bg-[#0B192E] dark:text-[#9FB3CA]">
+                    <th className="px-4 py-2.5 text-start font-semibold">{copy.colCity}</th>
+                    <th className="px-4 py-2.5 text-start font-semibold">{copy.colSector}</th>
+                    <th className="px-4 py-2.5 text-end font-semibold">{copy.colAppearances}</th>
+                    <th className="px-4 py-2.5 text-end font-semibold">{copy.colDirect}</th>
+                    <th className="px-4 py-2.5 text-end font-semibold">{copy.colLiteracy}</th>
+                    <th className="px-4 py-2.5 text-end font-semibold">{copy.colRate}</th>
                   </tr>
-                ))}
-              </tbody>
-            </table>
+                </thead>
+                <tbody>
+                  {displayedRows.map((row) => (
+                    <tr
+                      key={`${row.provinceId}-${row.sector}`}
+                      className="border-b border-[#EDF1F6] last:border-b-0 hover:bg-[#F7F9FB]/80 dark:border-[#1E324D] dark:hover:bg-[#132948]/50"
+                    >
+                      <td className="px-4 py-2.5 font-medium text-[#0F2440] dark:text-[#EDF3FA]">
+                        <span>{copy.provinces[row.provinceId] ?? PROVINCE_ID_TO_HCP_NAME[row.provinceId]}</span>
+                        {row.grouped_appearances < 25 && (
+                          <span className="ms-2 text-[11px] font-normal text-[#5B708B] dark:text-[#9FB3CA]">
+                            · {copy.smallSampleHint}
+                          </span>
+                        )}
+                      </td>
+                      <td className="px-4 py-2.5 text-[#44556B] dark:text-[#B6C7DC]">
+                        {copy.sectors[row.sector] ?? row.sector}
+                      </td>
+                      <td className="font-mono-tabular px-4 py-2.5 text-end text-[#0F2440] dark:text-[#EDF3FA]">
+                        {formatLocaleNumber(row.grouped_appearances, lang)}
+                      </td>
+                      <td className="font-mono-tabular px-4 py-2.5 text-end text-[#164B8C] dark:text-[#63A4F5]">
+                        {formatLocaleNumber(row.direct_ai_tooling, lang)}
+                      </td>
+                      <td className="font-mono-tabular px-4 py-2.5 text-end text-[#087A4B] dark:text-[#24C284]">
+                        {formatLocaleNumber(row.general_ai_literacy, lang)}
+                      </td>
+                      <td className="font-mono-tabular px-4 py-2.5 text-end font-semibold text-[#0F2440] dark:text-[#EDF3FA]">
+                        {formatLocalePercent(row.mention_rate_percent, lang, 2)}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+
+            {/* Pager bar */}
+            <nav
+              aria-label={copy.tableTitle}
+              className="flex flex-col justify-between gap-3 rounded-lg border border-[#DCE3EC] bg-[#F7F9FB] px-3.5 py-2.5 text-xs text-[#44556B] sm:flex-row sm:items-center dark:border-[#1E324D] dark:bg-[#0B192E] dark:text-[#B6C7DC]"
+            >
+              <div className="flex flex-wrap items-center gap-3">
+                <p className="font-mono-tabular">
+                  {copy.pagerShowing}{' '}
+                  <span className="font-semibold text-[#0F2440] dark:text-[#EDF3FA]">
+                    {formatLocaleNumber(startIndex + 1, lang)}–{formatLocaleNumber(endIndex, lang)}
+                  </span>{' '}
+                  {copy.pagerOf}{' '}
+                  <span className="font-semibold text-[#0F2440] dark:text-[#EDF3FA]">
+                    {formatLocaleNumber(totalRows, lang)}
+                  </span>
+                </p>
+
+                <label className="inline-flex items-center gap-1.5">
+                  <span className="text-[#5B708B] dark:text-[#9FB3CA]">{copy.pagerRowsPerPage}</span>
+                  <select
+                    value={pageSize}
+                    onChange={(e) => setPageSize(Number(e.target.value) as 10 | 20 | 50)}
+                    className="min-h-[30px] rounded-md border border-[#DCE3EC] bg-white px-2 py-1 text-xs font-medium text-[#0F2440] focus:border-[#164B8C] focus:outline-none dark:border-[#243B59] dark:bg-[#132948] dark:text-[#EDF3FA]"
+                  >
+                    <option value={10}>{formatLocaleNumber(10, lang)}</option>
+                    <option value={20}>{formatLocaleNumber(20, lang)}</option>
+                    <option value={50}>{formatLocaleNumber(50, lang)}</option>
+                  </select>
+                </label>
+              </div>
+
+              <div className="flex flex-wrap items-center gap-1">
+                <button
+                  type="button"
+                  onClick={() => setPage((p) => Math.max(1, p - 1))}
+                  disabled={currentPage <= 1}
+                  className="inline-flex min-h-[32px] items-center gap-1 rounded-md border border-[#DCE3EC] bg-white px-2.5 py-1 text-xs font-semibold text-[#0F2440] transition-colors hover:border-[#164B8C] disabled:cursor-not-allowed disabled:opacity-45 dark:border-[#243B59] dark:bg-[#132948] dark:text-[#EDF3FA] dark:hover:border-[#5D9CEC]"
+                >
+                  <ChevronLeft className="h-3.5 w-3.5 rtl:rotate-180" aria-hidden="true" />
+                  <span className="hidden sm:inline">{copy.pagerPrev}</span>
+                </button>
+
+                {pageItems.map((item, idx) =>
+                  item === 'ellipsis' ? (
+                    <span
+                      key={`ellipsis-${idx}`}
+                      className="px-1.5 text-xs text-[#5B708B] dark:text-[#9FB3CA]"
+                      aria-hidden="true"
+                    >
+                      …
+                    </span>
+                  ) : (
+                    <button
+                      key={item}
+                      type="button"
+                      onClick={() => setPage(item)}
+                      aria-label={`${copy.pagerPageAria} ${item}`}
+                      aria-current={item === currentPage ? 'page' : undefined}
+                      className={`font-mono-tabular min-h-[32px] min-w-[32px] rounded-md border px-2 py-1 text-xs font-semibold transition-colors ${
+                        item === currentPage
+                          ? 'border-[#164B8C] bg-[#164B8C] text-white dark:border-[#5D9CEC] dark:bg-[#5D9CEC] dark:text-[#091526]'
+                          : 'border-[#DCE3EC] bg-white text-[#44556B] hover:border-[#164B8C] hover:text-[#0F2440] dark:border-[#243B59] dark:bg-[#132948] dark:text-[#B6C7DC] dark:hover:border-[#5D9CEC] dark:hover:text-[#EDF3FA]'
+                      }`}
+                    >
+                      {formatLocaleNumber(item, lang)}
+                    </button>
+                  )
+                )}
+
+                <button
+                  type="button"
+                  onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
+                  disabled={currentPage >= totalPages}
+                  className="inline-flex min-h-[32px] items-center gap-1 rounded-md border border-[#DCE3EC] bg-white px-2.5 py-1 text-xs font-semibold text-[#0F2440] transition-colors hover:border-[#164B8C] disabled:cursor-not-allowed disabled:opacity-45 dark:border-[#243B59] dark:bg-[#132948] dark:text-[#EDF3FA] dark:hover:border-[#5D9CEC]"
+                >
+                  <span className="hidden sm:inline">{copy.pagerNext}</span>
+                  <ChevronRight className="h-3.5 w-3.5 rtl:rotate-180" aria-hidden="true" />
+                </button>
+              </div>
+            </nav>
           </div>
         ) : (
           <div className="rounded-lg border border-[#DCE3EC] bg-[#F7F9FB] p-6 text-center dark:border-[#1E324D] dark:bg-[#0B192E]">
@@ -402,6 +546,7 @@ export function AiSignalsPanel({ data, lang, isDark }: AiSignalsPanelProps) {
               type="button"
               onClick={() => {
                 setQuery('');
+                setSelectedProvince('all');
                 setMinSample(0);
               }}
               className="mt-3 min-h-[34px] rounded-md border border-[#164B8C] px-3.5 py-1.5 text-xs font-semibold text-[#164B8C] hover:bg-[#164B8C] hover:text-white dark:border-[#5D9CEC] dark:text-[#63A4F5]"

@@ -208,6 +208,108 @@ export const PROVINCE_ID_TO_HCP_NAME: Record<ProvinceId, string> = {
   sidi_bennour: 'Sidi Bennour',
 };
 
+export const ORDERED_PROVINCE_IDS: readonly ProvinceId[] = [
+  'casablanca',
+  'mediouna',
+  'nouaceur',
+  'el_jadida',
+  'berrechid',
+  'settat',
+  'mohammedia',
+  'sidi_bennour',
+  'benslimane',
+];
+
+export const CITY_TO_PROVINCE_ID: Record<string, ProvinceId> = {
+  casablanca: 'casablanca',
+  'ain-chock': 'casablanca',
+  'ain-sebaa': 'casablanca',
+  'al fida': 'casablanca',
+  'hay-hassani': 'casablanca',
+  'maârif': 'casablanca',
+  maarif: 'casablanca',
+  'moulay rachid': 'casablanca',
+  'roches noires': 'casablanca',
+  'sidi belyout': 'casablanca',
+  'sidi bernoussi': 'casablanca',
+  'sidi moumen': 'casablanca',
+  'sidi othmane': 'casablanca',
+  'mohammédia': 'mohammedia',
+  mohammedia: 'mohammedia',
+  'ain harrouda': 'mohammedia',
+  'médiouna': 'mediouna',
+  mediouna: 'mediouna',
+  'tit mellil': 'mediouna',
+  nouaceur: 'nouaceur',
+  bouskoura: 'nouaceur',
+  'dar bouazza': 'nouaceur',
+  'oulad salah': 'nouaceur',
+  berrechid: 'berrechid',
+  deroua: 'berrechid',
+  'had soualem': 'berrechid',
+  settat: 'settat',
+  'el jadida': 'el_jadida',
+  'sidi bennour': 'sidi_bennour',
+  benslimane: 'benslimane',
+  bouznika: 'benslimane',
+};
+
+export interface AiTrendProvinceSectorRow {
+  provinceId: ProvinceId;
+  sector: string;
+  grouped_appearances: number;
+  ai_signals: number;
+  direct_ai_tooling: number;
+  general_ai_literacy: number;
+  mention_rate_percent: number;
+}
+
+export function aggregateByProvinceSector(
+  rows: AiTrendCitySectorRow[]
+): AiTrendProvinceSectorRow[] {
+  const buckets = new Map<string, AiTrendProvinceSectorRow>();
+
+  for (const row of rows) {
+    const normalizedCity = row.city.trim().toLowerCase();
+    if (!normalizedCity || normalizedCity === 'unknown') {
+      continue;
+    }
+    const provinceId = CITY_TO_PROVINCE_ID[normalizedCity];
+    if (!provinceId) {
+      continue;
+    }
+
+    const key = `${provinceId}::${row.sector}`;
+    const existing = buckets.get(key);
+    if (existing) {
+      existing.grouped_appearances += row.grouped_appearances;
+      existing.ai_signals += row.ai_signals;
+      existing.direct_ai_tooling += row.direct_ai_tooling;
+      existing.general_ai_literacy += row.general_ai_literacy;
+    } else {
+      buckets.set(key, {
+        provinceId,
+        sector: row.sector,
+        grouped_appearances: row.grouped_appearances,
+        ai_signals: row.ai_signals,
+        direct_ai_tooling: row.direct_ai_tooling,
+        general_ai_literacy: row.general_ai_literacy,
+        mention_rate_percent: 0,
+      });
+    }
+  }
+
+  const aggregated = Array.from(buckets.values());
+  for (const item of aggregated) {
+    item.mention_rate_percent =
+      item.grouped_appearances > 0
+        ? (item.ai_signals / item.grouped_appearances) * 100
+        : 0;
+  }
+
+  return aggregated;
+}
+
 let cachedPayload: Omit<ObservatoryDatasets, 'loading' | 'error'> | null = null;
 let inflightPromise: Promise<Omit<ObservatoryDatasets, 'loading' | 'error'>> | null = null;
 
