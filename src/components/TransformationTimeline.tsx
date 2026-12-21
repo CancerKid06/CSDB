@@ -1,5 +1,7 @@
+import { AnimatePresence, motion } from 'motion/react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import type { TimelineStep } from '../data/translations';
+import { INSTITUTIONAL_EASE } from './InstitutionalMotion';
 
 export type { TimelineStep };
 
@@ -91,9 +93,11 @@ export function TransformationTimeline({
           className="absolute top-4 end-[12.5%] start-[12.5%] h-0.5 bg-[#DCE3EC] dark:bg-[#243B59]"
           aria-hidden="true"
         />
-        <div
-          className="absolute top-4 start-[12.5%] h-0.5 bg-[#164B8C] transition-all duration-200 dark:bg-[#5D9CEC]"
-          style={{ width: `${progressPercent * 0.75}%` }}
+        <motion.div
+          className="absolute top-4 start-[12.5%] h-0.5 w-[75%] origin-left bg-[linear-gradient(90deg,#0B2547_0%,#C8962E_55%,#087A4B_100%)] rtl:origin-right dark:bg-[linear-gradient(90deg,#5D9CEC_0%,#F6C84C_55%,#24C284_100%)]"
+          initial={false}
+          animate={{ scaleX: progressPercent / 100 }}
+          transition={{ duration: 0.42, ease: INSTITUTIONAL_EASE }}
           aria-hidden="true"
         />
 
@@ -115,16 +119,28 @@ export function TransformationTimeline({
                 onClick={() => onSelectStep(step.id)}
                 className="group flex flex-col items-center text-center focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#164B8C]"
               >
-                <span
-                  className={`font-mono-tabular relative z-10 flex h-8 w-8 items-center justify-center rounded-full border-2 text-xs font-bold transition-all duration-150 ${
-                    isSelected
-                      ? 'scale-110 border-[#164B8C] bg-[#164B8C] text-white shadow-sm dark:border-[#5D9CEC] dark:bg-[#5D9CEC] dark:text-[#091526]'
-                      : isVisited
-                        ? 'border-[#164B8C] bg-white text-[#164B8C] dark:border-[#5D9CEC] dark:bg-[#0E1F38] dark:text-[#5D9CEC]'
-                        : 'border-[#C5D0DE] bg-white text-[#5B708B] group-hover:border-[#8EA0B8] group-hover:text-[#0F2440] dark:border-[#2B4364] dark:bg-[#0E1F38] dark:text-[#9FB3CA] dark:group-hover:border-[#4E6D96] dark:group-hover:text-[#EDF3FA]'
-                  }`}
-                >
-                  {index + 1}
+                <span className="relative z-10 flex h-8 w-8 items-center justify-center">
+                  {isSelected && (
+                    <motion.span
+                      layoutId="timeline-active-ring"
+                      transition={{ type: 'spring', stiffness: 360, damping: 28 }}
+                      aria-hidden="true"
+                      className="absolute -inset-1 rounded-full bg-[#C8962E]/25 dark:bg-[#F6C84C]/25"
+                    />
+                  )}
+                  <motion.span
+                    animate={isSelected ? { scale: 1.12 } : { scale: 1 }}
+                    transition={{ type: 'spring', stiffness: 400, damping: 24 }}
+                    className={`font-mono-tabular relative flex h-8 w-8 items-center justify-center rounded-full border-2 text-xs font-bold transition-colors duration-150 ${
+                      isSelected
+                        ? 'border-[#0B2547] bg-[#0B2547] text-[#F6C84C] shadow-sm dark:border-[#5D9CEC] dark:bg-[#5D9CEC] dark:text-[#091526]'
+                        : isVisited
+                          ? 'border-[#164B8C] bg-white text-[#164B8C] dark:border-[#5D9CEC] dark:bg-[#0E1F38] dark:text-[#5D9CEC]'
+                          : 'border-[#C5D0DE] bg-white text-[#5B708B] group-hover:border-[#C8962E] group-hover:text-[#0B2547] dark:border-[#2B4364] dark:bg-[#0E1F38] dark:text-[#9FB3CA] dark:group-hover:border-[#F6C84C] dark:group-hover:text-[#EDF3FA]'
+                    }`}
+                  >
+                    {index + 1}
+                  </motion.span>
                 </span>
 
                 <span
@@ -203,75 +219,96 @@ export function TransformationTimeline({
       </div>
 
       {/* Active timeline stage content */}
-      <div
-        role="tabpanel"
-        aria-live="polite"
-        className="mt-8 rounded-xl border border-[#DCE3EC] bg-[#F7F9FB] p-5 sm:p-6 dark:border-[#1E324D] dark:bg-[#0B192E]"
-      >
-        <div className="flex flex-wrap items-baseline justify-between gap-3 border-b border-[#DCE3EC] pb-4 dark:border-[#1E324D]">
-          <div>
-            <p className={`text-xs font-semibold ${phaseAccent}`}>
-              {activeStep.stepNumber} {labels.ofWord} {steps.length} · {activeStep.phaseLabel}
-            </p>
-            <h3 className="mt-1 text-lg font-bold text-[#0F2440] sm:text-xl dark:text-[#EDF3FA]">
-              <span className="font-mono-tabular text-[#164B8C] dark:text-[#63A4F5]">
-                {activeStep.period}
-              </span>{' '}
-              — {activeStep.title}
-            </h3>
-          </div>
-        </div>
-
-        <p className="mt-4 text-sm font-medium leading-relaxed text-[#0F2440] sm:text-base dark:text-[#EDF3FA]">
-          {activeStep.summary}
-        </p>
-
-        <div className="mt-5 grid grid-cols-1 gap-6 lg:grid-cols-12">
-          <div className="space-y-3 lg:col-span-7">
-            <p className="text-xs font-semibold text-[#5B708B] dark:text-[#9FB3CA]">
-              {labels.pointsHeading}
-            </p>
-            <ul className="space-y-2.5 text-sm leading-relaxed text-[#334863] dark:text-[#C8D7EA]">
-              {activeStep.keyPoints.map((point) => (
-                <li key={point} className="flex items-start gap-2.5">
-                  <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#164B8C] dark:bg-[#5D9CEC]" />
-                  <span>{point}</span>
-                </li>
-              ))}
-            </ul>
-            <div className="rounded-lg border border-[#DCE3EC] bg-white p-4 dark:border-[#1E324D] dark:bg-[#0E1F38]">
-              <p className="text-xs font-semibold text-[#087A4B] dark:text-[#24C284]">
-                {labels.workerImpactHeading}
+      <AnimatePresence mode="wait">
+        <motion.div
+          key={activeStep.id}
+          role="tabpanel"
+          aria-live="polite"
+          initial={{ opacity: 0, y: 12 }}
+          animate={{ opacity: 1, y: 0 }}
+          exit={{ opacity: 0, y: -8 }}
+          transition={{ duration: 0.28, ease: INSTITUTIONAL_EASE }}
+          className="mt-8 rounded-xl border border-[#DCE3EC] bg-[#F7F9FB] p-5 sm:p-6 dark:border-[#1E324D] dark:bg-[#0B192E]"
+        >
+          <div className="flex flex-wrap items-baseline justify-between gap-3 border-b border-[#DCE3EC] pb-4 dark:border-[#1E324D]">
+            <div>
+              <p className={`text-xs font-semibold ${phaseAccent}`}>
+                {activeStep.stepNumber} {labels.ofWord} {steps.length} · {activeStep.phaseLabel}
               </p>
-              <p className="mt-1 text-sm leading-relaxed text-[#0F2440] dark:text-[#EDF3FA]">
-                {activeStep.workerImpact}
-              </p>
+              <h3 className="mt-1 text-lg font-bold text-[#0F2440] sm:text-xl dark:text-[#EDF3FA]">
+                <span className="font-mono-tabular text-[#164B8C] dark:text-[#F6C84C]">
+                  {activeStep.period}
+                </span>{' '}
+                — {activeStep.title}
+              </h3>
             </div>
           </div>
 
-          <div className="space-y-3 lg:col-span-5">
-            <p className="text-xs font-semibold text-[#5B708B] dark:text-[#9FB3CA]">
-              {labels.comparisonHeading}
-            </p>
-            <div className="rounded-lg border border-[#C62838]/25 bg-white p-4 dark:border-[#F05D6B]/30 dark:bg-[#0E1F38]">
-              <p className="text-xs font-semibold text-[#C62838] dark:text-[#F05D6B]">
-                {labels.beforeLabel}
+          <p className="mt-4 text-sm font-medium leading-relaxed text-[#0F2440] sm:text-base dark:text-[#EDF3FA]">
+            {activeStep.summary}
+          </p>
+
+          <div className="mt-5 grid grid-cols-1 gap-6 lg:grid-cols-12">
+            <div className="space-y-3 lg:col-span-7">
+              <p className="text-xs font-semibold text-[#5B708B] dark:text-[#9FB3CA]">
+                {labels.pointsHeading}
               </p>
-              <p className="mt-1.5 text-sm leading-relaxed text-[#0F2440] dark:text-[#EDF3FA]">
-                {activeStep.beforePoint}
-              </p>
+              <ul className="space-y-2.5 text-sm leading-relaxed text-[#334863] dark:text-[#C8D7EA]">
+                {activeStep.keyPoints.map((point, idx) => (
+                  <motion.li
+                    key={point}
+                    initial={{ opacity: 0, x: -6 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    transition={{ duration: 0.25, delay: 0.05 * idx, ease: INSTITUTIONAL_EASE }}
+                    className="flex items-start gap-2.5"
+                  >
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#C8962E] dark:bg-[#F6C84C]" />
+                    <span>{point}</span>
+                  </motion.li>
+                ))}
+              </ul>
+              <div className="rounded-lg border border-[#DCE3EC] bg-white p-4 transition-shadow hover:shadow-sm dark:border-[#1E324D] dark:bg-[#0E1F38]">
+                <p className="text-xs font-semibold text-[#087A4B] dark:text-[#24C284]">
+                  {labels.workerImpactHeading}
+                </p>
+                <p className="mt-1 text-sm leading-relaxed text-[#0F2440] dark:text-[#EDF3FA]">
+                  {activeStep.workerImpact}
+                </p>
+              </div>
             </div>
-            <div className="rounded-lg border border-[#087A4B]/30 bg-white p-4 dark:border-[#24C284]/30 dark:bg-[#0E1F38]">
-              <p className="text-xs font-semibold text-[#087A4B] dark:text-[#24C284]">
-                {labels.afterLabel}
+
+            <div className="space-y-3 lg:col-span-5">
+              <p className="text-xs font-semibold text-[#5B708B] dark:text-[#9FB3CA]">
+                {labels.comparisonHeading}
               </p>
-              <p className="mt-1.5 text-sm leading-relaxed text-[#0F2440] dark:text-[#EDF3FA]">
-                {activeStep.afterPoint}
-              </p>
+              <motion.div
+                whileHover={{ y: -2 }}
+                transition={{ duration: 0.18 }}
+                className="rounded-lg border border-[#C62838]/25 bg-white p-4 dark:border-[#F05D6B]/30 dark:bg-[#0E1F38]"
+              >
+                <p className="text-xs font-semibold text-[#C62838] dark:text-[#F05D6B]">
+                  {labels.beforeLabel}
+                </p>
+                <p className="mt-1.5 text-sm leading-relaxed text-[#0F2440] dark:text-[#EDF3FA]">
+                  {activeStep.beforePoint}
+                </p>
+              </motion.div>
+              <motion.div
+                whileHover={{ y: -2 }}
+                transition={{ duration: 0.18 }}
+                className="rounded-lg border border-[#087A4B]/30 bg-white p-4 dark:border-[#24C284]/30 dark:bg-[#0E1F38]"
+              >
+                <p className="text-xs font-semibold text-[#087A4B] dark:text-[#24C284]">
+                  {labels.afterLabel}
+                </p>
+                <p className="mt-1.5 text-sm leading-relaxed text-[#0F2440] dark:text-[#EDF3FA]">
+                  {activeStep.afterPoint}
+                </p>
+              </motion.div>
             </div>
           </div>
-        </div>
-      </div>
+        </motion.div>
+      </AnimatePresence>
     </div>
   );
 }

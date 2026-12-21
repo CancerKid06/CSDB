@@ -21,8 +21,10 @@ import {
   CasablancaSkylineVector,
   HeroGeometricLattice,
   PillarGeometricEmblem,
+  RegionalImageFrame,
   ZelligeSectionDivider,
 } from './components/RegionalArt';
+import { PageHeroBanner } from './components/PageHeroBanner';
 import {
   AnimatedStatValue,
   HeroParallaxBackdrop,
@@ -32,6 +34,15 @@ import {
   ScrollReveal,
 } from './components/InstitutionalMotion';
 import casablancaHeroImg from './assets/images/hassan_ii_casablanca_hd_1797683513684.jpg';
+import bannerAvantApresImg from './assets/images/banner_avant_apres_1797894207691.jpg';
+import bannerCompetencesImg from './assets/images/banner_competences_1797894210583.jpg';
+import bannerProfilIaImg from './assets/images/banner_profil_ia_1797894209725.jpg';
+import bannerSolutionsImg from './assets/images/banner_solutions_1797894208667.jpg';
+import bannerSourcesImg from './assets/images/banner_sources_1797894210448.jpg';
+import solutionReskillingImg from './assets/images/solution_reskilling_card_1797894211847.jpg';
+import sectorFinanceImg from './assets/images/sector_finance_casa_1797110303785.jpg';
+import casaWorkforceImg from './assets/images/casa_settat_workforce_1797536470565.jpg';
+import sectorDevelopersImg from './assets/images/sector_developers_morocco_1797110304349.jpg';
 import { SectorsSection } from './components/SectorsSection';
 import { SectorDetailView } from './components/SectorDetailView';
 import { SectorComparisonView } from './components/SectorComparisonView';
@@ -281,26 +292,16 @@ export default function App() {
     viewMode.type === 'sector' ? `sector-${viewMode.sectorId}` : viewMode.type;
 
   const renderBeforeAfterSection = () => (
-    <section id="avant-apres" aria-labelledby="avant-apres-title" className="space-y-6">
-      <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
-        <div>
-          <p className="text-xs font-medium text-[#5B708B] dark:text-[#9FB3CA]">
-            {t.beforeAfter.kicker}
-          </p>
-          <h1
-            id="avant-apres-title"
-            className="mt-1 text-2xl font-extrabold tracking-tight text-[#0F2440] sm:text-3xl dark:text-[#EDF3FA]"
-          >
-            {t.beforeAfter.title}
-          </h1>
-          <p className="mt-1 text-xs text-[#5B708B] dark:text-[#9FB3CA]">
-            {t.beforeAfter.subtitleMeta}
-          </p>
-        </div>
-        <div className="hidden lg:block lg:w-[340px]">
-          <CasablancaSkylineVector ariaLabel={t.beforeAfter.title} />
-        </div>
-      </div>
+    <section id="avant-apres" aria-labelledby="avant-apres-title" className="space-y-8">
+      <PageHeroBanner
+        id="avant-apres-title"
+        image={bannerAvantApresImg}
+        imageAlt={t.beforeAfter.title}
+        kicker={t.beforeAfter.kicker}
+        title={t.beforeAfter.title}
+        subtitle={t.beforeAfter.subtitleMeta}
+        accentTone="navy"
+      />
 
       <TransformationTimeline
         guide={t.beforeAfter.timelineGuide}
@@ -320,66 +321,74 @@ export default function App() {
         }}
       />
 
-      <div className="rounded-xl border border-[#DCE3EC] bg-white p-6 dark:border-[#1E324D] dark:bg-[#0E1F38]">
-        <div className="mb-4 space-y-1.5">
-          <h2 className="text-base font-bold text-[#0F2440] dark:text-[#EDF3FA]">
-            {t.beforeAfter.iloTitle}
-          </h2>
-          <p className="max-w-3xl text-sm leading-relaxed text-[#44556B] dark:text-[#B6C7DC]">
-            {t.beforeAfter.chartGuide}
-          </p>
-        </div>
+      <ZelligeSectionDivider />
 
-        <div className="mb-5 grid grid-cols-1 gap-3 rounded-lg border border-[#DCE3EC] bg-[#F7F9FB] p-4 sm:grid-cols-3 dark:border-[#1E324D] dark:bg-[#0B192E]">
-          {t.beforeAfter.iloBenchmarks.map((item) => (
-            <div key={item.label} className="flex items-baseline justify-between gap-2 sm:block">
-              <p className="font-mono-tabular text-xl font-bold text-[#0F2440] dark:text-[#EDF3FA]">
-                {item.value}
-              </p>
-              <p className="text-xs text-[#44556B] dark:text-[#B6C7DC]">{item.label}</p>
-            </div>
-          ))}
-          <p className="text-xs leading-relaxed text-[#5B708B] sm:col-span-3 sm:border-t sm:border-[#DCE3EC] sm:pt-2.5 dark:text-[#9FB3CA] dark:sm:border-[#1E324D]">
-            {t.beforeAfter.iloBenchmarkNote}
-          </p>
-        </div>
+      <ScrollReveal y={18}>
+        <div className="rounded-xl border border-[#DCE3EC] bg-white p-6 shadow-[0_12px_32px_-20px_rgba(11,37,71,0.16)] dark:border-[#1E324D] dark:bg-[#0E1F38]">
+          <div className="mb-4 space-y-1.5">
+            <h2 className="text-base font-bold text-[#0F2440] dark:text-[#EDF3FA]">
+              {t.beforeAfter.iloTitle}
+            </h2>
+            <p className="max-w-3xl text-sm leading-relaxed text-[#44556B] dark:text-[#B6C7DC]">
+              {t.beforeAfter.chartGuide}
+            </p>
+          </div>
 
-        <ExposureChart
-          levels={t.beforeAfter.iloExposureLevels}
-          isDark={isDark}
-          seriesLabel={t.beforeAfter.chartSeriesLabel}
-          countSuffix={t.beforeAfter.chartCountSuffix}
-          outOfLabel={t.beforeAfter.chartOutOfLabel}
-          examplesPrefix={t.beforeAfter.chartExamplesPrefix}
-          ariaLabel={t.beforeAfter.chartAriaLabel}
-        />
-
-        <div className="mt-4 grid grid-cols-1 gap-3 border-t border-[#DCE3EC] pt-4 sm:grid-cols-2 lg:grid-cols-4 dark:border-[#1E324D]">
-          {t.beforeAfter.iloExposureLevels.map((lvl) => {
-            const labelTone =
-              lvl.tone === 'risk'
-                ? 'text-[#C62838] dark:text-[#F05D6B]'
-                : lvl.tone === 'amber'
-                  ? 'text-[#164B8C] dark:text-[#63A4F5]'
-                  : lvl.tone === 'growth'
-                    ? 'text-[#087A4B] dark:text-[#24C284]'
-                    : 'text-[#5B708B] dark:text-[#9FB3CA]';
-            return (
-              <div key={lvl.level} className="text-xs">
-                <p className={`font-semibold ${labelTone}`}>{lvl.level}</p>
-                <p className="mt-0.5 text-[#5B708B] dark:text-[#9FB3CA]">{lvl.examples}</p>
+          <div className="mb-5 grid grid-cols-1 gap-3 rounded-lg border border-[#DCE3EC] bg-[#F7F9FB] p-4 sm:grid-cols-3 dark:border-[#1E324D] dark:bg-[#0B192E]">
+            {t.beforeAfter.iloBenchmarks.map((item) => (
+              <div key={item.label} className="flex items-baseline justify-between gap-2 sm:block">
+                <p className="font-mono-tabular text-xl font-bold text-[#0F2440] dark:text-[#EDF3FA]">
+                  {item.value}
+                </p>
+                <p className="text-xs text-[#44556B] dark:text-[#B6C7DC]">{item.label}</p>
               </div>
-            );
-          })}
+            ))}
+            <p className="text-xs leading-relaxed text-[#5B708B] sm:col-span-3 sm:border-t sm:border-[#DCE3EC] sm:pt-2.5 dark:text-[#9FB3CA] dark:sm:border-[#1E324D]">
+              {t.beforeAfter.iloBenchmarkNote}
+            </p>
+          </div>
+
+          <ExposureChart
+            levels={t.beforeAfter.iloExposureLevels}
+            isDark={isDark}
+            seriesLabel={t.beforeAfter.chartSeriesLabel}
+            countSuffix={t.beforeAfter.chartCountSuffix}
+            outOfLabel={t.beforeAfter.chartOutOfLabel}
+            examplesPrefix={t.beforeAfter.chartExamplesPrefix}
+            ariaLabel={t.beforeAfter.chartAriaLabel}
+          />
+
+          <div className="mt-4 grid grid-cols-1 gap-3 border-t border-[#DCE3EC] pt-4 sm:grid-cols-2 lg:grid-cols-4 dark:border-[#1E324D]">
+            {t.beforeAfter.iloExposureLevels.map((lvl) => {
+              const labelTone =
+                lvl.tone === 'risk'
+                  ? 'text-[#C62838] dark:text-[#F05D6B]'
+                  : lvl.tone === 'amber'
+                    ? 'text-[#164B8C] dark:text-[#63A4F5]'
+                    : lvl.tone === 'growth'
+                      ? 'text-[#087A4B] dark:text-[#24C284]'
+                      : 'text-[#5B708B] dark:text-[#9FB3CA]';
+              return (
+                <div key={lvl.level} className="text-xs">
+                  <p className={`font-semibold ${labelTone}`}>{lvl.level}</p>
+                  <p className="mt-0.5 text-[#5B708B] dark:text-[#9FB3CA]">{lvl.examples}</p>
+                </div>
+              );
+            })}
+          </div>
         </div>
-      </div>
+      </ScrollReveal>
 
       {observatory.hcpProvinces && (
-        <HcpProvincesPanel data={observatory.hcpProvinces} lang={lang} isDark={isDark} />
+        <ScrollReveal y={18}>
+          <HcpProvincesPanel data={observatory.hcpProvinces} lang={lang} isDark={isDark} />
+        </ScrollReveal>
       )}
 
       {observatory.aiTrends && (
-        <AiSignalsPanel data={observatory.aiTrends} lang={lang} isDark={isDark} />
+        <ScrollReveal y={18}>
+          <AiSignalsPanel data={observatory.aiTrends} lang={lang} isDark={isDark} />
+        </ScrollReveal>
       )}
 
       {observatory.loading && (
@@ -396,8 +405,22 @@ export default function App() {
   );
 
   const renderSkillsSection = () => (
-    <div className="space-y-10">
-      <SkillsSnapshotBand copy={SKILLS_SNAPSHOT_DATA[lang]} />
+    <div className="space-y-8">
+      <PageHeroBanner
+        id="competences-title"
+        image={bannerCompetencesImg}
+        imageAlt={t.skillsSection.title}
+        kicker={t.skillsSection.kicker}
+        title={t.skillsSection.title}
+        subtitle={t.skillsSection.subtitle}
+        accentTone="gold"
+      />
+
+      <ScrollReveal y={18}>
+        <SkillsSnapshotBand copy={SKILLS_SNAPSHOT_DATA[lang]} />
+      </ScrollReveal>
+
+      <ZelligeSectionDivider />
 
       <section
         id="competences"
@@ -409,85 +432,91 @@ export default function App() {
             <p className="text-xs font-medium text-[#5B708B] dark:text-[#9FB3CA]">
               {t.skillsSection.kicker}
             </p>
-            <h2
-              id="competences-title"
-              className="mt-1 text-2xl font-extrabold tracking-tight text-[#0F2440] sm:text-3xl dark:text-[#EDF3FA]"
-            >
-              {t.skillsSection.title}
+            <h2 className="mt-1 text-xl font-extrabold tracking-tight text-[#0F2440] sm:text-2xl dark:text-[#EDF3FA]">
+              {t.skillsSection.chartSeriesLabel}
             </h2>
-            <p className="mt-1.5 text-sm leading-relaxed text-[#44556B] dark:text-[#B6C7DC]">
-              {t.skillsSection.subtitle}
+          </div>
+
+          <div
+            className="flex flex-wrap items-center gap-1 rounded-xl border border-[#DCE3EC] bg-white p-1.5 shadow-[0_8px_22px_-16px_rgba(11,37,71,0.18)] dark:border-[#1E324D] dark:bg-[#0E1F38]"
+            role="tablist"
+            aria-label={t.skillsSection.filterAriaLabel}
+          >
+            {t.skillsSection.filters.map((filterObj) => {
+              const isActive = skillFilter === filterObj.id;
+              return (
+                <button
+                  key={filterObj.id}
+                  type="button"
+                  role="tab"
+                  aria-selected={isActive}
+                  onClick={() => setSkillFilter(filterObj.id)}
+                  className={`relative min-h-[38px] rounded-lg px-3.5 py-1.5 text-xs font-semibold whitespace-nowrap shrink-0 transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#164B8C] ${
+                    isActive
+                      ? 'text-white dark:text-[#091526]'
+                      : 'text-[#44556B] hover:text-[#0F2440] dark:text-[#B6C7DC] dark:hover:text-[#EDF3FA]'
+                  }`}
+                >
+                  {isActive && (
+                    <motion.span
+                      layoutId="skills-filter-active"
+                      transition={{ type: 'spring', stiffness: 460, damping: 34 }}
+                      className="absolute inset-0 rounded-lg bg-[#0B2547] shadow-sm dark:bg-[#F6C84C]"
+                      aria-hidden="true"
+                    />
+                  )}
+                  <span className="relative z-10">{filterObj.label}</span>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+
+        <ScrollReveal y={18}>
+          <div className="rounded-xl border border-[#DCE3EC] bg-white p-6 shadow-[0_12px_32px_-20px_rgba(11,37,71,0.16)] dark:border-[#1E324D] dark:bg-[#0E1F38]">
+            <p className="mb-4 max-w-3xl text-sm leading-relaxed text-[#44556B] dark:text-[#B6C7DC]">
+              {t.skillsSection.chartGuide}
             </p>
+            <div className="mb-4 flex flex-wrap items-center justify-between gap-4 border-t border-b border-[#DCE3EC] py-3 text-xs text-[#5B708B] dark:border-[#1E324D] dark:text-[#9FB3CA]">
+              <span>
+                {t.skillsSection.displayedCategoryPrefix}{' '}
+                <strong className="font-semibold text-[#0F2440] dark:text-[#EDF3FA]">
+                  {activeFilterLabel}
+                </strong>{' '}
+                · <span className="font-mono-tabular">{filteredSkills.length}</span>{' '}
+                {t.skillsSection.itemsDisplayedSuffix}
+              </span>
+              <div className="flex flex-wrap items-center gap-4">
+                <span className="inline-flex items-center gap-1.5">
+                  <span className="h-2.5 w-2.5 rounded-xs bg-[#164B8C] dark:bg-[#5D9CEC]" />
+                  <span>{t.skillsSection.categoryLegend.soft_lang}</span>
+                </span>
+                <span className="inline-flex items-center gap-1.5">
+                  <span className="h-2.5 w-2.5 rounded-xs bg-[#087A4B] dark:bg-[#24C284]" />
+                  <span>{t.skillsSection.categoryLegend.finance_mgmt}</span>
+                </span>
+                <span className="inline-flex items-center gap-1.5">
+                  <span className="h-2.5 w-2.5 rounded-xs bg-[#C62838] dark:bg-[#F05D6B]" />
+                  <span>{t.skillsSection.categoryLegend.tech_ai}</span>
+                </span>
+              </div>
+            </div>
+
+            <SkillsChart
+              skills={filteredSkills}
+              isDark={isDark}
+              seriesLabel={t.skillsSection.chartSeriesLabel}
+              tooltipPrefix={t.skillsSection.chartTooltipPrefix}
+              ariaLabel={t.skillsSection.chartAriaLabel}
+            />
           </div>
-
-        <div
-          className="flex flex-wrap items-center gap-1.5 rounded-lg border border-[#DCE3EC] bg-white p-1 dark:border-[#1E324D] dark:bg-[#0E1F38]"
-          role="tablist"
-          aria-label={t.skillsSection.filterAriaLabel}
-        >
-          {t.skillsSection.filters.map((filterObj) => {
-            const isActive = skillFilter === filterObj.id;
-            return (
-              <button
-                key={filterObj.id}
-                type="button"
-                role="tab"
-                aria-selected={isActive}
-                onClick={() => setSkillFilter(filterObj.id)}
-                className={`min-h-[38px] rounded-md px-3.5 py-1.5 text-xs font-semibold whitespace-nowrap shrink-0 transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#164B8C] ${
-                  isActive
-                    ? 'bg-[#164B8C] text-white dark:bg-[#5D9CEC] dark:text-[#091526]'
-                    : 'text-[#44556B] hover:bg-[#F7F9FB] hover:text-[#0F2440] dark:text-[#B6C7DC] dark:hover:bg-[#132948] dark:hover:text-[#EDF3FA]'
-                }`}
-              >
-                {filterObj.label}
-              </button>
-            );
-          })}
-        </div>
-      </div>
-
-      <div className="rounded-xl border border-[#DCE3EC] bg-white p-6 dark:border-[#1E324D] dark:bg-[#0E1F38]">
-        <p className="mb-4 max-w-3xl text-sm leading-relaxed text-[#44556B] dark:text-[#B6C7DC]">
-          {t.skillsSection.chartGuide}
-        </p>
-        <div className="mb-4 flex flex-wrap items-center justify-between gap-4 border-t border-b border-[#DCE3EC] py-3 text-xs text-[#5B708B] dark:border-[#1E324D] dark:text-[#9FB3CA]">
-          <span>
-            {t.skillsSection.displayedCategoryPrefix}{' '}
-            <strong className="font-semibold text-[#0F2440] dark:text-[#EDF3FA]">
-              {activeFilterLabel}
-            </strong>{' '}
-            · <span className="font-mono-tabular">{filteredSkills.length}</span>{' '}
-            {t.skillsSection.itemsDisplayedSuffix}
-          </span>
-          <div className="flex flex-wrap items-center gap-4">
-            <span className="inline-flex items-center gap-1.5">
-              <span className="h-2.5 w-2.5 rounded-xs bg-[#164B8C] dark:bg-[#5D9CEC]" />
-              <span>{t.skillsSection.categoryLegend.soft_lang}</span>
-            </span>
-            <span className="inline-flex items-center gap-1.5">
-              <span className="h-2.5 w-2.5 rounded-xs bg-[#087A4B] dark:bg-[#24C284]" />
-              <span>{t.skillsSection.categoryLegend.finance_mgmt}</span>
-            </span>
-            <span className="inline-flex items-center gap-1.5">
-              <span className="h-2.5 w-2.5 rounded-xs bg-[#C62838] dark:bg-[#F05D6B]" />
-              <span>{t.skillsSection.categoryLegend.tech_ai}</span>
-            </span>
-          </div>
-        </div>
-
-        <SkillsChart
-          skills={filteredSkills}
-          isDark={isDark}
-          seriesLabel={t.skillsSection.chartSeriesLabel}
-          tooltipPrefix={t.skillsSection.chartTooltipPrefix}
-          ariaLabel={t.skillsSection.chartAriaLabel}
-        />
-      </div>
-    </section>
+        </ScrollReveal>
+      </section>
 
       {observatory.demandToday && (
-        <DemandTodayPanel data={observatory.demandToday} lang={lang} />
+        <ScrollReveal y={18}>
+          <DemandTodayPanel data={observatory.demandToday} lang={lang} />
+        </ScrollReveal>
       )}
 
       {observatory.loading && (
@@ -504,26 +533,28 @@ export default function App() {
   );
 
   const renderProfileSection = () => (
-    <section id="simulateur" aria-labelledby="simulateur-title" className="space-y-6">
-      <div>
-        <p className="text-xs font-medium text-[#5B708B] dark:text-[#9FB3CA]">
-          {t.simulatorSection.kicker}
-        </p>
-        <h1
-          id="simulateur-title"
-          className="mt-1 text-2xl font-extrabold tracking-tight text-[#0F2440] sm:text-3xl dark:text-[#EDF3FA]"
-        >
-          {t.simulatorSection.title}
-        </h1>
-        <p className="mt-1 max-w-2xl text-sm leading-relaxed text-[#44556B] dark:text-[#B6C7DC]">
-          {t.simulatorSection.subtitle}
-        </p>
-      </div>
+    <section id="simulateur" aria-labelledby="simulateur-title" className="space-y-8">
+      <PageHeroBanner
+        id="simulateur-title"
+        image={bannerProfilIaImg}
+        imageAlt={t.simulatorSection.title}
+        kicker={t.simulatorSection.kicker}
+        title={t.simulatorSection.title}
+        subtitle={t.simulatorSection.subtitle}
+        accentTone="emerald"
+      />
 
-      <ProfileSimulator roles={t.simulatorSection.roles} copy={t.simulatorSection.copy} />
+      <ScrollReveal y={18}>
+        <ProfileSimulator roles={t.simulatorSection.roles} copy={t.simulatorSection.copy} />
+      </ScrollReveal>
 
       {observatory.modelsLab && (
-        <ModelsLabPanel data={observatory.modelsLab} lang={lang} isDark={isDark} />
+        <>
+          <ZelligeSectionDivider />
+          <ScrollReveal y={18}>
+            <ModelsLabPanel data={observatory.modelsLab} lang={lang} isDark={isDark} />
+          </ScrollReveal>
+        </>
       )}
 
       {observatory.loading && (
@@ -539,106 +570,144 @@ export default function App() {
     </section>
   );
 
-  const renderSolutionsSection = () => (
-    <section id="recommandations" aria-labelledby="recommandations-title" className="space-y-6">
-      <div>
-        <p className="text-xs font-medium text-[#5B708B] dark:text-[#9FB3CA]">
-          {t.recommendationsSection.kicker}
-        </p>
-        <h1
-          id="recommandations-title"
-          className="mt-1 text-2xl font-extrabold tracking-tight text-[#0F2440] sm:text-3xl dark:text-[#EDF3FA]"
-        >
-          {t.recommendationsSection.title}
-        </h1>
-      </div>
+  const renderSolutionsSection = () => {
+    const solutionImages = [solutionReskillingImg, sectorFinanceImg, casaWorkforceImg];
+    const solutionAccents = ['#164B8C', '#C8962E', '#087A4B'];
 
-      <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
-        {t.recommendationsSection.items.map((rec, index) => {
-          const Icons = [BookOpen, Scale, TrendingUp];
-          const Icon = Icons[index] ?? Briefcase;
-          const paletteStyles = [
-            {
-              stripe: 'bg-[linear-gradient(90deg,#0B2547_0%,#164B8C_100%)] dark:bg-[#5D9CEC]',
-              text: 'text-[#164B8C] dark:text-[#63A4F5]',
-              emblem: 'blue' as const,
-            },
-            {
-              stripe: 'bg-[linear-gradient(90deg,#A8791B_0%,#C8962E_100%)] dark:bg-[#F6C84C]',
-              text: 'text-[#9A6F18] dark:text-[#F6C84C]',
-              emblem: 'red' as const,
-            },
-            {
-              stripe: 'bg-[linear-gradient(90deg,#087A4B_0%,#109860_100%)] dark:bg-[#24C284]',
-              text: 'text-[#087A4B] dark:text-[#24C284]',
-              emblem: 'green' as const,
-            },
-          ];
-          const accent = paletteStyles[index] ?? paletteStyles[0];
-          return (
-            <ScrollReveal key={rec.title} delay={index * 0.08} className="h-full">
-              <article className="flex h-full flex-col justify-between overflow-hidden rounded-xl border border-[#DCE3EC] bg-white transition-all duration-200 hover:-translate-y-1 hover:border-[#164B8C]/45 hover:shadow-[0_16px_32px_-16px_rgba(11,37,71,0.18)] dark:border-[#1E324D] dark:bg-[#0E1F38] dark:hover:border-[#5D9CEC]/55">
-                <div className={`h-1 w-full ${accent.stripe}`} aria-hidden="true" />
-                <div className="p-6">
-                  <div className="flex items-center justify-between gap-3">
-                    <div className="flex items-center gap-2.5">
-                      <PillarGeometricEmblem tone={accent.emblem} />
-                      <span className={`text-xs font-semibold ${accent.text}`}>{rec.category}</span>
-                    </div>
-                    <Icon className={`h-4 w-4 shrink-0 ${accent.text}`} aria-hidden="true" />
+    return (
+      <section id="recommandations" aria-labelledby="recommandations-title" className="space-y-8">
+        <PageHeroBanner
+          id="recommandations-title"
+          image={bannerSolutionsImg}
+          imageAlt={t.recommendationsSection.title}
+          kicker={t.recommendationsSection.kicker}
+          title={t.recommendationsSection.title}
+          accentTone="gold"
+        />
+
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
+          {t.recommendationsSection.items.map((rec, index) => {
+            const Icons = [BookOpen, Scale, TrendingUp];
+            const Icon = Icons[index] ?? Briefcase;
+            const paletteStyles = [
+              {
+                stripe: 'bg-[linear-gradient(90deg,#0B2547_0%,#164B8C_100%)] dark:bg-[#5D9CEC]',
+                text: 'text-[#164B8C] dark:text-[#63A4F5]',
+                emblem: 'blue' as const,
+              },
+              {
+                stripe: 'bg-[linear-gradient(90deg,#A8791B_0%,#C8962E_100%)] dark:bg-[#F6C84C]',
+                text: 'text-[#9A6F18] dark:text-[#F6C84C]',
+                emblem: 'red' as const,
+              },
+              {
+                stripe: 'bg-[linear-gradient(90deg,#087A4B_0%,#109860_100%)] dark:bg-[#24C284]',
+                text: 'text-[#087A4B] dark:text-[#24C284]',
+                emblem: 'green' as const,
+              },
+            ];
+            const accent = paletteStyles[index] ?? paletteStyles[0];
+            const cardImage = solutionImages[index] ?? solutionReskillingImg;
+            const cardAccentColor = solutionAccents[index] ?? '#164B8C';
+
+            return (
+              <ScrollReveal key={rec.title} delay={index * 0.09} className="h-full">
+                <motion.article
+                  whileHover={{ y: -6 }}
+                  transition={{ type: 'spring', stiffness: 320, damping: 26 }}
+                  className="group flex h-full flex-col overflow-hidden rounded-2xl border border-[#DCE3EC] bg-white shadow-[0_12px_30px_-20px_rgba(11,37,71,0.18)] transition-colors duration-200 hover:border-[#164B8C]/45 hover:shadow-[0_22px_40px_-18px_rgba(11,37,71,0.24)] dark:border-[#1E324D] dark:bg-[#0E1F38] dark:hover:border-[#F6C84C]/55"
+                >
+                  <div className="relative overflow-hidden">
+                    <RegionalImageFrame
+                      src={cardImage}
+                      alt={rec.title}
+                      aspectClass="aspect-[16/10]"
+                      accentColor={cardAccentColor}
+                      objectPositionClass={index === 2 ? 'object-top' : 'object-center'}
+                    />
+                    <div
+                      className={`h-[3px] w-full ${accent.stripe}`}
+                      aria-hidden="true"
+                    />
                   </div>
-                  <h2 className="mt-3 text-lg font-bold text-[#0F2440] dark:text-[#EDF3FA]">
-                    {rec.title}
-                  </h2>
-                  <p className="mt-3 text-sm leading-relaxed text-[#44556B] dark:text-[#B6C7DC]">
-                    {rec.description}
-                  </p>
-                </div>
-              </article>
-            </ScrollReveal>
-          );
-        })}
-      </div>
-    </section>
-  );
+                  <div className="flex flex-1 flex-col p-6">
+                    <div className="flex items-center justify-between gap-3">
+                      <div className="flex items-center gap-2.5">
+                        <PillarGeometricEmblem tone={accent.emblem} />
+                        <span className={`text-xs font-semibold ${accent.text}`}>
+                          {rec.category}
+                        </span>
+                      </div>
+                      <Icon
+                        className={`h-4 w-4 shrink-0 transition-transform duration-200 group-hover:scale-110 ${accent.text}`}
+                        aria-hidden="true"
+                      />
+                    </div>
+                    <h2 className="mt-3.5 text-lg font-bold text-[#0F2440] transition-colors group-hover:text-[#164B8C] dark:text-[#EDF3FA] dark:group-hover:text-[#F6C84C]">
+                      {rec.title}
+                    </h2>
+                    <p className="mt-3 text-sm leading-relaxed text-[#44556B] dark:text-[#B6C7DC]">
+                      {rec.description}
+                    </p>
+                  </div>
+                </motion.article>
+              </ScrollReveal>
+            );
+          })}
+        </div>
+      </section>
+    );
+  };
 
   const renderSourcesSection = () => (
-    <section id="sources" aria-labelledby="sources-title" className="space-y-6">
-      <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
-        <div>
-          <p className="text-xs font-medium text-[#5B708B] dark:text-[#9FB3CA]">
-            {t.sourcesSection.kicker}
-          </p>
-          <h1
-            id="sources-title"
-            className="mt-1 text-2xl font-extrabold tracking-tight text-[#0F2440] sm:text-3xl dark:text-[#EDF3FA]"
-          >
-            {t.sourcesSection.title}
-          </h1>
-        </div>
-        <div className="hidden sm:block sm:w-[240px]">
-          <CasablancaSkylineVector ariaLabel={t.sourcesSection.title} />
-        </div>
-      </div>
+    <section id="sources" aria-labelledby="sources-title" className="space-y-8">
+      <PageHeroBanner
+        id="sources-title"
+        image={bannerSourcesImg}
+        imageAlt={t.sourcesSection.title}
+        kicker={t.sourcesSection.kicker}
+        title={t.sourcesSection.title}
+        accentTone="navy"
+      />
 
-      <div className="grid grid-cols-1 gap-6 rounded-xl border border-[#DCE3EC] bg-white p-6 md:grid-cols-3 dark:border-[#1E324D] dark:bg-[#0E1F38]">
-        {t.sourcesSection.groups.map((sourceGroup) => (
-          <div key={sourceGroup.group} className="space-y-2.5">
-            <h2 className="text-sm font-bold text-[#0F2440] dark:text-[#EDF3FA]">
-              {sourceGroup.group}
-            </h2>
-            <ul className="space-y-2 text-xs leading-relaxed text-[#44556B] dark:text-[#B6C7DC]">
-              {sourceGroup.items.map((item) => (
-                <li
-                  key={item}
-                  className="border-t border-[#EDF1F6] pt-2 first:border-t-0 first:pt-0 dark:border-[#1E324D]"
-                >
-                  {item}
-                </li>
-              ))}
-            </ul>
-          </div>
-        ))}
+      <ScrollReveal y={18}>
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
+          {t.sourcesSection.groups.map((sourceGroup, groupIdx) => {
+            const topBars = [
+              'bg-[linear-gradient(90deg,#0B2547_0%,#164B8C_100%)] dark:bg-[#5D9CEC]',
+              'bg-[linear-gradient(90deg,#A8791B_0%,#C8962E_100%)] dark:bg-[#F6C84C]',
+              'bg-[linear-gradient(90deg,#087A4B_0%,#109860_100%)] dark:bg-[#24C284]',
+            ];
+            return (
+              <ScrollReveal key={sourceGroup.group} delay={groupIdx * 0.08} className="h-full">
+                <div className="flex h-full flex-col overflow-hidden rounded-2xl border border-[#DCE3EC] bg-white shadow-[0_12px_30px_-20px_rgba(11,37,71,0.16)] transition-all duration-200 hover:-translate-y-1 hover:border-[#164B8C]/40 dark:border-[#1E324D] dark:bg-[#0E1F38] dark:hover:border-[#5D9CEC]/50">
+                  <div className={`h-[3px] w-full ${topBars[groupIdx % topBars.length]}`} aria-hidden="true" />
+                  <div className="space-y-3 p-6">
+                    <h2 className="text-sm font-bold text-[#0F2440] dark:text-[#EDF3FA]">
+                      {sourceGroup.group}
+                    </h2>
+                    <ul className="space-y-2.5 text-xs leading-relaxed text-[#44556B] dark:text-[#B6C7DC]">
+                      {sourceGroup.items.map((item) => (
+                        <li
+                          key={item}
+                          className="border-t border-[#EDF1F6] pt-2.5 first:border-t-0 first:pt-0 dark:border-[#1E324D]"
+                        >
+                          {item}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+              </ScrollReveal>
+            );
+          })}
+        </div>
+      </ScrollReveal>
+
+      <ZelligeSectionDivider />
+
+      <div className="flex justify-center pt-1">
+        <CasablancaSkylineVector ariaLabel={t.sourcesSection.title} />
       </div>
     </section>
   );
@@ -648,36 +717,44 @@ export default function App() {
     kicker: string;
     title: string;
     Icon: typeof TrendingUp;
+    image: string;
+    objectPosition?: string;
   }> = [
     {
       pageId: 'before_after',
       kicker: t.beforeAfter.kicker,
       title: t.nav.beforeAfter,
       Icon: TrendingUp,
+      image: bannerAvantApresImg,
     },
     {
       pageId: 'skills',
       kicker: t.skillsSection.kicker,
       title: t.nav.skills,
       Icon: BarChart3,
+      image: bannerCompetencesImg,
     },
     {
       pageId: 'sectors',
       kicker: sectorModuleData.landing.sectionTitle,
       title: t.nav.sectors,
       Icon: Layers,
+      image: sectorDevelopersImg,
     },
     {
       pageId: 'profile',
       kicker: t.simulatorSection.kicker,
       title: pageLabels.profile,
       Icon: Compass,
+      image: bannerProfilIaImg,
+      objectPosition: 'object-top',
     },
     {
       pageId: 'solutions',
       kicker: t.recommendationsSection.kicker,
       title: t.nav.solutions,
       Icon: Scale,
+      image: bannerSolutionsImg,
     },
   ];
 
@@ -1138,32 +1215,47 @@ export default function App() {
                         <motion.button
                           type="button"
                           onClick={() => handleNavigatePage(card.pageId)}
-                          whileHover={{ y: -4 }}
+                          whileHover={{ y: -6 }}
                           whileTap={{ scale: 0.99 }}
-                          transition={{ duration: 0.2, ease: INSTITUTIONAL_EASE }}
-                          className="group relative flex h-full min-h-[172px] w-full flex-col justify-between overflow-hidden rounded-xl border border-[#DCE3EC] bg-white p-6 text-start transition-colors duration-200 hover:border-[#164B8C] hover:shadow-[0_18px_36px_-16px_rgba(11,37,71,0.22)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#164B8C] sm:p-7 dark:border-[#1E324D] dark:bg-[#0E1F38] dark:hover:border-[#5D9CEC]"
+                          transition={{ type: 'spring', stiffness: 320, damping: 26 }}
+                          className="group relative flex h-full w-full flex-col overflow-hidden rounded-2xl border border-[#DCE3EC] bg-white text-start shadow-[0_10px_28px_-18px_rgba(11,37,71,0.16)] transition-colors duration-200 hover:border-[#164B8C] hover:shadow-[0_22px_40px_-16px_rgba(11,37,71,0.24)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#164B8C] dark:border-[#1E324D] dark:bg-[#0E1F38] dark:hover:border-[#F6C84C]"
                         >
-                          <span
-                            aria-hidden="true"
-                            className="absolute inset-x-0 top-0 h-[3px] origin-left scale-x-0 bg-[linear-gradient(90deg,#0B2547_0%,#C8962E_100%)] transition-transform duration-300 ease-out group-hover:scale-x-100 rtl:origin-right dark:bg-[linear-gradient(90deg,#5D9CEC_0%,#F6C84C_100%)]"
-                          />
-                          <div>
-                            <Icon
-                              className="h-6 w-6 text-[#164B8C] transition-transform duration-200 group-hover:scale-110 group-hover:text-[#C8962E] dark:text-[#63A4F5] dark:group-hover:text-[#F6C84C]"
-                              aria-hidden="true"
+                          <div className="relative h-36 w-full overflow-hidden bg-[#0B2547]">
+                            <img
+                              src={card.image}
+                              alt={card.title}
+                              loading="lazy"
+                              decoding="async"
+                              className={`h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.07] ${card.objectPosition ?? 'object-center'}`}
                             />
-                            <p className="mt-4 text-xs font-medium text-[#5B708B] dark:text-[#9FB3CA]">
-                              {card.kicker}
-                            </p>
-                            <h3 className="mt-1.5 text-base font-bold text-[#0B2547] transition-colors group-hover:text-[#164B8C] sm:text-lg dark:text-[#EDF3FA] dark:group-hover:text-[#F6C84C]">
-                              {card.title}
-                            </h3>
+                            <div
+                              aria-hidden="true"
+                              className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(7,27,54,0.06)_0%,rgba(7,27,54,0.52)_100%)]"
+                            />
+                            <span className="absolute bottom-3 start-4 inline-flex h-9 w-9 items-center justify-center rounded-lg border border-white/25 bg-[#0B2547]/80 text-[#F6C84C] shadow-sm backdrop-blur-sm transition-transform duration-300 group-hover:scale-110">
+                              <Icon className="h-4.5 w-4.5" aria-hidden="true" />
+                            </span>
+                            <span
+                              aria-hidden="true"
+                              className="absolute inset-x-0 bottom-0 h-[3px] origin-left scale-x-0 bg-[linear-gradient(90deg,#0B2547_0%,#C8962E_50%,#087A4B_100%)] transition-transform duration-300 ease-out group-hover:scale-x-100 rtl:origin-right dark:bg-[linear-gradient(90deg,#5D9CEC_0%,#F6C84C_50%,#24C284_100%)]"
+                            />
                           </div>
 
-                          <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-[#164B8C] transition-transform duration-200 group-hover:translate-x-1 rtl:group-hover:-translate-x-1 dark:text-[#63A4F5]">
-                            <span>{directoryCopy.openLabel}</span>
-                            <ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" />
-                          </span>
+                          <div className="flex flex-1 flex-col justify-between p-5 sm:p-6">
+                            <div>
+                              <p className="text-xs font-medium text-[#5B708B] dark:text-[#9FB3CA]">
+                                {card.kicker}
+                              </p>
+                              <h3 className="mt-1.5 text-base font-bold text-[#0B2547] transition-colors group-hover:text-[#164B8C] sm:text-lg dark:text-[#EDF3FA] dark:group-hover:text-[#F6C84C]">
+                                {card.title}
+                              </h3>
+                            </div>
+
+                            <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-[#164B8C] transition-transform duration-200 group-hover:translate-x-1 rtl:group-hover:-translate-x-1 dark:text-[#63A4F5]">
+                              <span>{directoryCopy.openLabel}</span>
+                              <ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" />
+                            </span>
+                          </div>
                         </motion.button>
                       </ScrollReveal>
                     );

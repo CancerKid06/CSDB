@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { AnimatePresence, motion } from 'motion/react';
 import {
   AlertTriangle,
   Search,
@@ -7,6 +8,7 @@ import {
   TrendingUp,
   X,
 } from 'lucide-react';
+import { INSTITUTIONAL_EASE } from './InstitutionalMotion';
 import type { LocalizedContent, SimulatorFilterId, SimulatorRole } from '../data/translations';
 
 export type { SimulatorRole };
@@ -113,13 +115,21 @@ export function ProfileSimulator({ roles, copy }: ProfileSimulatorProps) {
                     role="tab"
                     aria-selected={isActive}
                     onClick={() => setSectorFilter(filterItem.id)}
-                    className={`min-h-[34px] rounded-md border px-2.5 py-1 text-xs font-semibold whitespace-nowrap shrink-0 transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#164B8C] ${
+                    className={`relative min-h-[34px] rounded-md border px-2.5 py-1 text-xs font-semibold whitespace-nowrap shrink-0 transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#164B8C] ${
                       isActive
-                        ? 'border-[#164B8C] bg-[#164B8C] text-white dark:border-[#5D9CEC] dark:bg-[#5D9CEC] dark:text-[#091526]'
+                        ? 'border-transparent text-white dark:text-[#091526]'
                         : 'border-[#DCE3EC] bg-[#F7F9FB] text-[#44556B] hover:border-[#B8C5D6] hover:text-[#0F2440] dark:border-[#1E324D] dark:bg-[#132948] dark:text-[#B6C7DC] dark:hover:border-[#32517A] dark:hover:text-[#EDF3FA]'
                     }`}
                   >
-                    {filterItem.label}
+                    {isActive && (
+                      <motion.span
+                        layoutId="simulator-sector-active"
+                        transition={{ type: 'spring', stiffness: 460, damping: 34 }}
+                        className="absolute inset-0 rounded-md bg-[#0B2547] shadow-sm dark:bg-[#F6C84C]"
+                        aria-hidden="true"
+                      />
+                    )}
+                    <span className="relative z-10">{filterItem.label}</span>
                   </button>
                 );
               })}
@@ -238,66 +248,91 @@ export function ProfileSimulator({ roles, copy }: ProfileSimulatorProps) {
             {copy.riskExplanation}
           </p>
 
-          <div className={`rounded-lg border p-5 ${status.bgClass}`}>
-            <div className="flex flex-wrap items-center justify-between gap-3">
-              <div className="flex items-center gap-2.5">
-                <StatusIcon className={`h-5 w-5 shrink-0 ${status.colorClass}`} aria-hidden="true" />
-                <span className={`text-base font-bold ${status.colorClass}`}>{status.label}</span>
-              </div>
-              <span className="font-mono-tabular text-sm font-semibold text-[#0F2440] dark:text-[#EDF3FA]">
-                {copy.exposurePrefix} {adjustedRisk} / 100
-              </span>
-            </div>
-            <div className="mt-3 h-2 w-full overflow-hidden rounded-full bg-white/90 dark:bg-[#091526]/80">
-              <div
-                className={`h-full rounded-full transition-all duration-200 ${status.barBgClass}`}
-                style={{ width: `${adjustedRisk}%` }}
-              />
-            </div>
-            <p className="mt-3 text-sm leading-relaxed text-[#334863] dark:text-[#C8D7EA]">
-              {status.summary}
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-            <div className="rounded-lg border border-[#C62838]/25 bg-[#F7F9FB] p-4 dark:border-[#F05D6B]/30 dark:bg-[#0B192E]">
-              <p className="text-xs font-semibold text-[#C62838] dark:text-[#F05D6B]">
-                {copy.beforeLabel}
-              </p>
-              <p className="mt-2 text-sm leading-relaxed text-[#0F2440] dark:text-[#EDF3FA]">
-                {activeRole.beforeAI}
-              </p>
-            </div>
-            <div className="rounded-lg border border-[#087A4B]/30 bg-[#F7F9FB] p-4 dark:border-[#24C284]/30 dark:bg-[#0B192E]">
-              <p className="text-xs font-semibold text-[#087A4B] dark:text-[#24C284]">
-                {copy.afterLabel}
-              </p>
-              <p className="mt-2 text-sm leading-relaxed text-[#0F2440] dark:text-[#EDF3FA]">
-                {activeRole.afterAI}
-              </p>
-            </div>
-          </div>
-
-          <div className="border-t border-[#DCE3EC] pt-5 dark:border-[#1E324D]">
-            <h3 className="text-sm font-semibold text-[#0F2440] dark:text-[#EDF3FA]">
-              {copy.prioritySkillsTitle}
-            </h3>
-            <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2">
-              {recommendedSkills.map((skill, idx) => (
-                <div
-                  key={skill}
-                  className="flex items-start gap-3 rounded-lg border border-[#DCE3EC] bg-white p-3.5 dark:border-[#1E324D] dark:bg-[#0B192E]"
-                >
-                  <span className="font-mono-tabular text-xs font-semibold text-[#164B8C] dark:text-[#63A4F5]">
-                    0{idx + 1}.
-                  </span>
-                  <span className="text-sm font-medium leading-snug text-[#0F2440] dark:text-[#EDF3FA]">
-                    {skill}
+          <AnimatePresence mode="wait">
+            <motion.div
+              key={activeRole.id}
+              initial={{ opacity: 0, y: 10 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -8 }}
+              transition={{ duration: 0.24, ease: INSTITUTIONAL_EASE }}
+              className="space-y-6"
+            >
+              <div className={`rounded-xl border p-5 transition-colors duration-200 ${status.bgClass}`}>
+                <div className="flex flex-wrap items-center justify-between gap-3">
+                  <div className="flex items-center gap-2.5">
+                    <StatusIcon className={`h-5 w-5 shrink-0 ${status.colorClass}`} aria-hidden="true" />
+                    <span className={`text-base font-bold ${status.colorClass}`}>{status.label}</span>
+                  </div>
+                  <span className="font-mono-tabular text-sm font-semibold text-[#0F2440] dark:text-[#EDF3FA]">
+                    {copy.exposurePrefix} {adjustedRisk} / 100
                   </span>
                 </div>
-              ))}
-            </div>
-          </div>
+                <div className="mt-3 h-2.5 w-full overflow-hidden rounded-full bg-white/90 dark:bg-[#091526]/80">
+                  <motion.div
+                    initial={{ scaleX: 0 }}
+                    animate={{ scaleX: adjustedRisk / 100 }}
+                    transition={{ type: 'spring', stiffness: 220, damping: 28 }}
+                    className={`h-full w-full origin-left rounded-full rtl:origin-right ${status.barBgClass}`}
+                  />
+                </div>
+                <p className="mt-3 text-sm leading-relaxed text-[#334863] dark:text-[#C8D7EA]">
+                  {status.summary}
+                </p>
+              </div>
+
+              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                <motion.div
+                  whileHover={{ y: -3 }}
+                  transition={{ duration: 0.2, ease: INSTITUTIONAL_EASE }}
+                  className="rounded-xl border border-[#C62838]/25 bg-[#F7F9FB] p-4 transition-shadow hover:shadow-md dark:border-[#F05D6B]/30 dark:bg-[#0B192E]"
+                >
+                  <p className="text-xs font-semibold text-[#C62838] dark:text-[#F05D6B]">
+                    {copy.beforeLabel}
+                  </p>
+                  <p className="mt-2 text-sm leading-relaxed text-[#0F2440] dark:text-[#EDF3FA]">
+                    {activeRole.beforeAI}
+                  </p>
+                </motion.div>
+                <motion.div
+                  whileHover={{ y: -3 }}
+                  transition={{ duration: 0.2, ease: INSTITUTIONAL_EASE }}
+                  className="rounded-xl border border-[#087A4B]/30 bg-[#F7F9FB] p-4 transition-shadow hover:shadow-md dark:border-[#24C284]/30 dark:bg-[#0B192E]"
+                >
+                  <p className="text-xs font-semibold text-[#087A4B] dark:text-[#24C284]">
+                    {copy.afterLabel}
+                  </p>
+                  <p className="mt-2 text-sm leading-relaxed text-[#0F2440] dark:text-[#EDF3FA]">
+                    {activeRole.afterAI}
+                  </p>
+                </motion.div>
+              </div>
+
+              <div className="border-t border-[#DCE3EC] pt-5 dark:border-[#1E324D]">
+                <h3 className="text-sm font-semibold text-[#0F2440] dark:text-[#EDF3FA]">
+                  {copy.prioritySkillsTitle}
+                </h3>
+                <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2">
+                  {recommendedSkills.map((skill, idx) => (
+                    <motion.div
+                      key={skill}
+                      initial={{ opacity: 0, y: 6 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      transition={{ duration: 0.22, delay: idx * 0.04, ease: INSTITUTIONAL_EASE }}
+                      whileHover={{ y: -2 }}
+                      className="flex items-start gap-3 rounded-xl border border-[#DCE3EC] bg-white p-3.5 transition-colors hover:border-[#164B8C]/40 dark:border-[#1E324D] dark:bg-[#0B192E] dark:hover:border-[#F6C84C]/40"
+                    >
+                      <span className="font-mono-tabular text-xs font-semibold text-[#C8962E] dark:text-[#F6C84C]">
+                        0{idx + 1}.
+                      </span>
+                      <span className="text-sm font-medium leading-snug text-[#0F2440] dark:text-[#EDF3FA]">
+                        {skill}
+                      </span>
+                    </motion.div>
+                  ))}
+                </div>
+              </div>
+            </motion.div>
+          </AnimatePresence>
         </div>
       </div>
     </div>
