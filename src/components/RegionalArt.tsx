@@ -1,5 +1,7 @@
 import { useState } from 'react';
+import { motion } from 'motion/react';
 import { Building2 } from 'lucide-react';
+import { INSTITUTIONAL_EASE } from './InstitutionalMotion';
 
 interface RegionalImageFrameProps {
   src: string;
@@ -19,7 +21,7 @@ export function RegionalImageFrame({
   const [hasError, setHasError] = useState(false);
 
   return (
-    <div className={`relative w-full overflow-hidden bg-[#0F2440] ${aspectClass}`}>
+    <div className={`relative w-full overflow-hidden bg-[#0B2547] ${aspectClass}`}>
       {!hasError ? (
         <img
           src={src}
@@ -27,13 +29,13 @@ export function RegionalImageFrame({
           referrerPolicy="no-referrer"
           loading="lazy"
           onError={() => setHasError(true)}
-          className={`h-full w-full object-cover transition-transform duration-300 ease-out group-hover:scale-[1.03] ${objectPositionClass}`}
+          className={`h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04] ${objectPositionClass}`}
         />
       ) : (
         <div
           className="flex h-full w-full flex-col items-center justify-center gap-2 p-6 text-center text-white"
           style={{
-            background: `linear-gradient(135deg, #0F2440 0%, ${accentColor} 100%)`,
+            background: `linear-gradient(135deg, #0B2547 0%, ${accentColor} 100%)`,
           }}
         >
           <Building2 className="h-7 w-7 text-white/80" aria-hidden="true" />
@@ -41,7 +43,7 @@ export function RegionalImageFrame({
         </div>
       )}
       <div
-        className="pointer-events-none absolute inset-x-0 bottom-0 h-12 bg-gradient-to-t from-[#0F2440]/25 to-transparent"
+        className="pointer-events-none absolute inset-x-0 bottom-0 h-14 bg-gradient-to-t from-[#0B2547]/35 to-transparent"
         aria-hidden="true"
       />
     </div>
@@ -51,8 +53,18 @@ export function RegionalImageFrame({
 export function ZelligeSectionDivider() {
   return (
     <div className="flex items-center gap-4 py-1" aria-hidden="true">
-      <div className="h-px flex-1 bg-[#DCE3EC] dark:bg-[#1E324D]" />
-      <svg
+      <motion.div
+        initial={{ scaleX: 0, opacity: 0.4 }}
+        whileInView={{ scaleX: 1, opacity: 1 }}
+        viewport={{ once: true, amount: 0.5 }}
+        transition={{ duration: 0.65, ease: INSTITUTIONAL_EASE }}
+        className="h-px flex-1 origin-right bg-[linear-gradient(90deg,transparent_0%,rgba(200,150,46,0.45)_45%,rgba(22,75,140,0.55)_100%)] dark:bg-[linear-gradient(90deg,transparent_0%,rgba(246,200,76,0.35)_45%,rgba(93,156,236,0.45)_100%)]"
+      />
+      <motion.svg
+        initial={{ scale: 0.85, rotate: -18, opacity: 0 }}
+        whileInView={{ scale: 1, rotate: 0, opacity: 1 }}
+        viewport={{ once: true, amount: 0.5 }}
+        transition={{ duration: 0.55, delay: 0.08, ease: INSTITUTIONAL_EASE }}
         width="104"
         height="20"
         viewBox="0 0 104 20"
@@ -67,7 +79,7 @@ export function ZelligeSectionDivider() {
         />
         <path
           d="M24 6L30 10L24 14"
-          className="stroke-[#087A4B] dark:stroke-[#24C284]"
+          className="stroke-[#C8962E] dark:stroke-[#F6C84C]"
           strokeWidth="1.5"
           strokeLinecap="round"
         />
@@ -78,7 +90,7 @@ export function ZelligeSectionDivider() {
             y="-6"
             width="12"
             height="12"
-            className="fill-white stroke-[#164B8C] dark:fill-[#0E1F38] dark:stroke-[#5D9CEC]"
+            className="fill-white stroke-[#0B2547] dark:fill-[#0E1F38] dark:stroke-[#5D9CEC]"
             strokeWidth="1.3"
           />
           <rect
@@ -87,16 +99,16 @@ export function ZelligeSectionDivider() {
             width="12"
             height="12"
             transform="rotate(45)"
-            className="stroke-[#C62838] dark:stroke-[#F05D6B]"
-            strokeWidth="1.3"
+            className="stroke-[#C8962E] dark:stroke-[#F6C84C]"
+            strokeWidth="1.35"
             fill="none"
           />
-          <circle cx="0" cy="0" r="2.2" className="fill-[#087A4B] dark:fill-[#24C284]" />
+          <circle cx="0" cy="0" r="2.3" className="fill-[#087A4B] dark:fill-[#24C284]" />
         </g>
 
         <path
           d="M80 6L74 10L80 14"
-          className="stroke-[#087A4B] dark:stroke-[#24C284]"
+          className="stroke-[#C8962E] dark:stroke-[#F6C84C]"
           strokeWidth="1.5"
           strokeLinecap="round"
         />
@@ -105,8 +117,14 @@ export function ZelligeSectionDivider() {
           className="fill-white stroke-[#164B8C] dark:fill-[#0E1F38] dark:stroke-[#5D9CEC]"
           strokeWidth="1.4"
         />
-      </svg>
-      <div className="h-px flex-1 bg-[#DCE3EC] dark:bg-[#1E324D]" />
+      </motion.svg>
+      <motion.div
+        initial={{ scaleX: 0, opacity: 0.4 }}
+        whileInView={{ scaleX: 1, opacity: 1 }}
+        viewport={{ once: true, amount: 0.5 }}
+        transition={{ duration: 0.65, ease: INSTITUTIONAL_EASE }}
+        className="h-px flex-1 origin-left bg-[linear-gradient(90deg,rgba(22,75,140,0.55)_0%,rgba(200,150,46,0.45)_55%,transparent_100%)] dark:bg-[linear-gradient(90deg,rgba(93,156,236,0.45)_0%,rgba(246,200,76,0.35)_55%,transparent_100%)]"
+      />
     </div>
   );
 }
@@ -117,23 +135,33 @@ export function HeroGeometricLattice() {
       viewBox="0 0 320 320"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
-      className="pointer-events-none absolute -end-10 -bottom-10 h-64 w-64 opacity-20 sm:h-80 sm:w-80"
+      className="pointer-events-none absolute -end-16 -top-14 z-[2] h-72 w-72 opacity-[0.18] sm:h-96 sm:w-96"
       aria-hidden="true"
     >
-      <g transform="translate(160 160)" stroke="#FFFFFF" strokeWidth="1">
-        <rect x="-90" y="-90" width="180" height="180" />
-        <rect x="-90" y="-90" width="180" height="180" transform="rotate(45)" />
-        <rect x="-62" y="-62" width="124" height="124" stroke="#7CC0FF" />
+      <g transform="translate(160 160)" className="animate-lattice-slow">
+        <rect x="-102" y="-102" width="204" height="204" stroke="#F6C84C" strokeWidth="1" />
         <rect
-          x="-62"
-          y="-62"
-          width="124"
-          height="124"
+          x="-102"
+          y="-102"
+          width="204"
+          height="204"
           transform="rotate(45)"
-          stroke="#6FE3B2"
+          stroke="#FFFFFF"
+          strokeWidth="1"
         />
-        <circle cx="0" cy="0" r="34" stroke="#FFFFFF" strokeDasharray="4 4" />
-        <path d="M-120 0H120M0 -120V120" strokeOpacity="0.45" />
+        <rect x="-70" y="-70" width="140" height="140" stroke="#7CC0FF" strokeWidth="1.1" />
+        <rect
+          x="-70"
+          y="-70"
+          width="140"
+          height="140"
+          transform="rotate(45)"
+          stroke="#F6C84C"
+          strokeWidth="1"
+        />
+        <circle cx="0" cy="0" r="42" stroke="#FFFFFF" strokeDasharray="4 4" strokeWidth="1" />
+        <circle cx="0" cy="0" r="126" stroke="#7CC0FF" strokeOpacity="0.4" strokeWidth="0.9" />
+        <path d="M-136 0H136M0 -136V136" stroke="#FFFFFF" strokeOpacity="0.45" strokeWidth="0.9" />
       </g>
     </svg>
   );
@@ -141,7 +169,11 @@ export function HeroGeometricLattice() {
 
 export function CasablancaSkylineVector({ ariaLabel }: { ariaLabel: string }) {
   return (
-    <svg
+    <motion.svg
+      initial={{ opacity: 0, y: 8 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.4 }}
+      transition={{ duration: 0.55, ease: INSTITUTIONAL_EASE }}
       viewBox="0 0 420 96"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
@@ -292,7 +324,7 @@ export function CasablancaSkylineVector({ ariaLabel }: { ariaLabel: string }) {
       />
       <circle cx="398" cy="26" r="5" className="fill-[#164B8C] dark:fill-[#5D9CEC]" />
       <circle cx="398" cy="56" r="3.5" className="fill-[#087A4B] dark:fill-[#24C284]" />
-    </svg>
+    </motion.svg>
   );
 }
 

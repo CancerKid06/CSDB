@@ -7,6 +7,9 @@
     --font-sans: 'DM Sans', 'IBM Plex Sans Arabic', system-ui, sans-serif;
     --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
     --palette-blue: #164B8C;
+    --palette-navy: #0B2547;
+    --palette-gold: #C8962E;
+    --palette-gold-bright: #F6C84C;
     --palette-green: #087A4B;
     --palette-red: #C62838;
     --palette-white: #FFFFFF;
@@ -15,18 +18,81 @@
   html {
     scroll-behavior: smooth;
     font-family: var(--font-sans);
-    background-color: #F7F9FB;
+    background-color: #F4F7FB;
     color: #0F2440;
   }
 
   html.dark {
-    background-color: #091526;
+    background-color: #071222;
     color: #EDF3FA;
   }
 
   h1, h2, h3, h4 {
     font-family: var(--font-display);
   }
+}
+
+/* Whisper-quiet academic institutional canvas texture */
+.institutional-canvas {
+  background-image: radial-gradient(rgba(15, 36, 64, 0.045) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+.dark .institutional-canvas {
+  background-image: radial-gradient(rgba(93, 156, 236, 0.055) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+/* Refined diagonal light sheen on primary institutional CTAs */
+.btn-institutional-sheen {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.btn-institutional-sheen::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    110deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.24) 48%,
+    transparent 76%
+  );
+  transform: translateX(-115%);
+  transition: transform 620ms cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+}
+
+.btn-institutional-sheen:hover::after {
+  transform: translateX(115%);
+}
+
+/* Crisp academic link hover underline */
+.academic-underline {
+  position: relative;
+}
+
+.academic-underline::before {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  bottom: -2px;
+  height: 2px;
+  background-color: var(--palette-gold);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 240ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+[dir='rtl'] .academic-underline::before {
+  transform-origin: right center;
+}
+
+.academic-underline:hover::before {
+  transform: scaleX(1);
 }
 
 .font-display {
@@ -98,8 +164,30 @@ input[type='range'].skill-slider::-moz-range-thumb {
   border-color: #0E1F38;
 }
 
+@keyframes gentle-lattice-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-lattice-slow {
+  animation: gentle-lattice-spin 90s linear infinite;
+  transform-origin: center;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  .animate-lattice-slow {
+    animation: none;
+  }
+
+  .btn-institutional-sheen::after {
+    display: none;
   }
 }

@@ -1,6 +1,8 @@
 import type { ReactNode } from 'react';
+import { motion } from 'motion/react';
 import { ArrowLeft, ArrowRight, Home } from 'lucide-react';
 import type { LanguageCode } from '../data/translations';
+import { INSTITUTIONAL_EASE } from './InstitutionalMotion';
 
 export type DedicatedPageId =
   | 'before_after'
@@ -113,13 +115,21 @@ export function SubPageChrome({
                   role="tab"
                   aria-selected={isActive}
                   onClick={() => onNavigatePage(id)}
-                  className={`min-h-[36px] rounded-lg border px-3 py-1.5 text-xs font-semibold whitespace-nowrap shrink-0 transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#164B8C] ${
+                  className={`relative min-h-[36px] rounded-lg px-3.5 py-1.5 text-xs font-semibold whitespace-nowrap shrink-0 transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#164B8C] ${
                     isActive
-                      ? 'border-[#164B8C] bg-[#164B8C] text-white dark:border-[#5D9CEC] dark:bg-[#5D9CEC] dark:text-[#091526]'
-                      : 'border-[#DCE3EC] bg-white text-[#44556B] hover:border-[#164B8C]/60 hover:text-[#0F2440] dark:border-[#243B59] dark:bg-[#0E1F38] dark:text-[#B6C7DC] dark:hover:border-[#5D9CEC]/60 dark:hover:text-[#EDF3FA]'
+                      ? 'text-white dark:text-[#091526]'
+                      : 'border border-[#DCE3EC] bg-white text-[#44556B] hover:border-[#164B8C]/60 hover:text-[#0B2547] dark:border-[#243B59] dark:bg-[#0E1F38] dark:text-[#B6C7DC] dark:hover:border-[#5D9CEC]/60 dark:hover:text-[#EDF3FA]'
                   }`}
                 >
-                  {pageLabels[id]}
+                  {isActive && (
+                    <motion.span
+                      layoutId="subpage-active-tab"
+                      transition={{ duration: 0.28, ease: INSTITUTIONAL_EASE }}
+                      aria-hidden="true"
+                      className="absolute inset-0 -z-0 rounded-lg bg-[#0B2547] shadow-sm dark:bg-[#5D9CEC]"
+                    />
+                  )}
+                  <span className="relative z-10">{pageLabels[id]}</span>
                 </button>
               );
             })}
@@ -164,7 +174,7 @@ export function SubPageChrome({
             <button
               type="button"
               onClick={() => onNavigatePage(nextId)}
-              className="inline-flex min-h-[42px] items-center justify-center gap-2 rounded-lg bg-[#164B8C] px-5 py-2 text-xs font-semibold text-white whitespace-nowrap shrink-0 transition-colors hover:bg-[#113B6F] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#164B8C] dark:bg-[#2566B5] dark:hover:bg-[#3175C8]"
+              className="btn-institutional-sheen inline-flex min-h-[42px] items-center justify-center gap-2 rounded-lg bg-[#0B2547] px-5 py-2 text-xs font-semibold text-white whitespace-nowrap shrink-0 transition-transform duration-150 hover:-translate-y-0.5 hover:bg-[#164B8C] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#164B8C] dark:bg-[#2566B5] dark:hover:bg-[#3175C8]"
             >
               <span>
                 {copy.nextLabel}: {pageLabels[nextId]}
