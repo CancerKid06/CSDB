@@ -795,6 +795,7 @@ export default function App() {
                   { id: 'before_after', href: '#avant-apres', label: t.nav.beforeAfter, active: viewMode.type === 'before_after' },
                   { id: 'skills', href: '#competences', label: t.nav.skills, active: viewMode.type === 'skills' },
                   { id: 'sectors', href: '#secteurs', label: t.nav.sectors, active: isSectorFamilyActive },
+                  { id: 'profile', href: '#mon-profil', label: pageLabels.profile, active: viewMode.type === 'profile' },
                   { id: 'solutions', href: '#solutions', label: t.nav.solutions, active: viewMode.type === 'solutions' },
                 ] as const
               ).map((item) => (
@@ -820,23 +821,6 @@ export default function App() {
                 </a>
               ))}
             </nav>
-
-            <a
-              href="#mon-profil"
-              onClick={(e) => {
-                e.preventDefault();
-                handleNavigatePage('profile');
-              }}
-              aria-current={viewMode.type === 'profile' ? 'page' : undefined}
-              className={`btn-institutional-sheen inline-flex min-h-[40px] items-center gap-2 rounded-lg px-4 py-2 text-xs font-semibold text-white whitespace-nowrap shrink-0 transition-transform duration-150 hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#164B8C] ${
-                viewMode.type === 'profile'
-                  ? 'bg-[#0B2547] ring-2 ring-[#C8962E]/55 dark:bg-[#5D9CEC] dark:text-[#091526]'
-                  : 'bg-[#0B2547] hover:bg-[#164B8C] dark:bg-[#2566B5] dark:hover:bg-[#3175C8]'
-              }`}
-            >
-              <span>{t.nav.profileCta}</span>
-              <ArrowRight className="h-3.5 w-3.5 rtl:rotate-180" aria-hidden="true" />
-            </a>
           </div>
 
         {/* Compact Mobile Navigation Strip */}
@@ -849,6 +833,7 @@ export default function App() {
               { id: 'before_after', label: t.nav.beforeAfter },
               { id: 'skills', label: t.nav.skills },
               { id: 'sectors', label: t.nav.sectors },
+              { id: 'profile', label: pageLabels.profile },
               { id: 'solutions', label: t.nav.solutions },
             ] as const
           ).map((item) => {

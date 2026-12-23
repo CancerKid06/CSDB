@@ -26,6 +26,8 @@ interface HcpProvincesPanelProps {
   isDark: boolean;
 }
 
+const ALL_PROVINCES_KEY = '__all__';
+
 const PROVINCE_DISPLAY_NAMES = [
   'Casablanca',
   'Mohammadia',
@@ -37,6 +39,10 @@ const PROVINCE_DISPLAY_NAMES = [
   'El Jadida',
   'Sidi Bennour',
 ];
+
+function getProvinceOptionLabel(province: string): string {
+  return province === 'Mohammadia' ? 'Mohammedia (HCP: Mohammadia)' : province;
+}
 
 export function HcpProvincesPanel({ data, lang, isDark }: HcpProvincesPanelProps) {
   const copy = OBSERVATORY_COPY[lang].hcpProvinces;
@@ -54,8 +60,25 @@ export function HcpProvincesPanel({ data, lang, isDark }: HcpProvincesPanelProps
     return uniq.sort((a, b) => a - b);
   }, [data.annual_provincial_rates]);
 
+  const beforeYear = years[0] ?? 2017;
+  const afterYear = years[years.length - 1] ?? 2025;
+  const isAllSelected = selectedProvince === ALL_PROVINCES_KEY;
+  const selectedDisplayName = isAllSelected ? copy.allCitiesOption : selectedProvince;
+
   const seriesData = useMemo(() => {
     return years.map((year) => {
+      if (isAllSelected) {
+        const vals = PROVINCE_DISPLAY_NAMES.map((prov) => {
+          const row = data.annual_provincial_rates.find(
+            (r) => r.province === prov && r.milieu === selectedMilieu && r.year === year
+          );
+          if (!row) return null;
+          return selectedMetric === 'unemployment_rate' ? row.unemployment_rate : row.activity_rate;
+        }).filter((v): v is number => v !== null && v !== undefined);
+        if (vals.length === 0) return null;
+        return Number((vals.reduce((sum, v) => sum + v, 0) / vals.length).toFixed(1));
+      }
+
       const row = data.annual_provincial_rates.find(
         (r) =>
           r.province === selectedProvince && r.milieu === selectedMilieu && r.year === year
@@ -63,7 +86,60 @@ export function HcpProvincesPanel({ data, lang, isDark }: HcpProvincesPanelProps
       if (!row) return null;
       return selectedMetric === 'unemployment_rate' ? row.unemployment_rate : row.activity_rate;
     });
-  }, [data.annual_provincial_rates, years, selectedProvince, selectedMilieu, selectedMetric]);
+  }, [data.annual_provincial_rates, years, selectedProvince, isAllSelected, selectedMilieu, selectedMetric]);
+
+  const provinceBeforeAfterRows = useMemo(() => {
+    return PROVINCE_DISPLAY_NAMES.map((province) => {
+      const beforeRow = data.annual_provincial_rates.find(
+        (r) => r.province === province && r.milieu === selectedMilieu && r.year === beforeYear
+      );
+      const afterRow = data.annual_provincial_rates.find(
+        (r) => r.province === province && r.milieu === selectedMilieu && r.year === afterYear
+      );
+      const beforeVal = beforeRow
+        ? selectedMetric === 'unemployment_rate'
+          ? beforeRow.unemployment_rate
+          : beforeRow.activity_rate
+        : null;
+      const afterVal = afterRow
+        ? selectedMetric === 'unemployment_rate'
+          ? afterRow.unemployment_rate
+          : afterRow.activity_rate
+        : null;
+      const delta =
+        beforeVal !== null && afterVal !== null ? Number((afterVal - beforeVal).toFixed(1)) : null;
+
+      return { province, beforeVal, afterVal, delta };
+    });
+  }, [data.annual_provincial_rates, selectedMilieu, selectedMetric, beforeYear, afterYear]);
+
+  const citiesAggregate = useMemo(() => {
+    const beforeVals = provinceBeforeAfterRows
+      .map((r) => r.beforeVal)
+      .filter((v): v is number => v !== null);
+    const afterVals = provinceBeforeAfterRows
+      .map((r) => r.afterVal)
+      .filter((v): v is number => v !== null);
+    const beforeAvg =
+      beforeVals.length > 0
+        ? Number((beforeVals.reduce((s, v) => s + v, 0) / beforeVals.length).toFixed(1))
+        : null;
+    const afterAvg =
+      afterVals.length > 0
+        ? Number((afterVals.reduce((s, v) => s + v, 0) / afterVals.length).toFixed(1))
+        : null;
+    const deltaAvg =
+      beforeAvg !== null && afterAvg !== null ? Number((afterAvg - beforeAvg).toFixed(1)) : null;
+
+    return {
+      beforeAvg,
+      afterAvg,
+      deltaAvg,
+      beforeCount: beforeVals.length,
+      afterCount: afterVals.length,
+      totalCount: PROVINCE_DISPLAY_NAMES.length,
+    };
+  }, [provinceBeforeAfterRows]);
 
   const latest2025Value = seriesData[seriesData.length - 1] ?? null;
 
@@ -124,7 +200,7 @@ export function HcpProvincesPanel({ data, lang, isDark }: HcpProvincesPanelProps
               label(ctx) {
                 const v = ctx.parsed.y;
                 if (v === null || v === undefined) return ` ${copy.noDataDash}`;
-                return ` ${selectedProvince} (${copy.milieuLabels[selectedMilieu]}): ${formatLocalePercent(v, lang, 1)}`;
+                return ` ${selectedDisplayName} (${copy.milieuLabels[selectedMilieu]}): ${formatLocalePercent(v, lang, 1)}`;
               },
             },
           },
@@ -161,7 +237,7 @@ export function HcpProvincesPanel({ data, lang, isDark }: HcpProvincesPanelProps
         chartRef.current = null;
       }
     };
-  }, [years, seriesData, selectedProvince, selectedMilieu, selectedMetric, copy, lang, isDark]);
+  }, [years, seriesData, selectedDisplayName, selectedMilieu, selectedMetric, copy, lang, isDark]);
 
   const eneComparators = useMemo(
     () => data.regional_comparators.filter((r) => r.methodology_regime === 'ENE'),
@@ -199,11 +275,21 @@ export function HcpProvincesPanel({ data, lang, isDark }: HcpProvincesPanelProps
           <select
             value={selectedProvince}
             onChange={(e) => setSelectedProvince(e.target.value)}
-            className="min-h-[40px] w-full rounded-lg border border-[#DCE3EC] bg-[#F7F9FB] px-3 py-2 text-sm font-medium text-[#0F2440] focus:border-[#164B8C] focus:bg-white focus:outline-none dark:border-[#243B59] dark:bg-[#132948] dark:text-[#EDF3FA]"
+            className="min-h-[40px] w-full rounded-lg border border-[#DCE3EC] bg-[#F7F9FB] px-3 py-2 text-sm font-medium text-[#0F2440] transition-colors focus:border-[#164B8C] focus:bg-white focus:outline-none dark:border-[#243B59] dark:bg-[#132948] dark:text-[#EDF3FA] dark:[color-scheme:dark] dark:focus:border-[#5D9CEC] dark:focus:bg-[#132948]"
           >
+            <option
+              value={ALL_PROVINCES_KEY}
+              className="bg-white text-[#0F2440] dark:bg-[#132948] dark:text-[#EDF3FA]"
+            >
+              {copy.allCitiesOption}
+            </option>
             {PROVINCE_DISPLAY_NAMES.map((prov) => (
-              <option key={prov} value={prov}>
-                {prov === 'Mohammadia' ? 'Mohammedia (HCP: Mohammadia)' : prov}
+              <option
+                key={prov}
+                value={prov}
+                className="bg-white text-[#0F2440] dark:bg-[#132948] dark:text-[#EDF3FA]"
+              >
+                {getProvinceOptionLabel(prov)}
               </option>
             ))}
           </select>
@@ -270,7 +356,7 @@ export function HcpProvincesPanel({ data, lang, isDark }: HcpProvincesPanelProps
         <div className="flex flex-wrap items-baseline justify-between gap-3">
           <div>
             <h3 className="text-sm font-bold text-[#0F2440] dark:text-[#EDF3FA]">
-              {copy.chartTitle} · {selectedProvince} ({copy.milieuLabels[selectedMilieu]})
+              {copy.chartTitle} · {selectedDisplayName} ({copy.milieuLabels[selectedMilieu]})
             </h3>
             <p className="mt-0.5 text-xs text-[#5B708B] dark:text-[#9FB3CA]">{copy.missingNote}</p>
           </div>
@@ -293,8 +379,201 @@ export function HcpProvincesPanel({ data, lang, isDark }: HcpProvincesPanelProps
         </div>
 
         <div dir="ltr" className="relative h-[260px] w-full">
-          <canvas ref={canvasRef} aria-label={`${copy.chartTitle} - ${selectedProvince}`} />
+          <canvas ref={canvasRef} aria-label={`${copy.chartTitle} - ${selectedDisplayName}`} />
         </div>
+      </div>
+
+      {/* Total de villes: Before / After (ENE earliest vs latest) */}
+      <div className="space-y-4 rounded-lg border border-[#DCE3EC] bg-[#FAFBFD] p-5 dark:border-[#1E324D] dark:bg-[#0B192E]">
+        <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-[#DCE3EC] pb-3 dark:border-[#1E324D]">
+          <div>
+            <h3 className="text-sm font-bold text-[#0F2440] dark:text-[#EDF3FA]">
+              {copy.beforeAfterTitle} · {copy.milieuLabels[selectedMilieu]} (
+              {selectedMetric === 'unemployment_rate'
+                ? copy.metricUnemployment
+                : copy.metricActivity}
+              )
+            </h3>
+            <p className="mt-0.5 text-xs text-[#5B708B] dark:text-[#9FB3CA]">
+              {copy.beforeAfterSubtitle}
+            </p>
+          </div>
+          <button
+            type="button"
+            onClick={() => setSelectedProvince(ALL_PROVINCES_KEY)}
+            className={`min-h-[32px] rounded-md border px-3 py-1 text-xs font-semibold whitespace-nowrap shrink-0 transition-colors ${
+              isAllSelected
+                ? 'border-[#164B8C] bg-[#164B8C] text-white dark:border-[#5D9CEC] dark:bg-[#5D9CEC] dark:text-[#091526]'
+                : 'border-[#DCE3EC] bg-white text-[#0F2440] hover:border-[#164B8C] dark:border-[#243B59] dark:bg-[#132948] dark:text-[#EDF3FA] dark:hover:border-[#5D9CEC]'
+            }`}
+          >
+            {copy.allCitiesOption}
+          </button>
+        </div>
+
+        {/* Headline Average Before / After Strip */}
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
+          <div className="rounded-lg border border-[#DCE3EC] bg-white p-3.5 dark:border-[#1E324D] dark:bg-[#0E1F38]">
+            <p className="text-[11px] font-medium text-[#5B708B] dark:text-[#9FB3CA]">
+              {copy.beforeAfterBeforeLabel} ({beforeYear}) · {citiesAggregate.beforeCount}/
+              {citiesAggregate.totalCount} {copy.beforeAfterCitiesCount}
+            </p>
+            <p className="font-mono-tabular mt-1 text-xl font-bold text-[#0F2440] dark:text-[#EDF3FA]">
+              {citiesAggregate.beforeAvg !== null
+                ? formatLocalePercent(citiesAggregate.beforeAvg, lang, 1)
+                : copy.noDataDash}
+            </p>
+          </div>
+
+          <div className="rounded-lg border border-[#DCE3EC] bg-white p-3.5 dark:border-[#1E324D] dark:bg-[#0E1F38]">
+            <p className="text-[11px] font-medium text-[#5B708B] dark:text-[#9FB3CA]">
+              {copy.beforeAfterAfterLabel} ({afterYear}) · {citiesAggregate.afterCount}/
+              {citiesAggregate.totalCount} {copy.beforeAfterCitiesCount}
+            </p>
+            <p className="font-mono-tabular mt-1 text-xl font-bold text-[#0F2440] dark:text-[#EDF3FA]">
+              {citiesAggregate.afterAvg !== null
+                ? formatLocalePercent(citiesAggregate.afterAvg, lang, 1)
+                : copy.noDataDash}
+            </p>
+          </div>
+
+          <div className="rounded-lg border border-[#DCE3EC] bg-white p-3.5 dark:border-[#1E324D] dark:bg-[#0E1F38]">
+            <p className="text-[11px] font-medium text-[#5B708B] dark:text-[#9FB3CA]">
+              {copy.beforeAfterDeltaLabel} ({beforeYear} → {afterYear})
+            </p>
+            <p
+              className={`font-mono-tabular mt-1 text-xl font-bold ${
+                citiesAggregate.deltaAvg === null || citiesAggregate.deltaAvg === 0
+                  ? 'text-[#5B708B] dark:text-[#9FB3CA]'
+                  : (selectedMetric === 'unemployment_rate'
+                        ? citiesAggregate.deltaAvg > 0
+                        : citiesAggregate.deltaAvg < 0)
+                    ? 'text-[#C62838] dark:text-[#F05D6B]'
+                    : 'text-[#087A4B] dark:text-[#24C284]'
+              }`}
+            >
+              {citiesAggregate.deltaAvg !== null
+                ? `${citiesAggregate.deltaAvg > 0 ? '+' : ''}${formatLocaleNumber(citiesAggregate.deltaAvg, lang, 1)} ${copy.ptsUnit}`
+                : copy.noDataDash}
+            </p>
+          </div>
+        </div>
+
+        {/* All 9 Provinces Comparison Table + Total Average Row */}
+        <div className="overflow-x-auto rounded-lg border border-[#DCE3EC] bg-white dark:border-[#1E324D] dark:bg-[#0E1F38]">
+          <table className="w-full min-w-[460px] border-collapse text-xs">
+            <thead>
+              <tr className="border-b border-[#DCE3EC] bg-[#F7F9FB] text-[#5B708B] dark:border-[#1E324D] dark:bg-[#0B192E] dark:text-[#9FB3CA]">
+                <th className="px-4 py-2.5 text-start font-semibold">{copy.colProvince}</th>
+                <th className="px-4 py-2.5 text-end font-semibold">
+                  {copy.beforeAfterBeforeLabel} ({beforeYear})
+                </th>
+                <th className="px-4 py-2.5 text-end font-semibold">
+                  {copy.beforeAfterAfterLabel} ({afterYear})
+                </th>
+                <th className="px-4 py-2.5 text-end font-semibold">
+                  {copy.beforeAfterDeltaLabel}
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              {provinceBeforeAfterRows.map((row) => {
+                const isSelectedRow = selectedProvince === row.province;
+                const isNegativeChange =
+                  row.delta !== null &&
+                  row.delta !== 0 &&
+                  (selectedMetric === 'unemployment_rate' ? row.delta > 0 : row.delta < 0);
+                return (
+                  <tr
+                    key={row.province}
+                    onClick={() => setSelectedProvince(row.province)}
+                    className={`cursor-pointer border-b border-[#EDF1F6] transition-colors last:border-b-0 dark:border-[#1E324D] ${
+                      isSelectedRow
+                        ? 'bg-[#164B8C]/[0.07] dark:bg-[#5D9CEC]/15'
+                        : 'hover:bg-[#F7F9FB] dark:hover:bg-[#132948]/60'
+                    }`}
+                  >
+                    <td className="px-4 py-2.5 font-medium text-[#0F2440] dark:text-[#EDF3FA]">
+                      {getProvinceOptionLabel(row.province)}
+                    </td>
+                    <td className="font-mono-tabular px-4 py-2.5 text-end text-[#44556B] dark:text-[#B6C7DC]">
+                      {row.beforeVal !== null
+                        ? formatLocalePercent(row.beforeVal, lang, 1)
+                        : copy.noDataDash}
+                    </td>
+                    <td className="font-mono-tabular px-4 py-2.5 text-end font-semibold text-[#0F2440] dark:text-[#EDF3FA]">
+                      {row.afterVal !== null
+                        ? formatLocalePercent(row.afterVal, lang, 1)
+                        : copy.noDataDash}
+                    </td>
+                    <td
+                      className={`font-mono-tabular px-4 py-2.5 text-end font-semibold ${
+                        row.delta === null || row.delta === 0
+                          ? 'text-[#5B708B] dark:text-[#9FB3CA]'
+                          : isNegativeChange
+                            ? 'text-[#C62838] dark:text-[#F05D6B]'
+                            : 'text-[#087A4B] dark:text-[#24C284]'
+                      }`}
+                    >
+                      {row.delta !== null
+                        ? `${row.delta > 0 ? '+' : ''}${formatLocaleNumber(row.delta, lang, 1)} ${copy.ptsUnit}`
+                        : copy.noDataDash}
+                    </td>
+                  </tr>
+                );
+              })}
+            </tbody>
+            <tfoot>
+              <tr
+                onClick={() => setSelectedProvince(ALL_PROVINCES_KEY)}
+                className={`cursor-pointer border-t-2 border-[#DCE3EC] font-bold transition-colors dark:border-[#243B59] ${
+                  isAllSelected
+                    ? 'bg-[#164B8C]/10 dark:bg-[#5D9CEC]/20'
+                    : 'bg-[#F7F9FB] hover:bg-[#EDF2F8] dark:bg-[#0B192E] dark:hover:bg-[#132948]'
+                }`}
+              >
+                <td className="px-4 py-3 text-[#0F2440] dark:text-[#EDF3FA]">
+                  {copy.beforeAfterTotalRowLabel}
+                </td>
+                <td className="font-mono-tabular px-4 py-3 text-end text-[#0F2440] dark:text-[#EDF3FA]">
+                  {citiesAggregate.beforeAvg !== null
+                    ? formatLocalePercent(citiesAggregate.beforeAvg, lang, 1)
+                    : copy.noDataDash}
+                  <span className="ms-1.5 text-[10px] font-normal text-[#5B708B] dark:text-[#9FB3CA]">
+                    ({citiesAggregate.beforeCount}/{citiesAggregate.totalCount})
+                  </span>
+                </td>
+                <td className="font-mono-tabular px-4 py-3 text-end text-[#0F2440] dark:text-[#EDF3FA]">
+                  {citiesAggregate.afterAvg !== null
+                    ? formatLocalePercent(citiesAggregate.afterAvg, lang, 1)
+                    : copy.noDataDash}
+                  <span className="ms-1.5 text-[10px] font-normal text-[#5B708B] dark:text-[#9FB3CA]">
+                    ({citiesAggregate.afterCount}/{citiesAggregate.totalCount})
+                  </span>
+                </td>
+                <td
+                  className={`font-mono-tabular px-4 py-3 text-end ${
+                    citiesAggregate.deltaAvg === null || citiesAggregate.deltaAvg === 0
+                      ? 'text-[#5B708B] dark:text-[#9FB3CA]'
+                      : (selectedMetric === 'unemployment_rate'
+                            ? citiesAggregate.deltaAvg > 0
+                            : citiesAggregate.deltaAvg < 0)
+                        ? 'text-[#C62838] dark:text-[#F05D6B]'
+                        : 'text-[#087A4B] dark:text-[#24C284]'
+                  }`}
+                >
+                  {citiesAggregate.deltaAvg !== null
+                    ? `${citiesAggregate.deltaAvg > 0 ? '+' : ''}${formatLocaleNumber(citiesAggregate.deltaAvg, lang, 1)} ${copy.ptsUnit}`
+                    : copy.noDataDash}
+                </td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+
+        <p className="text-[11px] leading-relaxed text-[#5B708B] dark:text-[#9FB3CA]">
+          {copy.beforeAfterMeanNote}
+        </p>
       </div>
 
       {/* Separate Regional Comparators (ENE 2024 vs EMO 2026) */}

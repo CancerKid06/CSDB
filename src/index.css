@@ -20,11 +20,13 @@
     font-family: var(--font-sans);
     background-color: #F4F7FB;
     color: #0F2440;
+    color-scheme: light;
   }
 
   html.dark {
     background-color: #071222;
     color: #EDF3FA;
+    color-scheme: dark;
   }
 
   h1, h2, h3, h4 {

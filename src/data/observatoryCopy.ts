@@ -107,6 +107,18 @@ export interface ObservatoryUiCopy {
     mapUnemploymentShort: string;
     mapActivityShort: string;
     noDataDash: string;
+    allCitiesOption: string;
+    beforeAfterTitle: string;
+    beforeAfterSubtitle: string;
+    beforeAfterAvgLabel: string;
+    beforeAfterBeforeLabel: string;
+    beforeAfterAfterLabel: string;
+    beforeAfterDeltaLabel: string;
+    beforeAfterCitiesCount: string;
+    beforeAfterTotalRowLabel: string;
+    beforeAfterMeanNote: string;
+    ptsUnit: string;
+    colProvince: string;
   };
   modelsLab: {
     kicker: string;
@@ -349,6 +361,20 @@ export const OBSERVATORY_COPY: Record<LanguageCode, ObservatoryUiCopy> = {
       mapUnemploymentShort: 'Chômage',
       mapActivityShort: 'Activité',
       noDataDash: '—',
+      allCitiesOption: 'Toutes les villes (moyenne des 9)',
+      beforeAfterTitle: 'Total des villes : avant / après',
+      beforeAfterSubtitle:
+        'Comparaison de l’ensemble des 9 provinces et préfectures entre la première et la dernière année ENE disponibles.',
+      beforeAfterAvgLabel: 'Moyenne des villes',
+      beforeAfterBeforeLabel: 'Avant',
+      beforeAfterAfterLabel: 'Après',
+      beforeAfterDeltaLabel: 'Évolution',
+      beforeAfterCitiesCount: 'villes',
+      beforeAfterTotalRowLabel: 'Total des villes (moyenne)',
+      beforeAfterMeanNote:
+        'Les taux d’activité et de chômage étant des pourcentages, la ligne récapitulative affiche la moyenne non pondérée des villes disposant de données HCP.',
+      ptsUnit: 'pts',
+      colProvince: 'Province / préfecture',
     },
     modelsLab: {
       kicker: 'Laboratoire méthodologique · Modèles exploratoires',
@@ -615,6 +641,20 @@ export const OBSERVATORY_COPY: Record<LanguageCode, ObservatoryUiCopy> = {
       mapUnemploymentShort: 'Unemployment',
       mapActivityShort: 'Activity',
       noDataDash: '—',
+      allCitiesOption: 'All cities (average of 9)',
+      beforeAfterTitle: 'All cities total: before / after',
+      beforeAfterSubtitle:
+        'Side-by-side comparison across all 9 provinces and prefectures between the earliest and latest available ENE years.',
+      beforeAfterAvgLabel: 'Cities average',
+      beforeAfterBeforeLabel: 'Before',
+      beforeAfterAfterLabel: 'After',
+      beforeAfterDeltaLabel: 'Change',
+      beforeAfterCitiesCount: 'cities',
+      beforeAfterTotalRowLabel: 'All cities total (average)',
+      beforeAfterMeanNote:
+        'Because unemployment and activity rates are percentages, the summary row reports the unweighted average of cities with HCP data.',
+      ptsUnit: 'pts',
+      colProvince: 'Province / prefecture',
     },
     modelsLab: {
       kicker: 'Methodology lab · Exploratory models',
@@ -879,6 +919,20 @@ export const OBSERVATORY_COPY: Record<LanguageCode, ObservatoryUiCopy> = {
       mapUnemploymentShort: 'البطالة',
       mapActivityShort: 'النشاط',
       noDataDash: '—',
+      allCitiesOption: 'جميع المدن (متوسط 9 أقاليم)',
+      beforeAfterTitle: 'إجمالي المدن: قبل / بعد',
+      beforeAfterSubtitle:
+        'مقارنة شاملة لجميع العمالات والأقاليم التسعة بين أول وآخر سنة متاحة ضمن سلسلة ENE.',
+      beforeAfterAvgLabel: 'متوسط المدن',
+      beforeAfterBeforeLabel: 'قبل',
+      beforeAfterAfterLabel: 'بعد',
+      beforeAfterDeltaLabel: 'التغير',
+      beforeAfterCitiesCount: 'مدن',
+      beforeAfterTotalRowLabel: 'إجمالي المدن (المتوسط)',
+      beforeAfterMeanNote:
+        'بما أن معدلات البطالة والنشاط نسب مئوية، يعرض سطر الإجمالي المتوسط غير المرجّح للمدن التي تتوفر لها معطيات HCP.',
+      ptsUnit: 'نقطة',
+      colProvince: 'العمالة / الإقليم',
     },
     modelsLab: {
       kicker: 'المختبر المنهجي · نماذج استكشافية',

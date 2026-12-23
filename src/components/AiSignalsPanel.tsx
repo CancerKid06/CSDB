@@ -338,11 +338,20 @@ export function AiSignalsPanel({ data, lang, isDark }: AiSignalsPanelProps) {
               value={selectedProvince}
               onChange={(e) => setSelectedProvince(e.target.value)}
               aria-label={copy.colCity}
-              className="min-h-[36px] rounded-lg border border-[#DCE3EC] bg-[#F7F9FB] px-3 py-1.5 text-xs font-medium text-[#0F2440] focus:border-[#164B8C] focus:bg-white focus:outline-none dark:border-[#1E324D] dark:bg-[#132948] dark:text-[#EDF3FA]"
+              className="min-h-[36px] rounded-lg border border-[#DCE3EC] bg-[#F7F9FB] px-3 py-1.5 text-xs font-medium text-[#0F2440] transition-colors focus:border-[#164B8C] focus:bg-white focus:outline-none dark:border-[#243B59] dark:bg-[#132948] dark:text-[#EDF3FA] dark:[color-scheme:dark] dark:focus:border-[#5D9CEC] dark:focus:bg-[#132948]"
             >
-              <option value="all">{copy.allProvincesLabel}</option>
+              <option
+                value="all"
+                className="bg-white text-[#0F2440] dark:bg-[#132948] dark:text-[#EDF3FA]"
+              >
+                {copy.allProvincesLabel}
+              </option>
               {ORDERED_PROVINCE_IDS.map((provinceId) => (
-                <option key={provinceId} value={provinceId}>
+                <option
+                  key={provinceId}
+                  value={provinceId}
+                  className="bg-white text-[#0F2440] dark:bg-[#132948] dark:text-[#EDF3FA]"
+                >
                   {copy.provinces[provinceId] ?? PROVINCE_ID_TO_HCP_NAME[provinceId]}
                 </option>
               ))}
@@ -359,7 +368,7 @@ export function AiSignalsPanel({ data, lang, isDark }: AiSignalsPanelProps) {
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder={copy.searchPlaceholder}
                 aria-label={copy.searchAriaLabel}
-                className="min-h-[36px] w-full rounded-lg border border-[#DCE3EC] bg-[#F7F9FB] py-1.5 ps-8 pe-8 text-xs text-[#0F2440] placeholder:text-[#5B708B] focus:border-[#164B8C] focus:bg-white focus:outline-none dark:border-[#1E324D] dark:bg-[#132948] dark:text-[#EDF3FA] dark:placeholder:text-[#8CA3BE]"
+                className="min-h-[36px] w-full rounded-lg border border-[#DCE3EC] bg-[#F7F9FB] py-1.5 ps-8 pe-8 text-xs text-[#0F2440] placeholder:text-[#5B708B] focus:border-[#164B8C] focus:bg-white focus:outline-none dark:border-[#243B59] dark:bg-[#132948] dark:text-[#EDF3FA] dark:placeholder:text-[#8CA3BE] dark:focus:border-[#5D9CEC] dark:focus:bg-[#132948]"
               />
               {query && (
                 <button
@@ -480,11 +489,17 @@ export function AiSignalsPanel({ data, lang, isDark }: AiSignalsPanelProps) {
                   <select
                     value={pageSize}
                     onChange={(e) => setPageSize(Number(e.target.value) as 10 | 20 | 50)}
-                    className="min-h-[30px] rounded-md border border-[#DCE3EC] bg-white px-2 py-1 text-xs font-medium text-[#0F2440] focus:border-[#164B8C] focus:outline-none dark:border-[#243B59] dark:bg-[#132948] dark:text-[#EDF3FA]"
+                    className="min-h-[30px] rounded-md border border-[#DCE3EC] bg-white px-2 py-1 text-xs font-medium text-[#0F2440] focus:border-[#164B8C] focus:outline-none dark:border-[#243B59] dark:bg-[#132948] dark:text-[#EDF3FA] dark:[color-scheme:dark] dark:focus:border-[#5D9CEC]"
                   >
-                    <option value={10}>{formatLocaleNumber(10, lang)}</option>
-                    <option value={20}>{formatLocaleNumber(20, lang)}</option>
-                    <option value={50}>{formatLocaleNumber(50, lang)}</option>
+                    <option value={10} className="bg-white text-[#0F2440] dark:bg-[#132948] dark:text-[#EDF3FA]">
+                      {formatLocaleNumber(10, lang)}
+                    </option>
+                    <option value={20} className="bg-white text-[#0F2440] dark:bg-[#132948] dark:text-[#EDF3FA]">
+                      {formatLocaleNumber(20, lang)}
+                    </option>
+                    <option value={50} className="bg-white text-[#0F2440] dark:bg-[#132948] dark:text-[#EDF3FA]">
+                      {formatLocaleNumber(50, lang)}
+                    </option>
                   </select>
                 </label>
               </div>
