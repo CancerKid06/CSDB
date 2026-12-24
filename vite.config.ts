@@ -7,9 +7,8 @@ import {defineConfig} from 'vite';
 
 const ROOT_DIR = path.dirname(fileURLToPath(import.meta.url));
 
-export default defineConfig(({command}) => {
-  return {
-    base: process.env.VITE_BASE_PATH || (command === 'build' ? '/CSDB/' : '/'),
+export default defineConfig({
+  base: process.env.VITE_BASE_PATH || '/',
     build: {
       outDir: 'dist',
       emptyOutDir: true,
@@ -51,5 +50,4 @@ export default defineConfig(({command}) => {
       // Disable file watching when DISABLE_HMR is true to save CPU during agent edits.
       watch: process.env.DISABLE_HMR === 'true' ? null : {},
     },
-  };
 });

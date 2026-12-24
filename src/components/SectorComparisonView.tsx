@@ -1,5 +1,5 @@
 import { ArrowLeft, ArrowRight, Factory, Landmark, Sprout } from 'lucide-react';
-import type { SectorId, SectorModuleCopy } from '../data/sectorModels';
+import type { SectorComparisonCell, SectorId, SectorModuleCopy } from '../data/sectorModels';
 
 interface SectorComparisonViewProps {
   data: SectorModuleCopy;
@@ -12,6 +12,39 @@ const SECTOR_HEADER_STYLE: Record<SectorId, { bg: string; Icon: typeof Sprout }>
   secondaire: { bg: 'bg-[#4a607a]', Icon: Factory },
   tertiaire: { bg: 'bg-[#52607d]', Icon: Landmark },
 };
+
+function renderComparisonCell(cell: string | SectorComparisonCell) {
+  if (typeof cell === 'string') {
+    return cell;
+  }
+  return (
+    <>
+      {cell.lead && (
+        <strong className="font-bold text-[#0F2440] tabular-nums dark:text-[#EDF3FA]">
+          {cell.lead}
+        </strong>
+      )}
+      {cell.body && (
+        <>
+          {cell.lead ? ' ' : ''}
+          <span>{cell.body}</span>
+        </>
+      )}
+      {cell.note && (
+        <>
+          {cell.lead || cell.body ? ' ' : ''}
+          <em className="italic text-[#5B708B] dark:text-[#9FB3CA]">{cell.note}</em>
+        </>
+      )}
+      {cell.after && (
+        <>
+          {' '}
+          <span>{cell.after}</span>
+        </>
+      )}
+    </>
+  );
+}
 
 export function SectorComparisonView({
   data,
@@ -98,13 +131,13 @@ export function SectorComparisonView({
                   {row.criterion}
                 </th>
                 <td className="p-5 text-sm leading-relaxed text-[#334863] dark:text-[#C8D7EA]">
-                  {row.primaire}
+                  {renderComparisonCell(row.primaire)}
                 </td>
                 <td className="p-5 text-sm leading-relaxed text-[#334863] dark:text-[#C8D7EA]">
-                  {row.secondaire}
+                  {renderComparisonCell(row.secondaire)}
                 </td>
                 <td className="p-5 text-sm leading-relaxed text-[#334863] dark:text-[#C8D7EA]">
-                  {row.tertiaire}
+                  {renderComparisonCell(row.tertiaire)}
                 </td>
               </tr>
             ))}
@@ -145,7 +178,7 @@ export function SectorComparisonView({
                   {data.sectors.primaire.shortName}
                 </p>
                 <p className="mt-1 text-sm leading-relaxed text-[#334863] dark:text-[#C8D7EA]">
-                  {row.primaire}
+                  {renderComparisonCell(row.primaire)}
                 </p>
               </div>
               <div className="p-4">
@@ -153,7 +186,7 @@ export function SectorComparisonView({
                   {data.sectors.secondaire.shortName}
                 </p>
                 <p className="mt-1 text-sm leading-relaxed text-[#334863] dark:text-[#C8D7EA]">
-                  {row.secondaire}
+                  {renderComparisonCell(row.secondaire)}
                 </p>
               </div>
               <div className="p-4">
@@ -161,7 +194,7 @@ export function SectorComparisonView({
                   {data.sectors.tertiaire.shortName}
                 </p>
                 <p className="mt-1 text-sm leading-relaxed text-[#334863] dark:text-[#C8D7EA]">
-                  {row.tertiaire}
+                  {renderComparisonCell(row.tertiaire)}
                 </p>
               </div>
             </div>

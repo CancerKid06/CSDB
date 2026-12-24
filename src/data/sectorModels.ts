@@ -128,11 +128,18 @@ export interface SectorDetailModel {
   };
 }
 
+export interface SectorComparisonCell {
+  lead?: string;
+  body?: string;
+  note?: string;
+  after?: string;
+}
+
 export interface SectorComparisonRow {
   criterion: string;
-  primaire: string;
-  secondaire: string;
-  tertiaire: string;
+  primaire: string | SectorComparisonCell;
+  secondaire: string | SectorComparisonCell;
+  tertiaire: string | SectorComparisonCell;
 }
 
 export interface SectorModuleCopy {
@@ -248,49 +255,115 @@ export const SECTOR_MODELS: Record<LanguageCode, SectorModuleCopy> = {
       openSectorLabel: 'Ouvrir la fiche secteur',
       rows: [
         {
-          criterion: '01 · Poids économique régional',
-          primaire:
-            '~4 % du PIB régional (3,7 % / 19 436 MDh en 2024) · 11,7 % VA agricole nat. (11,3 % primaire) · ~2,05 M d’habitants ruraux · 30 % élevage',
-          secondaire:
-            '36,5 % du PIB régional · 45,1 % de la VA secondaire nationale (57,6 % valeur industrielle · 400 000 ouvriers)',
-          tertiaire:
-            '27,6 % de la VA tertiaire nationale · 63,3 % de la finance nationale · 86 % des entreprises actives à Casablanca · 34,5 % des devs',
+          criterion: '01 · Contribution au PIB régional (2024, M DH)',
+          primaire: {
+            lead: '19 436 M DH',
+            note: '(en baisse par rapport à 19 771 M DH en 2023)',
+          },
+          secondaire: {
+            lead: '189 916 M DH',
+            note: '(en hausse par rapport à 176 047 M DH en 2023)',
+          },
+          tertiaire: {
+            lead: '244 637 M DH',
+            note: '(en hausse par rapport à 226 350 M DH en 2023)',
+          },
         },
         {
-          criterion: '02 · Exposition à l’IA & robotique',
-          primaire:
-            'Faible exposition logicielle immédiate, mais capteurs/satellites sur l’eau & vague robotique 2035 (2,9 M emplois nat.)',
-          secondaire:
-            'Modérée (15 % auto, 14 % textile) : maintenance prédictive, vision qualité, automates & gestion énergie/sécurité',
-          tertiaire:
-            'Élevée (~30 % BPO/offshoring, 22 % banque-assurance) : chatbots Niveau 1, OCR/scoring, 78,3 % usage IA chez les devs',
+          criterion: '02 · Part du PIB régional (2024, %)',
+          primaire: {
+            lead: '3,7 %',
+            note: '(sur 520 894 M DH de PIB régional total)',
+          },
+          secondaire: {
+            lead: '36,5 %',
+            note: '(sur 520 894 M DH de PIB régional total)',
+          },
+          tertiaire: {
+            lead: '47,0 %',
+            note: '(sur 520 894 M DH de PIB régional total)',
+          },
         },
         {
-          criterion: '03 · Pôles provinciaux clés',
-          primaire:
-            'Sidi Bennour (souk 6 ha) & Settat (21,5 % chômage, -79,9 % légumineuses), El Jadida & Mohammedia (pêche), Benslimane & Berrechid (maraîchage)',
-          secondaire:
-            'Casa & Mohammedia (industrie/raffinage), Nouaceur (Midparc) & Berrechid, Jorf Lasfar & Settat (phosphates/matériaux), Sidi Bennour & Benslimane (agro)',
-          tertiaire:
-            'Casablanca (CFC, CasaNearshore, Technopark, Marina), Mohammedia & Nouaceur (aéroport/logistique), commerce & tourisme local dans les 6 autres provinces',
+          criterion: '03 · Part de la VA sectorielle nationale (%)',
+          primaire: {
+            lead: '10,3 %',
+            note: '(HCP 2022 ; ~11,3 % dans le graphique d’origine)',
+          },
+          secondaire: {
+            lead: '45,9 %',
+            note: '(HCP 2024 ; 45,1 % en 2022)',
+          },
+          tertiaire: {
+            lead: '27,6 %',
+            note: '(HCP 2022)',
+          },
         },
         {
-          criterion: '04 · Besoin de formation & compétences',
-          primaire:
-            'Agronomes, techniciens irrigation (56 990 ha goutte-à-goutte), gestionnaires de coopératives & traçabilité halieutique',
-          secondaire:
-            'Mécatronique, automates PLC, maintenance prédictive & vision MES (objectif national 250k–480k formés/an)',
-          tertiaire:
-            'Supervision IA, KPO/ITO, gouvernance des données & cybersécurité (seuls 17,5 % des devs prêts ; scores PME : marketing 4,7 / cloud 4,4)',
+          criterion: '04 · Niveau d’exposition à l’IA et à l’automatisation',
+          primaire: {
+            lead: 'Faible (logiciel à court terme)',
+            body: '— vague portée par le physique/capteurs (irrigation intelligente, vision élevage, robotique 2035)',
+          },
+          secondaire: {
+            lead: 'Modéré',
+            body: '— ~15 % auto, ~14 % textile (maintenance prédictive, contrôle qualité par vision, robotique)',
+          },
+          tertiaire: {
+            lead: 'Élevé',
+            body: '— ~30 % BPO/offshoring, ~22 % finance (chatbots IA générative Niv. 1, OCR/scoring, 78,3 % usage quotidien chez les devs)',
+          },
         },
         {
-          criterion: '05 · Tension sociale & cadre juridique',
+          criterion: '05 · Pôles provinciaux clés',
           primaire:
-            'Ouvrières saisonnières exposées sans formation (67,6 % d’informel) vs jeunes diplômés Génération Green ; 54 projets solidaires (420 MDh)',
+            'Sidi Bennour (élevage), Settat (céréales/légumineuses), El Jadida & Mohammedia (pêche), Benslimane & Berrechid (maraîchage)',
           secondaire:
-            'Décalage entre ouvriers d’atelier et profils techniques à Settat/El Jadida ; Code du travail (Loi 65-99, art. 66–68)',
+            'Casablanca & Mohammedia (industrie lourde/raffinage), Nouaceur (Midparc) & Berrechid, Jorf Lasfar & Settat (phosphates/matériaux), Sidi Bennour & Benslimane (agro)',
           tertiaire:
-            'Alerte syndicale FNCAMO/UMT (BPO) & ~40 % d’émigration des devs ; Loi 65-99 et Loi 09-08 (contrôle humain des scores)',
+            'Casablanca (CFC, CasaNearshore, Technopark, Marina), Mohammedia & Nouaceur (aéroport/logistique), 6 autres provinces (commerce & écotourisme)',
+        },
+        {
+          criterion: '06 · Besoins prioritaires en compétences',
+          primaire:
+            'Agronomie/formation technique, ingénierie d’irrigation intelligente, technologies d’élevage & traçabilité portuaire',
+          secondaire:
+            'Mécatronique, automatismes PLC, maintenance prédictive & sécurité BTP connectée',
+          tertiaire: {
+            body: 'Supervision IA, KPO/ITO, gouvernance des données & cybersécurité',
+            note: '(17,5 % des devs se sentent prêts)',
+          },
+        },
+        {
+          criterion: '07 · Tension principale sur l’emploi',
+          primaire: {
+            body: 'Ouvrières saisonnières et rurales exposées au déplacement',
+            note: '(67,6 % d’informel)',
+          },
+          secondaire: {
+            body: 'Décalage de compétences entre ouvriers d’atelier et recrutements techniques',
+            note: '(Settat/El Jadida)',
+          },
+          tertiaire: {
+            body: 'Alertes syndicales dans le BPO',
+            note: '(UMT–FNCAMO)',
+            after: '& ~40 % d’émigration des développeurs',
+          },
+        },
+        {
+          criterion: '08 · Garanties juridiques et politiques clés',
+          primaire: {
+            body: 'Cadre Génération Green & projets solidaires',
+            note: '(54 projets)',
+          },
+          secondaire: {
+            body: 'Code du travail',
+            note: '(Loi 65-99, art. 66–68)',
+          },
+          tertiaire: {
+            body: 'Code du travail & protection des données',
+            note: '(Loi 65-99 ; Loi 09-08, contrôle humain du scoring IA)',
+          },
         },
       ],
     },
@@ -1383,49 +1456,115 @@ export const SECTOR_MODELS: Record<LanguageCode, SectorModuleCopy> = {
       openSectorLabel: 'Open sector brief',
       rows: [
         {
-          criterion: '01 · Regional Economic Weight',
-          primaire:
-            '~4% of regional GDP (3.7% / 19,436M DH in 2024) · 11.7% national agricultural VA (11.3% primary) · ~2.05M rural residents · 30% livestock VA',
-          secondaire:
-            '36.5% of regional GDP · 45.1% of national secondary VA (57.6% industrial value · 400,000 factory workers)',
-          tertiaire:
-            '27.6% of national tertiary VA · 63.3% national finance · 86% of active corporate entities in Casablanca prefecture · 34.5% devs',
+          criterion: '01 · Regional GDP Contribution (2024, M DH)',
+          primaire: {
+            lead: '19,436 M DH',
+            note: '(down from 19,771 M DH in 2023)',
+          },
+          secondaire: {
+            lead: '189,916 M DH',
+            note: '(up from 176,047 M DH in 2023)',
+          },
+          tertiaire: {
+            lead: '244,637 M DH',
+            note: '(up from 226,350 M DH in 2023)',
+          },
         },
         {
-          criterion: '02 · AI & Robotics Exposure',
-          primaire:
-            'Low near-term software exposure, but smart water/crop sensors, livestock vision & 2035 robotics wave (2.9M national jobs)',
-          secondaire:
-            'Moderate (15% auto, 14% textile): predictive maintenance, vision defect control, robotics & energy/safety optimization',
-          tertiaire:
-            'Highest (~30% BPO/offshoring, 22% finance): Tier-1 GenAI chatbots, OCR/scoring & 78.3% daily AI use among developers',
+          criterion: '02 · Share of Regional GDP (2024, %)',
+          primaire: {
+            lead: '3.7%',
+            note: '(of 520,894 M DH total regional GDP)',
+          },
+          secondaire: {
+            lead: '36.5%',
+            note: '(of 520,894 M DH total regional GDP)',
+          },
+          tertiaire: {
+            lead: '47.0%',
+            note: '(of 520,894 M DH total regional GDP)',
+          },
         },
         {
-          criterion: '03 · Key Provincial Hubs',
-          primaire:
-            'Sidi Bennour (6-ha livestock market) & Settat (21.5% unemp., -79.9% legumes), El Jadida & Mohammedia (fishing), Benslimane & Berrechid (market gardening)',
-          secondaire:
-            'Casa & Mohammedia (heavy/refining), Nouaceur (Midparc) & Berrechid, Jorf Lasfar & Settat (phosphates/materials), Sidi Bennour & Benslimane (agro)',
-          tertiaire:
-            'Casablanca (CFC, CasaNearshore, Technopark, Marina), Mohammedia & Nouaceur (airport/logistics), local retail & eco-tourism in the other 6 provinces',
+          criterion: '03 · Share of National Sector VA (%)',
+          primaire: {
+            lead: '10.3%',
+            note: '(2022 HCP; ~11.3% in original graphic)',
+          },
+          secondaire: {
+            lead: '45.9%',
+            note: '(2024 HCP; 45.1% in 2022)',
+          },
+          tertiaire: {
+            lead: '27.6%',
+            note: '(2022 HCP)',
+          },
         },
         {
-          criterion: '04 · Training & Skills Gap',
-          primaire:
-            'Agronomy/vocational graduates, smart-irrigation engineers (56,990 ha drip), livestock tech & port cooperative traceability',
-          secondaire:
-            'Mechatronics, PLC automation, predictive maintenance & BTP safety tech (250k–480k/yr national training target)',
-          tertiaire:
-            'AI supervision, KPO/ITO, data governance & cybersecurity (only 17.5% devs feel ready; SME scores: 4.7 mktg / 4.4 cloud)',
+          criterion: '04 · AI & Automation Exposure Level',
+          primaire: {
+            lead: 'Low (near-term software)',
+            body: '— physical/sensor-led wave (smart irrigation, livestock vision, 2035 robotics)',
+          },
+          secondaire: {
+            lead: 'Moderate',
+            body: '— ~15% auto, ~14% textile (predictive maintenance, vision defect control, robotics)',
+          },
+          tertiaire: {
+            lead: 'High',
+            body: '— ~30% BPO/offshoring, ~22% finance (Tier-1 GenAI chatbots, OCR/scoring, 78.3% daily dev AI use)',
+          },
         },
         {
-          criterion: '05 · Key Tension & Legal Safeguards',
+          criterion: '05 · Core Provincial Hubs',
           primaire:
-            'Seasonal workers (rural women) face displacement without training (67.6% informality) vs Generation Green graduates; 54 solidarity projects',
+            'Sidi Bennour (livestock), Settat (cereals/legumes), El Jadida & Mohammedia (fishing), Benslimane & Berrechid (market gardening)',
           secondaire:
-            'Mismatch between shop-floor workers and technical hires in Settat/El Jadida; Labor Code (Law 65-99, Art. 66–68)',
+            'Casablanca & Mohammedia (heavy/refining), Nouaceur (Midparc) & Berrechid, Jorf Lasfar & Settat (phosphates/materials), Sidi Bennour & Benslimane (agro)',
           tertiaire:
-            'UMT-FNCAMO union warning in BPO & ~40% dev emigration; Law 65-99 & Law 09-08 (human review of AI scoring)',
+            'Casablanca (CFC, CasaNearshore, Technopark, Marina), Mohammedia & Nouaceur (airport/logistics), other 6 provinces (retail & eco-tourism)',
+        },
+        {
+          criterion: '06 · Priority Skills Gap',
+          primaire:
+            'Agronomy/vocational tech, smart-irrigation engineering, livestock tech & port traceability',
+          secondaire:
+            'Mechatronics, PLC automation, predictive maintenance & BTP safety tech',
+          tertiaire: {
+            body: 'AI supervision, KPO/ITO, data governance & cybersecurity',
+            note: '(17.5% of devs feel ready)',
+          },
+        },
+        {
+          criterion: '07 · Primary Workforce Tension',
+          primaire: {
+            body: 'Seasonal & rural female workers facing displacement',
+            note: '(67.6% informality)',
+          },
+          secondaire: {
+            body: 'Skills mismatch between shop-floor workers and technical hires',
+            note: '(Settat/El Jadida)',
+          },
+          tertiaire: {
+            body: 'Union warnings in BPO',
+            note: '(UMT–FNCAMO)',
+            after: '& ~40% developer emigration',
+          },
+        },
+        {
+          criterion: '08 · Key Legal / Policy Safeguards',
+          primaire: {
+            body: 'Generation Green framework & solidarity projects',
+            note: '(54 projects)',
+          },
+          secondaire: {
+            body: 'Labor Code',
+            note: '(Law 65-99, Art. 66–68)',
+          },
+          tertiaire: {
+            body: 'Labor Code & Data Protection',
+            note: '(Law 65-99; Law 09-08, human review of AI scoring)',
+          },
         },
       ],
     },
@@ -2517,49 +2656,115 @@ export const SECTOR_MODELS: Record<LanguageCode, SectorModuleCopy> = {
       openSectorLabel: 'افتح بطاقة القطاع',
       rows: [
         {
-          criterion: '01 · الوزن الاقتصادي الجهوي',
-          primaire:
-            '~4% من الناتج الجهوي (3,7% / 19.436 م.د في 2024) · 11,7% من القيمة الفلاحية الوطنية (11,3% أولي) · ~2,05 مليون قروي · 30% تربية المواشي',
-          secondaire:
-            '36,5% من الناتج الجهوي · 45,1% من القيمة المضافة الثانوية الوطنية (57,6% صناعة · 400 ألف عامل)',
-          tertiaire:
-            '27,6% من القيمة المضافة الثالثية الوطنية · 63,3% من المالية · 86% من الشركات النشطة بعمالة الدار البيضاء · 34,5% مطورون',
+          criterion: '01 · المساهمة في الناتج الجهوي (2024، مليون درهم)',
+          primaire: {
+            lead: '19,436 م.د',
+            note: '(انخفاضاً من 19,771 م.د في 2023)',
+          },
+          secondaire: {
+            lead: '189,916 م.د',
+            note: '(ارتفاعاً من 176,047 م.د في 2023)',
+          },
+          tertiaire: {
+            lead: '244,637 م.د',
+            note: '(ارتفاعاً من 226,350 م.د في 2023)',
+          },
         },
         {
-          criterion: '02 · التعرض للذكاء الاصطناعي والروبوتات',
-          primaire:
-            'تعرض برمجي محدود حالياً، مع مستشعرات المياه، الرؤية الحاسوبية للمواشي وموجة الروبوتات بحلول 2035 (2,9 م وطنية)',
-          secondaire:
-            'متوسط (15% سيارات، 14% نسيج): صيانة تنبؤية، مراقبة الجودة بالرؤية، روبوتات وتحسين الطاقة والسلامة',
-          tertiaire:
-            'مرتفع (~30% مراكز النداء، 22% أبناك وتأمين): روبوتات المستوى 1، أتمتة الفواتير و78,3% استخدام يومي للمطورين',
+          criterion: '02 · الحصة من الناتج الجهوي (2024، %)',
+          primaire: {
+            lead: '3.7%',
+            note: '(من إجمالي 520,894 م.د للناتج الجهوي)',
+          },
+          secondaire: {
+            lead: '36.5%',
+            note: '(من إجمالي 520,894 م.د للناتج الجهوي)',
+          },
+          tertiaire: {
+            lead: '47.0%',
+            note: '(من إجمالي 520,894 م.د للناتج الجهوي)',
+          },
         },
         {
-          criterion: '03 · الأقاليم المحركة',
-          primaire:
-            'سيدي بنور (سوق مواشٍ 6 هـ) وسطات (21,5% بطالة، -79,9% قطاني)، الجديدة والمحمدية (صيد بحري)، بنسليمان وبرشيد (خضروات ودواجن)',
-          secondaire:
-            'البيضاء والمحمدية (صناعة ثقيلة)، النواصر (ميدبارك) وبرشيد، الجرف الأصفر وسطات (فوسفاط ومواد بناء)، سيدي بنور وبنسليمان (صناعة غذائية)',
-          tertiaire:
-            'الدار البيضاء (CFC، كازانيرشور، تكنوبارك)، المحمدية والنواصر (المطار واللوجستيك)، والتجارة والسياحة بالأقاليم الستة الأخرى',
+          criterion: '03 · الحصة من القيمة المضافة القطاعية الوطنية (%)',
+          primaire: {
+            lead: '10.3%',
+            note: '(المندوبية السامية 2022؛ ~11.3% في الرسم الأصلي)',
+          },
+          secondaire: {
+            lead: '45.9%',
+            note: '(المندوبية السامية 2024؛ 45.1% في 2022)',
+          },
+          tertiaire: {
+            lead: '27.6%',
+            note: '(المندوبية السامية 2022)',
+          },
         },
         {
-          criterion: '04 · الحاجة للتكوين والمهارات',
-          primaire:
-            'مهندسو الزراعة والري الذكي (56.990 هـ بالتنقيط)، تقنيو صحة المواشي وتدبير التعاونيات وتتبع الصيد البحري',
-          secondaire:
-            'الميكاترونيك، برمجة الأنظمة PLC، الصيانة التنبؤية وسلامة الأوراش (هدف وطني 250–480 ألف متكون سنوياً)',
-          tertiaire:
-            'الإشراف على الذكاء الاصطناعي، KPO/ITO، حوكمة البيانات والأمن السيبراني (17,5% فقط مستعدون؛ المقاولات: 4,7 تسويق / 4,4 سحابة)',
+          criterion: '04 · مستوى التعرض للذكاء الاصطناعي والأتمتة',
+          primaire: {
+            lead: 'منخفض (برمجيات المدى القريب)',
+            body: '— موجة تقودها المستشعرات والعتاد (السقي الذكي، رؤية المواشي، روبوتات 2035)',
+          },
+          secondaire: {
+            lead: 'متوسط',
+            body: '— ~15% السيارات، ~14% النسيج (الصيانة التنبؤية، مراقبة العيوب بالرؤية، الروبوتات)',
+          },
+          tertiaire: {
+            lead: 'مرتفع',
+            body: '— ~30% ترحيل الخدمات، ~22% المالية (روبوتات المحادثة المستوى 1، OCR/التنقيط، 78.3% استخدام يومي للمطورين)',
+          },
         },
         {
-          criterion: '05 · التوتر الاجتماعي والإطار القانوني',
+          criterion: '05 · الأقطاب الإقليمية المحورية',
           primaire:
-            'العاملات الموسميات مهددات دون تكوين (67,6% غير مهيكل) مقابل خريجي الجيل الأخضر؛ 54 مشروعاً تضامنياً (420 م.د)',
+            'سيدي بنور (تربية المواشي)، سطات (الحبوب والقطاني)، الجديدة والمحمدية (الصيد البحري)، بنسليمان وبرشيد (الخضروات)',
           secondaire:
-            'فجوة بين عمال المصانع والملفات التقنية بسطات والجديدة؛ مدونة الشغل (القانون 65-99، المواد 66–68)',
+            'الدار البيضاء والمحمدية (الصناعة الثقيلة والتكرير)، النواصر (ميدبارك) وبرشيد، الجرف الأصفر وسطات (الفوسفاط والمواد)، سيدي بنور وبنسليمان (الصناعة الغذائية)',
           tertiaire:
-            'تحذير نقابة FNCAMO/UMT وهجرة ~40% من المطورين؛ القانون 65-99 والقانون 09-08 (المراقبة البشرية)',
+            'الدار البيضاء (CFC، كازانيرشور، تكنوبارك، مارينا)، المحمدية والنواصر (المطار واللوجستيك)، الأقاليم الستة الأخرى (التجارة والسياحة البيئية)',
+        },
+        {
+          criterion: '06 · الفجوة ذات الأولوية في الكفاءات',
+          primaire:
+            'الهندسة الزراعية/التقنية، هندسة السقي الذكي، تقنيات تربية المواشي وتتبع الصيد بالموانئ',
+          secondaire:
+            'الميكاترونيك، أتمتة الأنظمة PLC، الصيانة التنبؤية وتقنيات السلامة في البناء',
+          tertiaire: {
+            body: 'الإشراف على الذكاء الاصطناعي، KPO/ITO، حوكمة البيانات والأمن السيبراني',
+            note: '(17.5% من المطورين يشعرون بالجاهزية)',
+          },
+        },
+        {
+          criterion: '07 · التوتر الرئيسي في سوق الشغل',
+          primaire: {
+            body: 'العاملات الموسميات والقرويات مهددات بالإزاحة',
+            note: '(67.6% قطاع غير مهيكل)',
+          },
+          secondaire: {
+            body: 'تفاوت المهارات بين عمال الورشات والتوظيفات التقنية',
+            note: '(سطات/الجديدة)',
+          },
+          tertiaire: {
+            body: 'تحذيرات نقابية في قطاع ترحيل الخدمات',
+            note: '(UMT–FNCAMO)',
+            after: 'وهجرة ~40% من المطورين',
+          },
+        },
+        {
+          criterion: '08 · الضمانات القانونية والسياساتية الرئيسية',
+          primaire: {
+            body: 'إطار الجيل الأخضر والمشاريع التضامنية',
+            note: '(54 مشروعاً)',
+          },
+          secondaire: {
+            body: 'مدونة الشغل',
+            note: '(القانون 65-99، المواد 66–68)',
+          },
+          tertiaire: {
+            body: 'مدونة الشغل وحماية البيانات',
+            note: '(القانون 65-99؛ القانون 09-08، المراجعة البشرية لتنقيط الذكاء الاصطناعي)',
+          },
         },
       ],
     },
